@@ -1,0 +1,99 @@
+{
+  "directions": {
+    "1": {
+      "slug": "zadole",
+      "name": "Zadole Kosmolowskie Pętla",
+      "legend": {
+        "H": "przez: Hutki Pętla",
+        "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
+        "O": "do: Olkusz Dworzec PKS",
+        "Z": "z pominięciem: Olkusz Górnicza>>Olkusz Dworek Machnickich"
+      },
+      "variant_destinations": {
+        "O": "Olkusz Dworzec PKS"
+      },
+      "variant_symbols": {
+        "0": "",
+        "1": "H",
+        "2": "O",
+        "3": "OZ",
+        "4": "L",
+        "5": "HOZ",
+        "6": "Z",
+        "7": "HO",
+        "8": "HZ"
+      },
+      "legend_only_used_symbols": true,
+      "variant_letter_ends": {
+        "H": {
+          "stop_id": "0166"
+        },
+        "L": {
+          "stop_id": "0156"
+        },
+        "O": {
+          "stop_id": "0200"
+        },
+        "Z": {
+          "stop_id": "0175"
+        }
+      }
+    },
+    "2": {
+      "slug": "laski",
+      "name": "Laski Pętla",
+      "legend": {
+        "B": "do: Bukowno Dworzec PKP",
+        "H": "przez: Hutki Pętla",
+        "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
+        "P": "do: Bukowno Przymiarki",
+        "Z": "z pominięciem: Olkusz Górnicza>>Żurada Pętla>>Olkusz Szpitalna"
+      },
+      "variant_destinations": {
+        "B": "Bukowno Dworzec PKP",
+        "P": "Bukowno Przymiarki"
+      },
+      "variant_symbols": {
+        "0": "",
+        "1": "H",
+        "2": "P",
+        "3": "Z",
+        "4": "LPZ",
+        "5": "PZ",
+        "6": "HP",
+        "7": "LP",
+        "8": "HZ",
+        "9": "HLPZ",
+        "10": "B"
+      },
+      "legend_only_used_symbols": true,
+      "direction_segments": [
+        {
+          "from_stop_id": "0214",
+          "name": "Laski Pętla"
+        },
+        {
+          "from_stop_id": "0160",
+          "name": "Bukowno Przymiarki"
+        }
+      ],
+      "variant_letter_ends": {
+        "B": {
+          "stop_id": "0147"
+        },
+        "H": {
+          "stop_id": "0166"
+        },
+        "L": {
+          "stop_id": "0156"
+        },
+        "P": {
+          "stop_id": "0148"
+        },
+        "Z": {
+          "stop_id": "0175"
+        }
+      }
+    }
+  }
+}
