@@ -88,29 +88,6 @@
       "direction_slug": "laski",
       "page": "rozklady/2/0187-laski.html",
       "day_type": "saturday",
-      "time": "05:23",
-      "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0187-laski.html",
-      "day_type": "saturday",
-      "time": "05:50",
-      "symbols": [
-        "L",
-        "P"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0187-laski.html",
-      "day_type": "saturday",
       "time": "07:38",
       "symbols": [
         "H"
@@ -432,6 +409,16 @@
     },
     {
       "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0187-laski.html",
+      "day_type": "workday",
+      "time": "05:23",
+      "symbols": []
+    },
+    {
+      "line": "2",
       "main_direction": "Zadole Kosmolowskie Pętla",
       "display_direction": "Olkusz Dworzec PKS",
       "direction_slug": "zadole",
@@ -440,6 +427,19 @@
       "time": "05:45",
       "symbols": [
         "O"
+      ]
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0187-laski.html",
+      "day_type": "workday",
+      "time": "05:50",
+      "symbols": [
+        "L",
+        "P"
       ]
     },
     {
@@ -725,7 +725,8 @@
       "B": "do: Bukowno Dworzec PKP",
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
-      "P": "do: Bukowno Przymiarki"
+      "P": "do: Bukowno Przymiarki",
+      "Z": "z pominięciem: Olkusz Górnicza>>Żurada Pętla>>Olkusz Szpitalna"
     }
   }
 }

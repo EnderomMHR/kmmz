@@ -50,16 +50,6 @@
       ]
     },
     {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0221-laski.html",
-      "day_type": "saturday",
-      "time": "04:53",
-      "symbols": []
-    },
-    {
       "line": "34",
       "main_direction": "Gorenice Pętla",
       "display_direction": "Gorenice Pętla",
@@ -294,6 +284,16 @@
     {
       "line": "2",
       "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0221-laski.html",
+      "day_type": "workday",
+      "time": "04:53",
+      "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
       "display_direction": "Bukowno Przymiarki",
       "direction_slug": "laski",
       "page": "rozklady/2/0221-laski.html",
@@ -499,6 +499,7 @@
   ],
   "legends": {
     "2": {
+      "B": "do: Bukowno Dworzec PKP",
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
       "P": "do: Bukowno Przymiarki",

@@ -17,11 +17,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "holiday",
       "time": "10:54",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -95,16 +97,6 @@
     },
     {
       "line": "2",
-      "main_direction": "Bukowno Przymiarki",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
-      "page": "rozklady/2/0146-laski.html",
-      "day_type": "saturday",
-      "time": "06:25",
-      "symbols": []
-    },
-    {
-      "line": "2",
       "main_direction": "Zadole Kosmolowskie Pętla",
       "display_direction": "Zadole Kosmolowskie Pętla",
       "direction_slug": "zadole",
@@ -127,11 +119,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "saturday",
       "time": "10:54",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -197,11 +191,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "saturday",
       "time": "18:04",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -229,7 +225,7 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Dworzec PKP",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "saturday",
       "time": "19:07",
@@ -261,11 +257,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "sunday",
       "time": "06:36",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "2",
@@ -331,11 +329,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "sunday",
       "time": "15:05",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -393,11 +393,25 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0146-laski.html",
+      "day_type": "workday",
+      "time": "06:25",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
+      "line": "2",
+      "main_direction": "Bukowno Przymiarki",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "06:57",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -436,11 +450,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "09:11",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -508,11 +524,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "12:15",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -550,21 +568,25 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "15:01",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "15:27",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "2",
@@ -624,11 +646,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "18:56",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "10",
@@ -666,11 +690,13 @@
       "line": "2",
       "main_direction": "Bukowno Przymiarki",
       "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "przymiarki",
+      "direction_slug": "laski",
       "page": "rozklady/2/0146-laski.html",
       "day_type": "workday",
       "time": "21:33",
-      "symbols": []
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "21",
@@ -727,7 +753,11 @@
   "legends": {
     "10": {},
     "2": {
-      "B": "do: Bukowno Dworzec PKP"
+      "B": "do: Bukowno Dworzec PKP",
+      "H": "przez: Hutki Pętla",
+      "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
+      "P": "do: Bukowno Przymiarki",
+      "Z": "z pominięciem: Olkusz Górnicza>>Żurada Pętla>>Olkusz Szpitalna"
     },
     "21": {}
   }

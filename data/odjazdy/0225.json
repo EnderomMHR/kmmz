@@ -122,16 +122,6 @@
       "symbols": []
     },
     {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0225-laski.html",
-      "day_type": "saturday",
-      "time": "04:59",
-      "symbols": []
-    },
-    {
       "line": "34",
       "main_direction": "Gorenice Pętla",
       "display_direction": "Gorenice Pętla",
@@ -786,6 +776,16 @@
       "symbols": []
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0225-laski.html",
+      "day_type": "workday",
+      "time": "04:59",
+      "symbols": []
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -1301,6 +1301,7 @@
   ],
   "legends": {
     "2": {
+      "B": "do: Bukowno Dworzec PKP",
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
       "P": "do: Bukowno Przymiarki",

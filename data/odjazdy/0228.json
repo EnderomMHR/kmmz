@@ -405,16 +405,6 @@
       "symbols": []
     },
     {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0228-laski.html",
-      "day_type": "saturday",
-      "time": "05:05",
-      "symbols": []
-    },
-    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -433,19 +423,6 @@
       "day_type": "saturday",
       "time": "05:30",
       "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0228-laski.html",
-      "day_type": "saturday",
-      "time": "05:32",
-      "symbols": [
-        "L",
-        "P"
-      ]
     },
     {
       "line": "18",
@@ -2050,6 +2027,16 @@
       "symbols": []
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0228-laski.html",
+      "day_type": "workday",
+      "time": "05:05",
+      "symbols": []
+    },
+    {
       "line": "11",
       "main_direction": "Tarnawa Podlas",
       "display_direction": "Tarnawa Podlas",
@@ -2058,6 +2045,19 @@
       "day_type": "workday",
       "time": "05:11",
       "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0228-laski.html",
+      "day_type": "workday",
+      "time": "05:32",
+      "symbols": [
+        "L",
+        "P"
+      ]
     },
     {
       "line": "34",

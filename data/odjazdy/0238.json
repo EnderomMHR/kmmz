@@ -148,16 +148,6 @@
       "symbols": []
     },
     {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0238-laski.html",
-      "day_type": "saturday",
-      "time": "05:37",
-      "symbols": []
-    },
-    {
       "line": "5",
       "main_direction": "Sławków Dębowa Góra",
       "display_direction": "Sławków Dębowa Góra",
@@ -166,19 +156,6 @@
       "day_type": "saturday",
       "time": "05:41",
       "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0238-laski.html",
-      "day_type": "saturday",
-      "time": "06:04",
-      "symbols": [
-        "L",
-        "P"
-      ]
     },
     {
       "line": "8",
@@ -819,6 +796,16 @@
       ]
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0238-laski.html",
+      "day_type": "workday",
+      "time": "05:37",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -827,6 +814,19 @@
       "day_type": "workday",
       "time": "05:47",
       "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0238-laski.html",
+      "day_type": "workday",
+      "time": "06:04",
+      "symbols": [
+        "L",
+        "P"
+      ]
     },
     {
       "line": "2",
@@ -1265,7 +1265,8 @@
       "B": "do: Bukowno Dworzec PKP",
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
-      "P": "do: Bukowno Przymiarki"
+      "P": "do: Bukowno Przymiarki",
+      "Z": "z pominięciem: Olkusz Górnicza>>Żurada Pętla>>Olkusz Szpitalna"
     },
     "5": {},
     "8": {}
