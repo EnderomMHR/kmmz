@@ -264,6 +264,29 @@
       "symbols": []
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0176-laski.html",
+      "day_type": "saturday",
+      "time": "05:08",
+      "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0176-laski.html",
+      "day_type": "saturday",
+      "time": "05:35",
+      "symbols": [
+        "L",
+        "P"
+      ]
+    },
+    {
       "line": "18",
       "main_direction": "Osiek Pętla",
       "display_direction": "Zawada Pętla",
@@ -1225,16 +1248,6 @@
     },
     {
       "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0176-laski.html",
-      "day_type": "workday",
-      "time": "05:08",
-      "symbols": []
-    },
-    {
-      "line": "2",
       "main_direction": "Zadole Kosmolowskie Pętla",
       "display_direction": "Olkusz Dworzec PKS",
       "direction_slug": "zadole",
@@ -1243,19 +1256,6 @@
       "time": "05:34",
       "symbols": [
         "O"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0176-laski.html",
-      "day_type": "workday",
-      "time": "05:35",
-      "symbols": [
-        "L",
-        "P"
       ]
     },
     {

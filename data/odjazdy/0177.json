@@ -222,6 +222,52 @@
       ]
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0177-laski.html",
+      "day_type": "saturday",
+      "time": "05:09",
+      "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0177-laski-ponownie.html",
+      "day_type": "saturday",
+      "time": "05:33",
+      "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0177-laski.html",
+      "day_type": "saturday",
+      "time": "05:36",
+      "symbols": [
+        "L",
+        "P"
+      ]
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0177-laski-ponownie.html",
+      "day_type": "saturday",
+      "time": "06:00",
+      "symbols": [
+        "L",
+        "P"
+      ]
+    },
+    {
       "line": "18",
       "main_direction": "Osiek Pętla",
       "display_direction": "Zawada Pętla",
@@ -1150,44 +1196,11 @@
       "main_direction": "Laski Pętla",
       "display_direction": "Laski Pętla",
       "direction_slug": "laski",
-      "page": "rozklady/2/0177-laski.html",
-      "day_type": "workday",
-      "time": "05:09",
-      "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
       "page": "rozklady/2/0177-laski-ponownie.html",
       "day_type": "workday",
       "time": "05:18",
       "symbols": [
         "H"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0177-laski-ponownie.html",
-      "day_type": "workday",
-      "time": "05:33",
-      "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0177-laski.html",
-      "day_type": "workday",
-      "time": "05:36",
-      "symbols": [
-        "L",
-        "P"
       ]
     },
     {
@@ -1231,19 +1244,6 @@
       "day_type": "workday",
       "time": "05:57",
       "symbols": [
-        "P"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0177-laski-ponownie.html",
-      "day_type": "workday",
-      "time": "06:00",
-      "symbols": [
-        "L",
         "P"
       ]
     },

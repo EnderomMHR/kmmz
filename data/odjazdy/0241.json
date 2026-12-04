@@ -88,6 +88,16 @@
       "symbols": []
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0241-laski.html",
+      "day_type": "saturday",
+      "time": "05:44",
+      "symbols": []
+    },
+    {
       "line": "5",
       "main_direction": "Sławków Dębowa Góra",
       "display_direction": "Sławków Dębowa Góra",
@@ -96,6 +106,19 @@
       "day_type": "saturday",
       "time": "05:48",
       "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0241-laski.html",
+      "day_type": "saturday",
+      "time": "06:11",
+      "symbols": [
+        "L",
+        "P"
+      ]
     },
     {
       "line": "2",
@@ -493,29 +516,6 @@
       "time": "05:29",
       "symbols": [
         "H"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0241-laski.html",
-      "day_type": "workday",
-      "time": "05:44",
-      "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0241-laski.html",
-      "day_type": "workday",
-      "time": "06:11",
-      "symbols": [
-        "L",
-        "P"
       ]
     },
     {

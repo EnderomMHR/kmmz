@@ -158,6 +158,16 @@
       "symbols": []
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0239-laski.html",
+      "day_type": "saturday",
+      "time": "05:39",
+      "symbols": []
+    },
+    {
       "line": "38",
       "main_direction": "Olkusz Kopalnia Parking",
       "display_direction": "Olkusz Kopalnia Parking",
@@ -176,6 +186,19 @@
       "day_type": "saturday",
       "time": "05:43",
       "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0239-laski.html",
+      "day_type": "saturday",
+      "time": "06:06",
+      "symbols": [
+        "L",
+        "P"
+      ]
     },
     {
       "line": "2",
@@ -793,29 +816,6 @@
       "time": "05:24",
       "symbols": [
         "H"
-      ]
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0239-laski.html",
-      "day_type": "workday",
-      "time": "05:39",
-      "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0239-laski.html",
-      "day_type": "workday",
-      "time": "06:06",
-      "symbols": [
-        "L",
-        "P"
       ]
     },
     {

@@ -48,6 +48,29 @@
       ]
     },
     {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Laski Pętla",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0237-laski.html",
+      "day_type": "saturday",
+      "time": "05:32",
+      "symbols": []
+    },
+    {
+      "line": "2",
+      "main_direction": "Laski Pętla",
+      "display_direction": "Bukowno Przymiarki",
+      "direction_slug": "laski",
+      "page": "rozklady/2/0237-laski.html",
+      "day_type": "saturday",
+      "time": "05:59",
+      "symbols": [
+        "L",
+        "P"
+      ]
+    },
+    {
       "line": "35",
       "main_direction": "Wolbrom Nowa PKS",
       "display_direction": "Wolbrom Nowa PKS",
@@ -420,16 +443,6 @@
       ]
     },
     {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Laski Pętla",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0237-laski.html",
-      "day_type": "workday",
-      "time": "05:32",
-      "symbols": []
-    },
-    {
       "line": "35",
       "main_direction": "Wolbrom Nowa PKS",
       "display_direction": "Wolbrom Nowa PKS",
@@ -438,19 +451,6 @@
       "day_type": "workday",
       "time": "05:41",
       "symbols": []
-    },
-    {
-      "line": "2",
-      "main_direction": "Laski Pętla",
-      "display_direction": "Bukowno Przymiarki",
-      "direction_slug": "laski",
-      "page": "rozklady/2/0237-laski.html",
-      "day_type": "workday",
-      "time": "05:59",
-      "symbols": [
-        "L",
-        "P"
-      ]
     },
     {
       "line": "2",
