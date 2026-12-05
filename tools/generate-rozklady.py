@@ -10,6 +10,11 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 
 SOURCE_DIR = BASE_DIR / "data" / "rozklady" / "linie"
 STOPS_DIR = BASE_DIR / "data" / "stops"
+TRIPS_DIR = BASE_DIR / "data" / "trips"
+AVAILABLE_COURSE_LINES = ",".join(str(int(p.stem)) for p in sorted(TRIPS_DIR.glob("*.json")) if p.stem.isdigit())
+
+def has_course_data(line):
+    return str(line).isdigit() and (TRIPS_DIR / f"{int(line):03d}.json").is_file()
 
 OUTPUT_ROZKLADY_DIR = BASE_DIR / "rozklady"
 OUTPUT_ODJAZDY_DIR = BASE_DIR / "data" / "odjazdy"
@@ -803,13 +808,14 @@ def render_line_timetable_html(line_data, direction, timetable):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KMMZ | Linia {escape(line)} | {escape(stop_id)} {escape(stop_name)}</title>
+<link rel="stylesheet" href="../../css/course-panel.css?v=20261205">
 
 <style>
 {CSS_ROZKLAD}
 </style>
 </head>
 
-<body>
+<body data-course-root="../../" data-course-stop-id="{escape(stop_id)}" data-course-line="{escape(line)}" data-course-file="{escape(current_file)}" data-course-slug="{escape(direction["slug"])}" data-course-direction="{escape(direction_name)}" data-course-available="{'true' if has_course_data(line) else 'false'}">
 
 <div class="page">
 
@@ -848,6 +854,8 @@ Mapa
 
 </div>
 
+<script defer src="../../js/trip-route.js?v=20261205"></script>
+<script defer src="../../js/course-panel.js?v=20261205"></script>
 </body>
 </html>
 """
@@ -1037,13 +1045,14 @@ def render_stop_page_html(stop_id, stop_data, stop_meta):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>KMMZ | {escape(stop_id)} {escape(stop_name)}</title>
+<link rel="stylesheet" href="../css/course-panel.css?v=20261205">
 
 <style>
 {CSS_PRZYSTANEK}
 </style>
 </head>
 
-<body>
+<body data-course-root="../" data-course-stop-id="{escape(stop_id)}" data-course-available-lines="{escape(AVAILABLE_COURSE_LINES)}">
 
 <div class="container">
 
@@ -1122,6 +1131,8 @@ function showDay(dayId, button){{
 }}
 </script>
 
+<script defer src="../js/trip-route.js?v=20261205"></script>
+<script defer src="../js/course-panel.js?v=20261205"></script>
 </body>
 </html>
 """

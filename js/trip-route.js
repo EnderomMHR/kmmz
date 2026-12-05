@@ -19,7 +19,13 @@
 
   function findTripForDeparture(departure, stopId, lineData, tripsData) {
     const directions = Array.isArray(lineData?.directions) ? lineData.directions : [];
-    const directionIndex = directions.findIndex(d => d.slug === departure?.direction_slug);
+    // A timetable page can identify a direction by its actual stop-page file.
+    // Prefer that exact index when supplied; map callers still use slug alone.
+    const exactIndex = departure?.direction_index;
+    const directionIndex = Number.isInteger(exactIndex) &&
+      exactIndex >= 0 && exactIndex < directions.length &&
+      directions[exactIndex]?.slug === departure?.direction_slug
+      ? exactIndex : directions.findIndex(d => d.slug === departure?.direction_slug);
 
     if (directionIndex < 0) {
       return { trip: null, error: "Nie znaleziono kierunku kursu." };
