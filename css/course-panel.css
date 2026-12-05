@@ -220,7 +220,7 @@ button.dep-time.kmmz-course-trigger {
 .kmmz-cp-name { padding: 7px 4px 7px 7px; overflow-wrap: anywhere; }
 .kmmz-cp-row.is-past .kmmz-cp-number,
 .kmmz-cp-row.is-past .kmmz-cp-clock,
-.kmmz-cp-row.is-past .kmmz-cp-name { opacity: .48; }
+.kmmz-cp-row.is-past .kmmz-cp-name { opacity: .65; }
 .kmmz-cp-row.is-selected {
   background: rgba(0,91,187,.10);
   box-shadow: inset 0 0 0 2px rgba(0,91,187,.48);
