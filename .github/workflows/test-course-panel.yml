@@ -37,4 +37,6 @@ jobs:
       - name: Generate the latest timetable and chronological stop pages
         run: python tools/generate-rozklady.py > /tmp/kmmz-course-pages.log
       - name: Check course matching, elapsed times, generated HTML and accessibility hooks
-        run: node tools/test-course-panel.js
+        run: |
+          node tools/test-course-panel.js
+          node tools/test-map-trip-route.js
