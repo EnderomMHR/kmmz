@@ -1,0 +1,40 @@
+name: Validate course details panel
+on:
+  pull_request:
+    paths:
+      - 'js/course-panel.js'
+      - 'js/trip-route.js'
+      - 'css/course-panel.css'
+      - 'tools/generate-rozklady.py'
+      - 'tools/test-course-panel.js'
+      - '.github/workflows/test-course-panel.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'js/course-panel.js'
+      - 'js/trip-route.js'
+      - 'css/course-panel.css'
+      - 'tools/generate-rozklady.py'
+      - 'tools/test-course-panel.js'
+      - '.github/workflows/test-course-panel.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check-panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Check JavaScript and Python syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-course-panel.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate the latest timetable and chronological stop pages
+        run: python tools/generate-rozklady.py > /tmp/kmmz-course-pages.log
+      - name: Check course matching, elapsed times, generated HTML and accessibility hooks
+        run: node tools/test-course-panel.js
