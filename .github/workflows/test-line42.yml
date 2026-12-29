@@ -1,0 +1,46 @@
+name: Validate full line 42 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/42.json'
+      - 'data/trips/042.json'
+      - 'data/import-config/42.json'
+      - 'data/import-sources/42-courses-packed.txt'
+      - 'linie/42.html'
+      - 'tools/test-line42-import.js'
+      - '.github/workflows/test-line42.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/42.json'
+      - 'data/trips/042.json'
+      - 'data/import-config/42.json'
+      - 'data/import-sources/42-courses-packed.txt'
+      - 'linie/42.html'
+      - 'tools/test-line42-import.js'
+      - '.github/workflows/test-line42.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line42:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line42-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate the full timetable site
+        run: python tools/generate-rozklady.py > /tmp/line42-generated.log
+      - name: Validate every line 42 Excel trip, variant and public stop board
+        run: node tools/test-line42-import.js
+      - name: Verify existing course panel and map matching
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
