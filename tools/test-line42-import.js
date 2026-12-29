@@ -124,7 +124,7 @@ for(const dir of [1,2]){
   assert.ok(expected.every((p,i)=>!i||p.time>=expected[i-1].time));
   const ending=expected.at(-1),firstStop=expected[0];
   if(dir===1){
-   assert.equal(firstStop.stop_id,variant===3&&key==="3a"?"2265":"2243");
+   assert.equal(firstStop.stop_id,(key==="0b"||key==="3a")?"2265":"2243");
    assert.equal(ending.stop_id,[3,4,5].includes(variant)?"0512":"0496");
   }else{
    assert.equal(firstStop.stop_id,(key==="0b"||key==="1b")?"0553":"0496");
