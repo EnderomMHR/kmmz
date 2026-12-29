@@ -1,0 +1,44 @@
+name: Validate full line 41 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/41.json'
+      - 'data/trips/041.json'
+      - 'data/import-config/41.json'
+      - 'data/import-sources/41-courses-packed.txt'
+      - 'tools/test-line41-import.js'
+      - '.github/workflows/test-line41.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/41.json'
+      - 'data/trips/041.json'
+      - 'data/import-config/41.json'
+      - 'data/import-sources/41-courses-packed.txt'
+      - 'tools/test-line41-import.js'
+      - '.github/workflows/test-line41.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line41:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate data and JavaScript syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line41-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate the full timetable site
+        run: python tools/generate-rozklady.py > /tmp/line41-generated.log
+      - name: Verify line 41 full Excel import, variants and public boards
+        run: node tools/test-line41-import.js
+      - name: Verify existing map matching and other course panels
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
