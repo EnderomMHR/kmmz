@@ -76,7 +76,7 @@ function signAt(direction,variant,position){
  if(direction===1)return (x.G&&position<=2?"G":"")+
   (x.C&&position<=3?"C":"")+
   (x.K&&position<19?"K":"");
- return (x.R&&position<=28?"R":"")+
+ return (x.R&&(variant===2?position<=19:position<=28)?"R":"")+
   (x.C&&position<=24?"C":"")+
   (x.G&&position<=19?"G":"");
 }
@@ -175,7 +175,7 @@ assert.equal(courseCount,119);
 assert.equal(stopTimes,3203);
 assert.equal(departureCount,3084);
 assert.deepEqual(counts,{R:56,S:35,N:18,SW:10});
-assert.deepEqual(signCounts,{G:18,GK:3,K:74,C:32,CK:4,RG:160,R:244,RC:144});
+assert.deepEqual(signCounts,{G:18,GK:3,K:74,C:32,CK:4,RG:160,R:236,RC:144});
 assert.ok(line.directions[0].timetables[0].departures.workday.includes("05:15GK"));
 assert.ok(line.directions[0].timetables[0].departures.saturday.includes("14:00CK"));
 assert.ok(line.directions[1].timetables[0].departures.workday.includes("04:32RG"));
