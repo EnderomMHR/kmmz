@@ -14,6 +14,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "holiday",
+      "time": "11:08",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -104,6 +114,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "saturday",
+      "time": "11:08",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -144,6 +164,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "saturday",
+      "time": "16:07",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -151,6 +181,16 @@
       "page": "rozklady/8/0685-okrezna.html",
       "day_type": "saturday",
       "time": "16:56",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "saturday",
+      "time": "19:16",
       "symbols": []
     },
     {
@@ -222,6 +262,28 @@
       "day_type": "sunday",
       "time": "09:33",
       "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "sunday",
+      "time": "09:36",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "sunday",
+      "time": "11:10",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "8",
@@ -304,6 +366,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "workday",
+      "time": "05:48",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -344,6 +416,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "workday",
+      "time": "10:24",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -371,6 +455,16 @@
       "page": "rozklady/8/0685-okrezna.html",
       "day_type": "workday",
       "time": "13:19",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "workday",
+      "time": "13:36",
       "symbols": []
     },
     {
@@ -424,6 +518,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/0685-klucze.html",
+      "day_type": "workday",
+      "time": "19:55",
+      "symbols": []
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "display_direction": "Olkusz Pomorzany Wzniesienie",
@@ -436,12 +540,21 @@
   ],
   "served_lines": [
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "page": "rozklady/41/0685-klucze.html"
+    },
+    {
       "line": "8",
       "main_direction": "Olkusz Pomorzany Wzniesienie",
       "page": "rozklady/8/0685-okrezna.html"
     }
   ],
   "legends": {
+    "41": {
+      "B": "przez: Klucze Bolesławska, z pominięciem: Klucze Kościół",
+      "P": "przez: Olkusz Parcze, z pominięciem: Olkusz Pomorzany Las – Olkusz Stacja Paliw"
+    },
     "8": {}
   }
 }

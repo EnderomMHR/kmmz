@@ -4,6 +4,18 @@
   "platform": "2",
   "departures": [
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "holiday",
+      "time": "07:19",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -11,6 +23,16 @@
       "page": "rozklady/34/1586-olkusz.html",
       "day_type": "holiday",
       "time": "08:50",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "holiday",
+      "time": "09:03",
       "symbols": []
     },
     {
@@ -24,6 +46,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "holiday",
+      "time": "10:54",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -31,6 +65,16 @@
       "page": "rozklady/34/1586-olkusz.html",
       "day_type": "holiday",
       "time": "11:06",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "holiday",
+      "time": "12:24",
       "symbols": []
     },
     {
@@ -66,6 +110,18 @@
       ]
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "05:42",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -74,6 +130,18 @@
       "day_type": "saturday",
       "time": "07:05",
       "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "07:19",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "29",
@@ -96,6 +164,28 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "09:03",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "10:54",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -113,6 +203,16 @@
       "page": "rozklady/29/1586-okrezna-2.html",
       "day_type": "saturday",
       "time": "11:36",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "12:24",
       "symbols": []
     },
     {
@@ -136,6 +236,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "14:07",
+      "symbols": []
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -156,6 +266,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "15:53",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -164,6 +286,30 @@
       "day_type": "saturday",
       "time": "17:23",
       "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "17:23",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "19:02",
+      "symbols": [
+        "P"
+      ]
     },
     {
       "line": "34",
@@ -185,6 +331,16 @@
       "page": "rozklady/29/1586-okrezna-2.html",
       "day_type": "saturday",
       "time": "20:34",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "saturday",
+      "time": "20:47",
       "symbols": []
     },
     {
@@ -210,6 +366,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "07:20",
+      "symbols": []
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Zadole Kosmolowskie Pętla",
@@ -219,6 +385,18 @@
       "time": "07:55",
       "symbols": [
         "Z"
+      ]
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "09:22",
+      "symbols": [
+        "P"
       ]
     },
     {
@@ -232,6 +410,19 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "10:56",
+      "symbols": [
+        "B",
+        "P"
+      ]
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -242,6 +433,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "12:53",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -249,6 +452,16 @@
       "page": "rozklady/29/1586-okrezna-2.html",
       "day_type": "sunday",
       "time": "13:18",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "14:29",
       "symbols": []
     },
     {
@@ -272,6 +485,26 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "16:26",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "18:06",
+      "symbols": []
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -289,6 +522,16 @@
       "page": "rozklady/34/1586-olkusz.html",
       "day_type": "sunday",
       "time": "20:00",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "sunday",
+      "time": "20:08",
       "symbols": []
     },
     {
@@ -312,6 +555,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "05:34",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -332,6 +587,16 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "06:54",
+      "symbols": []
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Zadole Kosmolowskie Pętla",
@@ -342,6 +607,16 @@
       "symbols": [
         "Z"
       ]
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "08:39",
+      "symbols": []
     },
     {
       "line": "34",
@@ -364,6 +639,19 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "10:10",
+      "symbols": [
+        "B",
+        "P"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -371,6 +659,16 @@
       "page": "rozklady/34/1586-olkusz.html",
       "day_type": "workday",
       "time": "11:10",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "11:51",
       "symbols": []
     },
     {
@@ -396,6 +694,30 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "13:22",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "14:46",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "display_direction": "Olkusz Dworzec PKS",
@@ -418,6 +740,18 @@
       ]
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "16:18",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -425,6 +759,16 @@
       "page": "rozklady/29/1586-okrezna-2.html",
       "day_type": "workday",
       "time": "16:48",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "18:10",
       "symbols": []
     },
     {
@@ -438,6 +782,18 @@
       "symbols": []
     },
     {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "19:41",
+      "symbols": [
+        "P"
+      ]
+    },
+    {
       "line": "29",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -446,6 +802,18 @@
       "day_type": "workday",
       "time": "20:13",
       "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/1586-klucze.html",
+      "day_type": "workday",
+      "time": "21:05",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "34",
@@ -492,6 +860,11 @@
       "line": "34",
       "main_direction": "Olkusz Dworzec PKS",
       "page": "rozklady/34/1586-olkusz.html"
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "page": "rozklady/41/1586-klucze.html"
     }
   ],
   "legends": {
@@ -500,6 +873,10 @@
     },
     "34": {
       "Z": "do: Zadole Kosmolowskie Pętla"
+    },
+    "41": {
+      "B": "przez: Klucze Bolesławska, z pominięciem: Klucze Kościół",
+      "P": "przez: Olkusz Parcze, z pominięciem: Olkusz Pomorzany Las – Olkusz Stacja Paliw"
     }
   }
 }

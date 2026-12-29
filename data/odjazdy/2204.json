@@ -1,0 +1,110 @@
+{
+  "stop_id": "2204",
+  "stop_name": "Olkusz Parcze",
+  "platform": "1",
+  "departures": [
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "saturday",
+      "time": "05:11",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "saturday",
+      "time": "15:22",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "saturday",
+      "time": "18:24",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "sunday",
+      "time": "13:55",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "sunday",
+      "time": "15:49",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "workday",
+      "time": "06:15",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "workday",
+      "time": "11:20",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "workday",
+      "time": "14:05",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "display_direction": "Olkusz Osiedle Młodych Pętla",
+      "direction_slug": "olkusz",
+      "page": "rozklady/41/2204-olkusz.html",
+      "day_type": "workday",
+      "time": "20:24",
+      "symbols": []
+    }
+  ],
+  "served_lines": [
+    {
+      "line": "41",
+      "main_direction": "Olkusz Osiedle Młodych Pętla",
+      "page": "rozklady/41/2204-olkusz.html"
+    }
+  ],
+  "legends": {
+    "41": {
+      "B": "przez: Klucze Bolesławska, z pominięciem: Klucze Kościół",
+      "P": "przez: Olkusz Parcze, z pominięciem: Olkusz Pomorzany Las – Olkusz Stacja Paliw"
+    }
+  }
+}

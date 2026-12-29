@@ -1,0 +1,120 @@
+{
+  "stop_id": "2173",
+  "stop_name": "Klucze Bolesławska",
+  "platform": "1",
+  "departures": [
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "holiday",
+      "time": "07:49",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "saturday",
+      "time": "06:12",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "saturday",
+      "time": "07:49",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "saturday",
+      "time": "17:53",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "sunday",
+      "time": "11:20",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "sunday",
+      "time": "13:23",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "workday",
+      "time": "10:34",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "workday",
+      "time": "15:16",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "workday",
+      "time": "16:48",
+      "symbols": []
+    },
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "display_direction": "Klucze Osada",
+      "direction_slug": "klucze",
+      "page": "rozklady/41/2173-klucze.html",
+      "day_type": "workday",
+      "time": "21:35",
+      "symbols": []
+    }
+  ],
+  "served_lines": [
+    {
+      "line": "41",
+      "main_direction": "Klucze Osada",
+      "page": "rozklady/41/2173-klucze.html"
+    }
+  ],
+  "legends": {
+    "41": {
+      "B": "przez: Klucze Bolesławska, z pominięciem: Klucze Kościół",
+      "P": "przez: Olkusz Parcze, z pominięciem: Olkusz Pomorzany Las – Olkusz Stacja Paliw"
+    }
+  }
+}
