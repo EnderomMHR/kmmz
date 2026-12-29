@@ -1,0 +1,44 @@
+name: Validate full line 40 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/40.json'
+      - 'data/trips/040.json'
+      - 'data/import-config/40.json'
+      - 'data/import-sources/40-courses-packed.txt'
+      - 'tools/test-line40-import.js'
+      - '.github/workflows/test-line40.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/40.json'
+      - 'data/trips/040.json'
+      - 'data/import-config/40.json'
+      - 'data/import-sources/40-courses-packed.txt'
+      - 'tools/test-line40-import.js'
+      - '.github/workflows/test-line40.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line40:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate data and JavaScript syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line40-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate all published timetables
+        run: python tools/generate-rozklady.py > /tmp/line40-generated.log
+      - name: Check line 40 Excel courses, variants, map and panel
+        run: node tools/test-line40-import.js
+      - name: Check shared map matching and other course panels
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
