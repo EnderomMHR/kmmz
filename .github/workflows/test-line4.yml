@@ -1,0 +1,44 @@
+name: Validate full line 4 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/4.json'
+      - 'data/trips/004.json'
+      - 'data/import-config/4.json'
+      - 'data/import-sources/4-courses-packed.txt'
+      - 'tools/test-line4-import.js'
+      - '.github/workflows/test-line4.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/4.json'
+      - 'data/trips/004.json'
+      - 'data/import-config/4.json'
+      - 'data/import-sources/4-courses-packed.txt'
+      - 'tools/test-line4-import.js'
+      - '.github/workflows/test-line4.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate data and JavaScript syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line4-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate all published timetables
+        run: python tools/generate-rozklady.py > /tmp/line4-generated.log
+      - name: Check line 4 Excel courses, variants, map and panel
+        run: node tools/test-line4-import.js
+      - name: Check shared map matching and other line course panels
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
