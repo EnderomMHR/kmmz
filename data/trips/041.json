@@ -1,0 +1,8347 @@
+{
+  "schema_version": "kmmz-trips-v1",
+  "line": "41",
+  "services": {
+    "R": "Dni robocze",
+    "S": "Soboty",
+    "N": "Niedziele",
+    "SW": "Święta"
+  },
+  "route_patterns": [
+    {
+      "route_pattern_id": "041-1-1",
+      "direction": 1,
+      "variant": "1",
+      "stop_ids": [
+        "0510",
+        "0511",
+        "0512",
+        "2174",
+        "2177",
+        "0688",
+        "0689",
+        "0690",
+        "0691",
+        "0692",
+        "0693",
+        "0173",
+        "0174",
+        "0199",
+        "0201",
+        "0202",
+        "0492",
+        "0493",
+        "0494",
+        "1589",
+        "1587",
+        "1575",
+        "2026",
+        "3307"
+      ]
+    },
+    {
+      "route_pattern_id": "041-1-2",
+      "direction": 1,
+      "variant": "2",
+      "stop_ids": [
+        "0510",
+        "0511",
+        "0512",
+        "2175",
+        "2177",
+        "2203",
+        "2204",
+        "2205",
+        "0174",
+        "0199",
+        "0201",
+        "0202",
+        "0492",
+        "0493",
+        "0494",
+        "1589",
+        "1587",
+        "1575",
+        "2026",
+        "3307"
+      ]
+    },
+    {
+      "route_pattern_id": "041-1-0",
+      "direction": 1,
+      "variant": "0",
+      "stop_ids": [
+        "0510",
+        "0511",
+        "0512",
+        "2175",
+        "2177",
+        "0688",
+        "0689",
+        "0690",
+        "0691",
+        "0692",
+        "0693",
+        "0173",
+        "0174",
+        "0199",
+        "0201",
+        "0202",
+        "0492",
+        "0493",
+        "0494",
+        "1589",
+        "1587",
+        "1575",
+        "2026",
+        "3307"
+      ]
+    },
+    {
+      "route_pattern_id": "041-1-3",
+      "direction": 1,
+      "variant": "3",
+      "stop_ids": [
+        "0510",
+        "0511",
+        "0512",
+        "2174",
+        "2177",
+        "2203",
+        "2204",
+        "2205",
+        "0174",
+        "0199",
+        "0201",
+        "0202",
+        "0492",
+        "0493",
+        "0494",
+        "1589",
+        "1587",
+        "1575",
+        "2026",
+        "3307"
+      ]
+    },
+    {
+      "route_pattern_id": "041-2-2",
+      "direction": 2,
+      "variant": "2",
+      "stop_ids": [
+        "2025",
+        "2027",
+        "1576",
+        "1586",
+        "1588",
+        "0537",
+        "0538",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0238",
+        "0685",
+        "0686",
+        "0687",
+        "2178",
+        "2176",
+        "0553",
+        "0554",
+        "0555"
+      ]
+    },
+    {
+      "route_pattern_id": "041-2-0-p1",
+      "direction": 2,
+      "variant": "0",
+      "stop_ids": [
+        "2025",
+        "2027",
+        "1576",
+        "1586",
+        "1588",
+        "0537",
+        "0538",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0238",
+        "0239",
+        "2179",
+        "2180",
+        "2181",
+        "2182",
+        "2183",
+        "2184",
+        "2178",
+        "2176",
+        "0553",
+        "0554",
+        "0555"
+      ]
+    },
+    {
+      "route_pattern_id": "041-2-3",
+      "direction": 2,
+      "variant": "3",
+      "stop_ids": [
+        "2025",
+        "2027",
+        "1576",
+        "1586",
+        "1588",
+        "0537",
+        "0538",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0238",
+        "0685",
+        "0686",
+        "0687",
+        "2178",
+        "2173",
+        "0553",
+        "0554",
+        "0555"
+      ]
+    },
+    {
+      "route_pattern_id": "041-2-1",
+      "direction": 2,
+      "variant": "1",
+      "stop_ids": [
+        "2025",
+        "2027",
+        "1576",
+        "1586",
+        "1588",
+        "0537",
+        "0538",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0238",
+        "0239",
+        "2179",
+        "2180",
+        "2181",
+        "2182",
+        "2183",
+        "2184",
+        "2178",
+        "2173",
+        "0553",
+        "0554",
+        "0555"
+      ]
+    },
+    {
+      "route_pattern_id": "041-2-0-p2",
+      "direction": 2,
+      "variant": "0",
+      "stop_ids": [
+        "2025",
+        "2027",
+        "1576",
+        "1586",
+        "1588",
+        "0537",
+        "0538",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0238",
+        "0239",
+        "2179",
+        "2180",
+        "2181",
+        "2182",
+        "2183",
+        "2184",
+        "2178",
+        "2173",
+        "0553",
+        "0554",
+        "0555"
+      ]
+    }
+  ],
+  "trips": [
+    {
+      "trip_id": "041-1-1-R-01",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "R",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "04:47"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "04:49"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "04:50"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "04:52"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "04:55"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "04:56"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "04:58"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "05:00"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "05:01"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "05:02"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "05:03"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "05:05"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "05:07"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "05:08"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "05:10"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "05:12"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "05:14"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "05:15"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "05:16"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "05:17"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "05:18"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "05:19"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "05:21"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "05:22"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-R-02",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "R",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "06:04"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "06:06"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "06:07"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "06:09"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "06:12"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "06:13"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "06:15"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "06:17"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "06:20"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "06:21"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "06:23"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "06:25"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "06:27"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "06:28"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "06:29"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "06:30"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "06:31"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "06:32"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "06:34"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "06:35"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-R-03",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "R",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "07:32"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "07:34"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "07:35"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "07:37"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "07:40"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "07:41"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "07:43"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "07:45"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "07:46"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "07:47"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "07:48"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "07:50"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "07:52"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "07:53"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "07:55"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "07:57"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "07:59"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "08:00"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "08:01"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "08:02"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "08:03"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "08:04"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "08:06"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "08:07"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-R-04",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "09:22"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "09:24"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "09:25"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "09:27"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "09:30"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "09:31"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "09:33"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "09:35"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "09:36"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "09:37"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "09:38"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "09:40"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "09:42"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "09:43"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "09:45"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "09:47"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "09:49"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "09:50"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "09:51"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "09:52"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "09:53"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "09:54"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "09:56"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "09:57"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-R-05",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "R",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "11:09"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "11:11"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "11:12"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "11:14"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "11:17"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "11:18"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "11:20"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "11:22"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "11:25"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "11:26"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "11:28"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "11:30"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "11:32"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "11:33"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "11:34"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "11:35"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "11:36"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "11:37"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "11:39"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "11:40"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-R-06",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "12:27"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "12:29"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "12:30"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "12:32"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "12:35"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "12:36"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "12:38"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "12:40"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "12:41"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "12:42"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "12:43"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "12:45"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "12:47"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "12:48"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "12:50"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "12:52"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "12:54"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "12:55"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "12:56"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "12:57"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "12:58"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "12:59"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "13:01"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "13:02"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-3-R-07",
+      "line": "41",
+      "direction": 1,
+      "variant": "3",
+      "service_code": "R",
+      "route_pattern_id": "041-1-3",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "13:54"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "13:56"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "13:57"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "13:59"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "14:02"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "14:03"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "14:05"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "14:07"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "14:10"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "14:11"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "14:13"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "14:15"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "14:17"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "14:18"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "14:19"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "14:20"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "14:21"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "14:22"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "14:24"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "14:25"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-R-08",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "R",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "15:30"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "15:32"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "15:33"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "15:35"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "15:38"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "15:39"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "15:41"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "15:43"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "15:44"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "15:45"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "15:46"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "15:48"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "15:50"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "15:51"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "15:53"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "15:55"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "15:57"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "15:58"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "15:59"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "16:00"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "16:01"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "16:02"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "16:04"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "16:05"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-R-09",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "17:23"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "17:25"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "17:26"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "17:28"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "17:31"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "17:32"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "17:34"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "17:36"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "17:37"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "17:38"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "17:39"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "17:41"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "17:43"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "17:44"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "17:46"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "17:48"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "17:50"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "17:51"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "17:52"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "17:53"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "17:54"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "17:55"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "17:57"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "17:58"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-R-10",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "18:46"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "18:48"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "18:49"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "18:51"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "18:54"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "18:55"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "18:57"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "18:59"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "19:00"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "19:01"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "19:02"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "19:04"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "19:06"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "19:07"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "19:09"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "19:11"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "19:13"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "19:14"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "19:15"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "19:16"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "19:17"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "19:18"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "19:20"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "19:21"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-3-R-11",
+      "line": "41",
+      "direction": 1,
+      "variant": "3",
+      "service_code": "R",
+      "route_pattern_id": "041-1-3",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "20:13"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "20:15"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "20:16"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "20:18"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "20:21"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "20:22"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "20:24"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "20:26"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "20:29"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "20:30"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "20:32"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "20:34"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "20:36"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "20:37"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "20:38"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "20:39"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "20:40"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "20:41"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "20:43"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "20:44"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-S-01",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "S",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "05:00"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "05:02"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "05:03"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "05:05"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "05:08"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "05:09"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "05:11"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "05:13"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "05:16"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "05:17"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "05:19"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "05:21"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "05:23"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "05:24"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "05:25"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "05:26"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "05:27"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "05:28"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "05:30"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "05:31"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-S-02",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "S",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "06:21"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "06:23"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "06:24"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "06:26"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "06:29"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "06:30"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "06:32"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "06:34"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "06:35"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "06:36"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "06:37"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "06:39"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "06:41"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "06:42"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "06:44"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "06:46"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "06:48"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "06:49"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "06:50"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "06:51"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "06:52"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "06:53"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "06:55"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "06:56"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-S-03",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "08:09"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "08:11"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "08:12"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "08:14"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "08:17"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "08:18"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "08:20"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "08:22"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "08:23"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "08:24"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "08:25"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "08:27"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "08:29"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "08:30"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "08:32"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "08:34"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "08:36"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "08:37"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "08:38"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "08:39"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "08:40"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "08:41"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "08:43"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "08:44"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-S-04",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "S",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "10:07"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "10:09"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "10:10"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "10:12"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "10:15"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "10:16"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "10:18"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "10:20"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "10:21"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "10:22"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "10:23"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "10:25"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "10:27"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "10:28"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "10:30"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "10:32"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "10:34"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "10:35"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "10:36"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "10:37"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "10:38"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "10:39"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "10:41"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "10:42"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-S-05",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "11:26"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "11:28"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "11:29"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "11:31"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "11:34"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "11:35"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "11:37"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "11:39"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "11:40"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "11:41"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "11:42"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "11:44"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "11:46"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "11:47"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "11:49"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "11:51"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "11:53"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "11:54"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "11:55"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "11:56"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "11:57"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "11:58"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "12:00"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "12:01"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-S-06",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "13:13"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "13:15"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "13:16"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "13:18"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "13:21"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "13:22"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "13:24"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "13:26"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "13:27"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "13:28"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "13:29"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "13:31"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "13:33"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "13:34"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "13:36"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "13:38"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "13:40"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "13:41"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "13:42"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "13:43"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "13:44"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "13:45"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "13:47"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "13:48"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-S-07",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "S",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "15:11"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "15:13"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "15:14"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "15:16"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "15:19"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "15:20"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "15:22"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "15:24"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "15:27"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "15:28"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "15:30"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "15:32"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "15:34"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "15:35"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "15:36"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "15:37"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "15:38"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "15:39"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "15:41"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "15:42"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-S-08",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "16:25"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "16:27"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "16:28"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "16:30"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "16:33"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "16:34"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "16:36"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "16:38"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "16:39"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "16:40"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "16:41"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "16:43"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "16:45"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "16:46"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "16:48"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "16:50"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "16:52"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "16:53"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "16:54"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "16:55"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "16:56"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "16:57"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "16:59"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-3-S-09",
+      "line": "41",
+      "direction": 1,
+      "variant": "3",
+      "service_code": "S",
+      "route_pattern_id": "041-1-3",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "18:13"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "18:15"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "18:16"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "18:18"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "18:21"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "18:22"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "18:24"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "18:26"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "18:29"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "18:30"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "18:32"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "18:34"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "18:36"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "18:37"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "18:38"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "18:39"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "18:40"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "18:41"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "18:43"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "18:44"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-S-10",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "20:00"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "20:02"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "20:03"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "20:05"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "20:08"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "20:09"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "20:11"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "20:13"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "20:14"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "20:15"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "20:16"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "20:18"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "20:20"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "20:21"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "20:23"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "20:25"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "20:27"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "20:28"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "20:29"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "20:30"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "20:31"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "20:32"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "20:34"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "20:35"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-N-01",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "N",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "06:30"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "06:32"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "06:33"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "06:35"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "06:38"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "06:39"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "06:41"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "06:43"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "06:44"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "06:45"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "06:46"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "06:48"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "06:50"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "06:51"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "06:53"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "06:55"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "06:57"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "06:58"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "06:59"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "07:00"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "07:01"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "07:02"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "07:04"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "07:05"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-N-02",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "08:29"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "08:31"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "08:32"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "08:34"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "08:37"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "08:38"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "08:40"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "08:42"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "08:43"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "08:44"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "08:45"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "08:47"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "08:49"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "08:50"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "08:52"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "08:54"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "08:56"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "08:57"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "08:58"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "08:59"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "09:00"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "09:01"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "09:03"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "09:04"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-N-03",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "N",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "10:06"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "10:08"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "10:09"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "10:11"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "10:14"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "10:15"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "10:17"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "10:19"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "10:20"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "10:21"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "10:22"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "10:24"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "10:26"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "10:27"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "10:29"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "10:31"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "10:33"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "10:34"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "10:35"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "10:36"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "10:37"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "10:38"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "10:40"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "10:41"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-N-04",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "12:00"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "12:02"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "12:03"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "12:05"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "12:08"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "12:09"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "12:11"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "12:13"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "12:14"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "12:15"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "12:16"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "12:18"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "12:20"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "12:21"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "12:23"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "12:25"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "12:27"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "12:28"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "12:29"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "12:30"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "12:31"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "12:32"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "12:34"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "12:35"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-N-05",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "N",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "13:44"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "13:46"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "13:47"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "13:49"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "13:52"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "13:53"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "13:55"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "13:57"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "14:00"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "14:01"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "14:03"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "14:05"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "14:07"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "14:08"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "14:09"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "14:10"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "14:11"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "14:12"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "14:14"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "14:15"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-2-N-06",
+      "line": "41",
+      "direction": 1,
+      "variant": "2",
+      "service_code": "N",
+      "route_pattern_id": "041-1-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "15:38"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "15:40"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "15:41"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "15:43"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "15:46"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2203",
+          "time": "15:47"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2204",
+          "time": "15:49"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2205",
+          "time": "15:51"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "15:54"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "15:55"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "15:57"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "15:59"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "16:01"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "16:02"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "16:03"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "16:04"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "16:05"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "16:06"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "16:08"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "16:09"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-N-07",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "17:16"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "17:18"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "17:19"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "17:21"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "17:24"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "17:25"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "17:27"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "17:29"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "17:30"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "17:31"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "17:32"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "17:34"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "17:36"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "17:37"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "17:39"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "17:41"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "17:43"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "17:44"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "17:45"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "17:46"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "17:47"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "17:48"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "17:50"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "17:51"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-N-08",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "19:15"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "19:17"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "19:18"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "19:20"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "19:23"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "19:24"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "19:26"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "19:28"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "19:29"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "19:30"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "19:31"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "19:33"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "19:35"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "19:36"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "19:38"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "19:40"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "19:42"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "19:43"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "19:44"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "19:45"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "19:46"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "19:47"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "19:49"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "19:50"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-SW-01",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "SW",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "08:09"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "08:11"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "08:12"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "08:14"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "08:17"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "08:18"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "08:20"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "08:22"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "08:23"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "08:24"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "08:25"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "08:27"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "08:29"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "08:30"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "08:32"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "08:34"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "08:36"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "08:37"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "08:38"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "08:39"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "08:40"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "08:41"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "08:43"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "08:44"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-1-SW-02",
+      "line": "41",
+      "direction": 1,
+      "variant": "1",
+      "service_code": "SW",
+      "route_pattern_id": "041-1-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "10:07"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "10:09"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "10:10"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2174",
+          "time": "10:12"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "10:15"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "10:16"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "10:18"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "10:20"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "10:21"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "10:22"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "10:23"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "10:25"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "10:27"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "10:28"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "10:30"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "10:32"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "10:34"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "10:35"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "10:36"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "10:37"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "10:38"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "10:39"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "10:41"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "10:42"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-1-0-SW-03",
+      "line": "41",
+      "direction": 1,
+      "variant": "0",
+      "service_code": "SW",
+      "route_pattern_id": "041-1-0",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "0510",
+          "time": "11:26"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "0511",
+          "time": "11:28"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "0512",
+          "time": "11:29"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "2175",
+          "time": "11:31"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "2177",
+          "time": "11:34"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0688",
+          "time": "11:35"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0689",
+          "time": "11:37"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0690",
+          "time": "11:39"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0691",
+          "time": "11:40"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0692",
+          "time": "11:41"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0693",
+          "time": "11:42"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0173",
+          "time": "11:44"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "0174",
+          "time": "11:46"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "0199",
+          "time": "11:47"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "0201",
+          "time": "11:49"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "0202",
+          "time": "11:51"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "0492",
+          "time": "11:53"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "0493",
+          "time": "11:54"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "0494",
+          "time": "11:55"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1589",
+          "time": "11:56"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "1587",
+          "time": "11:57"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "1575",
+          "time": "11:58"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "2026",
+          "time": "12:00"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3307",
+          "time": "12:01"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-R-01",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "R",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "05:29"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "05:31"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "05:33"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "05:34"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "05:35"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "05:36"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "05:37"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "05:38"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "05:40"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "05:42"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "05:44"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "05:47"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "05:48"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "05:49"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "05:52"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "05:54"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "05:57"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "05:59"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "06:00"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "06:02"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-R-02",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "06:49"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "06:51"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "06:53"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "06:54"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "06:55"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "06:56"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "06:57"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "06:58"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "07:00"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "07:02"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "07:04"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "07:07"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "07:09"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "07:11"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "07:12"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "07:13"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "07:15"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "07:17"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "07:18"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "07:20"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "07:23"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "07:25"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "07:26"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "07:28"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-R-03",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "08:34"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "08:36"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "08:38"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "08:39"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "08:40"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "08:41"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "08:42"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "08:43"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "08:45"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "08:47"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "08:49"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "08:52"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "08:54"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "08:56"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "08:57"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "08:58"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "09:00"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "09:02"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "09:03"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "09:05"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "09:08"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "09:10"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "09:11"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "09:13"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-3-R-04",
+      "line": "41",
+      "direction": 2,
+      "variant": "3",
+      "service_code": "R",
+      "route_pattern_id": "041-2-3",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "10:05"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "10:07"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "10:09"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "10:10"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "10:11"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "10:12"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "10:13"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "10:14"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "10:16"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "10:18"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "10:20"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "10:23"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "10:24"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "10:25"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "10:28"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "10:30"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "10:34"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "10:36"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "10:37"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "10:39"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-R-05",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "11:46"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "11:48"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "11:50"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "11:51"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "11:52"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "11:53"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "11:54"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "11:55"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "11:57"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "11:59"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "12:01"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "12:04"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "12:06"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "12:08"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "12:09"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "12:10"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "12:12"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "12:14"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "12:15"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "12:17"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "12:20"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "12:22"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "12:23"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "12:25"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-R-06",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "R",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "13:17"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "13:19"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "13:21"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "13:22"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "13:23"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "13:24"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "13:25"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "13:26"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "13:28"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "13:30"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "13:32"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "13:35"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "13:36"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "13:37"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "13:40"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "13:42"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "13:45"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "13:47"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "13:48"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "13:50"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-R-07",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "R",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "14:41"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "14:43"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "14:45"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "14:46"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "14:47"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "14:48"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "14:49"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "14:50"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "14:52"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "14:54"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "14:56"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "14:59"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "15:01"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "15:03"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "15:04"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "15:05"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "15:07"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "15:09"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "15:10"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "15:12"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "15:16"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "15:18"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "15:19"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "15:21"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-R-08",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "R",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "16:13"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "16:15"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "16:17"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "16:18"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "16:19"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "16:20"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "16:21"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "16:22"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "16:24"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "16:26"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "16:28"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "16:31"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "16:33"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "16:35"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "16:36"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "16:37"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "16:39"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "16:41"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "16:42"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "16:44"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "16:48"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "16:50"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "16:51"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "16:53"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-R-09",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "18:05"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "18:07"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "18:09"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "18:10"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "18:11"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "18:12"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "18:13"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "18:14"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "18:16"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "18:18"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "18:20"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "18:23"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "18:25"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "18:27"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "18:28"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "18:29"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "18:31"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "18:33"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "18:34"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "18:36"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "18:39"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "18:41"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "18:42"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "18:44"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-R-10",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "R",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "19:36"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "19:38"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "19:40"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "19:41"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "19:42"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "19:43"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "19:44"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "19:45"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "19:47"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "19:49"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "19:51"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "19:54"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "19:55"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "19:56"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "19:59"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "20:01"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "20:04"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "20:06"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "20:07"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "20:09"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-R-11",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "R",
+      "route_pattern_id": "041-2-0-p2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "21:00"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "21:02"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "21:04"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "21:05"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "21:06"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "21:07"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "21:08"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "21:09"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "21:11"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "21:13"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "21:15"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "21:18"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "21:20"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "21:22"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "21:23"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "21:24"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "21:26"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "21:28"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "21:29"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "21:31"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "21:35"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "21:37"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "21:38"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "21:40"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-S-01",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "S",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "05:37"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "05:39"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "05:41"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "05:42"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "05:43"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "05:44"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "05:45"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "05:46"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "05:48"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "05:50"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "05:52"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "05:55"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "05:57"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "05:59"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "06:00"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "06:01"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "06:03"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "06:05"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "06:06"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "06:08"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "06:12"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "06:14"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "06:15"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "06:17"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-S-02",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "S",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "07:14"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "07:16"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "07:18"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "07:19"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "07:20"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "07:21"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "07:22"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "07:23"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "07:25"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "07:27"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "07:29"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "07:32"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "07:34"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "07:36"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "07:37"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "07:38"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "07:40"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "07:42"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "07:43"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "07:45"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "07:49"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "07:51"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "07:52"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "07:54"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-S-03",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "08:58"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "09:00"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "09:02"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "09:03"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "09:04"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "09:05"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "09:06"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "09:07"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "09:09"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "09:11"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "09:13"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "09:16"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "09:18"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "09:20"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "09:21"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "09:22"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "09:24"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "09:26"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "09:27"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "09:29"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "09:32"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "09:34"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "09:35"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "09:37"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-S-04",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "S",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "10:49"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "10:51"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "10:53"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "10:54"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "10:55"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "10:56"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "10:57"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "10:58"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "11:00"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "11:02"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "11:04"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "11:07"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "11:08"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "11:09"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "11:12"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "11:14"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "11:17"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "11:19"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "11:20"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "11:22"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-S-05",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "12:19"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "12:21"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "12:23"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "12:24"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "12:25"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "12:26"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "12:27"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "12:28"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "12:30"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "12:32"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "12:34"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "12:37"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "12:39"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "12:41"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "12:42"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "12:43"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "12:45"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "12:47"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "12:48"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "12:50"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "12:53"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "12:55"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "12:56"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "12:58"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-S-06",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "14:02"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "14:04"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "14:06"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "14:07"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "14:08"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "14:09"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "14:10"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "14:11"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "14:13"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "14:15"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "14:17"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "14:20"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "14:22"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "14:24"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "14:25"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "14:26"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "14:28"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "14:30"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "14:31"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "14:33"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "14:36"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "14:38"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "14:39"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "14:41"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-S-07",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "S",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "15:48"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "15:50"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "15:52"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "15:53"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "15:54"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "15:55"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "15:56"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "15:57"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "15:59"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "16:01"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "16:03"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "16:06"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "16:07"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "16:08"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "16:11"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "16:13"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "16:16"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "16:18"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "16:19"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "16:21"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-S-08",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "S",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "17:18"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "17:20"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "17:22"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "17:23"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "17:24"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "17:25"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "17:26"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "17:27"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "17:29"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "17:31"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "17:33"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "17:36"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "17:38"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "17:40"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "17:41"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "17:42"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "17:44"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "17:46"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "17:47"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "17:49"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "17:53"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "17:55"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "17:56"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "17:58"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-S-09",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "S",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "18:57"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "18:59"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "19:01"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "19:02"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "19:03"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "19:04"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "19:05"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "19:06"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "19:08"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "19:10"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "19:12"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "19:15"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "19:16"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "19:17"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "19:20"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "19:22"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "19:25"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "19:27"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "19:28"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "19:30"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-S-10",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "S",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "20:42"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "20:44"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "20:46"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "20:47"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "20:48"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "20:49"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "20:50"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "20:51"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "20:53"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "20:55"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "20:57"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "21:00"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "21:02"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "21:04"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "21:05"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "21:06"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "21:08"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "21:10"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "21:11"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "21:13"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "21:16"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "21:18"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "21:19"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "21:21"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-N-01",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "07:15"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "07:17"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "07:19"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "07:20"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "07:21"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "07:22"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "07:23"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "07:24"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "07:26"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "07:28"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "07:30"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "07:33"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "07:35"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "07:37"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "07:38"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "07:39"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "07:41"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "07:43"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "07:44"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "07:46"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "07:49"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "07:51"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "07:52"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "07:54"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-N-02",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "N",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "09:17"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "09:19"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "09:21"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "09:22"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "09:23"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "09:24"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "09:25"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "09:26"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "09:28"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "09:30"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "09:32"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "09:35"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "09:36"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "09:37"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "09:40"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "09:42"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "09:45"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "09:47"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "09:48"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "09:50"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-3-N-03",
+      "line": "41",
+      "direction": 2,
+      "variant": "3",
+      "service_code": "N",
+      "route_pattern_id": "041-2-3",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "10:51"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "10:53"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "10:55"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "10:56"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "10:57"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "10:58"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "10:59"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "11:00"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "11:02"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "11:04"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "11:06"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "11:09"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "11:10"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "11:11"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "11:14"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "11:16"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "11:20"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "11:22"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "11:23"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "11:25"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-N-04",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "N",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "12:48"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "12:50"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "12:52"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "12:53"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "12:54"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "12:55"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "12:56"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "12:57"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "12:59"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "13:01"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "13:03"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "13:06"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "13:08"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "13:10"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "13:11"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "13:12"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "13:14"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "13:16"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "13:17"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "13:19"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "13:23"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "13:25"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "13:26"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "13:28"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-N-05",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "14:24"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "14:26"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "14:28"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "14:29"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "14:30"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "14:31"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "14:32"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "14:33"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "14:35"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "14:37"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "14:39"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "14:42"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "14:44"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "14:46"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "14:47"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "14:48"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "14:50"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "14:52"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "14:53"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "14:55"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "14:58"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "15:00"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "15:01"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "15:03"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-N-06",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "16:21"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "16:23"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "16:25"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "16:26"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "16:27"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "16:28"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "16:29"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "16:30"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "16:32"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "16:34"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "16:36"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "16:39"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "16:41"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "16:43"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "16:44"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "16:45"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "16:47"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "16:49"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "16:50"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "16:52"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "16:55"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "16:57"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "16:58"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-N-07",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "18:01"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "18:03"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "18:05"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "18:06"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "18:07"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "18:08"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "18:09"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "18:10"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "18:12"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "18:14"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "18:16"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "18:19"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "18:21"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "18:23"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "18:24"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "18:25"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "18:27"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "18:29"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "18:30"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "18:32"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "18:35"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "18:37"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "18:38"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "18:40"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-N-08",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "N",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "20:03"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "20:05"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "20:07"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "20:08"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "20:09"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "20:10"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "20:11"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "20:12"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "20:14"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "20:16"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "20:18"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "20:21"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "20:23"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "20:25"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "20:26"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "20:27"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "20:29"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "20:31"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "20:32"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "20:34"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "20:37"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "20:39"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "20:40"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "20:42"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-1-SW-01",
+      "line": "41",
+      "direction": 2,
+      "variant": "1",
+      "service_code": "SW",
+      "route_pattern_id": "041-2-1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "07:14"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "07:16"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "07:18"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "07:19"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "07:20"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "07:21"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "07:22"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "07:23"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "07:25"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "07:27"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "07:29"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "07:32"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "07:34"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "07:36"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "07:37"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "07:38"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "07:40"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "07:42"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "07:43"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "07:45"
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2173",
+          "time": "07:49"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "07:51"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "07:52"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "07:54"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-SW-02",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "SW",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "08:58"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "09:00"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "09:02"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "09:03"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "09:04"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "09:05"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "09:06"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "09:07"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "09:09"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "09:11"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "09:13"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "09:16"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "09:18"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "09:20"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "09:21"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "09:22"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "09:24"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "09:26"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "09:27"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "09:29"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "09:32"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "09:34"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "09:35"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "09:37"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-2-SW-03",
+      "line": "41",
+      "direction": 2,
+      "variant": "2",
+      "service_code": "SW",
+      "route_pattern_id": "041-2-2",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "10:49"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "10:51"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "10:53"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "10:54"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "10:55"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "10:56"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "10:57"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "10:58"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "11:00"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "11:02"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "11:04"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "11:07"
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "0685",
+          "time": "11:08"
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "0686",
+          "time": "11:09"
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "0687",
+          "time": "11:12"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "11:14"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "11:17"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "11:19"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "11:20"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "11:22"
+        }
+      ]
+    },
+    {
+      "trip_id": "041-2-0-SW-04",
+      "line": "41",
+      "direction": 2,
+      "variant": "0",
+      "service_code": "SW",
+      "route_pattern_id": "041-2-0-p1",
+      "stop_times": [
+        {
+          "stop_sequence": 1,
+          "stop_id": "2025",
+          "time": "12:19"
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2027",
+          "time": "12:21"
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1576",
+          "time": "12:23"
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "1586",
+          "time": "12:24"
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1588",
+          "time": "12:25"
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "0537",
+          "time": "12:26"
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "0538",
+          "time": "12:27"
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "0225",
+          "time": "12:28"
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "0226",
+          "time": "12:30"
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "0227",
+          "time": "12:32"
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "0228",
+          "time": "12:34"
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "0238",
+          "time": "12:37"
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "0239",
+          "time": "12:39"
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2179",
+          "time": "12:41"
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2180",
+          "time": "12:42"
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "2181",
+          "time": "12:43"
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2182",
+          "time": "12:45"
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "2183",
+          "time": "12:47"
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2184",
+          "time": "12:48"
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2178",
+          "time": "12:50"
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "2176",
+          "time": "12:53"
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "0553",
+          "time": "12:55"
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "0554",
+          "time": "12:56"
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "0555",
+          "time": "12:58"
+        }
+      ]
+    }
+  ]
+}

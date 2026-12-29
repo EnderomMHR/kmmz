@@ -1,0 +1,17 @@
+# P.A.M. - Linia 41.xlsx, Arkusz1. Lossless reconstruction of stop times.
+# Header 7 characters: original variant digit; day r/s/n/h; course ordinal base36(2); departure minute base36(3).
+# PATTERN per direction and travel variant: 28 two-character base36 offsets, "--" means not served. Each offset is measured from the first scheduled stop.
+# The eight direction 2 Sunday IDs in the workbook use S despite the section heading NIEDZIELE; stored as N to avoid mixing with Saturdays.
+# Workbook ID 041-2-0-R-11 actually calls at Klucze Boleslawska (B path) rather than Klucze Kosciol. Keep its original ID, use B pattern and show B where relevant.
+DIRECTION 1
+HEADERS 1r0107z,2r020a4,1r030ck,0r040fm,2r050il,0r060kr,3r070n6,1r080pu,0r090sz,0r0a0va,3r0b0xp,2s0108c,1s020al,0s030dl,1s040gv,0s050j2,0s060m1,2s070pb,0s080rd,3s090ud,0s0a0xc,1n010au,0n020e5,1n030gu,0n040k0,2n050mw,2n060q2,0n070ss,0n080w3,0h010dl,1h020gv,0h030j2
+PATTERN 0 000203--0508------090b0d0e0f0g0i0k0l0n0p0r0s0t0u0v0w0y0z
+PATTERN 1 00020305--08------090b0d0e0f0g0i0k0l0n0p0r0s0t0u0v0w0y0z
+PATTERN 2 000203--0508090b0d--------------0g0h0j0l0n0o0p0q0r0s0u0v
+PATTERN 3 00020305--08090b0d--------------0g0h0j0l0n0o0p0q0r0s0u0v
+DIRECTION 2
+HEADERS 2r01095,0r020bd,0r030ea,3r040gt,0r050jm,2r060m5,1r070oh,1r080r1,0r090u5,2r0a0wo,0r0b0z0,1s0109d,1s020c2,0s030ey,2s040i1,0s050kj,0s060ne,2s070qc,1s080su,2s090vl,0s0a0yi,0n010c3,2n020fh,3n030i3,1n040lc,0n050o0,0n060r9,0n070u1,0n080xf,1h010c2,0h020ey,2h030i1,0h040kj
+PATTERN 0 00020405060708090b0d0f0i------0k0m0n0o0q0s0t0v0y--101113
+PATTERN 1 00020405060708090b0d0f0i------0k0m0n0o0q0s0t0v--0z111214
+PATTERN 2 00020405060708090b0d0f0i0j0k0n--------------0p0s--0u0v0x
+PATTERN 3 00020405060708090b0d0f0i0j0k0n--------------0p--0t0v0w0y
