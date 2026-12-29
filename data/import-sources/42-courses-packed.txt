@@ -1,0 +1,25 @@
+# KMMZ LINE 42 - LOSSLESS EXCEL SOURCE: P.A.M. - Linia 42.xlsx / Arkusz1.
+# Full scheduled source in 14 reusable minute-offset patterns. Original course IDs retained.
+# HEADERS: each trip = variant digit, pattern letter, service r/s/n/h, ordinal base36(2), first minute of day base36(3).
+# PATTERN key = variant digit + letter, value = per-position (36 stops) 2-char base36 minute offsets from that trip first stop; -- means not served.
+# Direction 1: Ryczówek/Chechło -> Olkusz, 36 positional stops. Direction 2: Olkusz -> Chechło/Ryczówek, 36 positional stops.
+# The page linie/42.html wrongly points its 0201 stop to the line 41 timetable; it is corrected separately.
+# Stop/time values are verified against the uploaded Excel for every course. Keep sheet 2 special-date schedules out of general-day timetables.
+DIRECTION 1
+HEADERS 0ar0105d,1ar02073,0br0308d,4ar0408r,0ar050a3,3ar060at,0br070bb,3ar080cg,0br090df,1ar0a0em,3ar0b0f3,0br0c0g4,0ar0d0hx,0br0e0jg,0br0f0l6,1ar0g0ms,0br0h0mz,0ar0i0np,0br0j0pu,0ar0k0qi,2ar0l0r9,0br0m0sl,1ar0n0uc,3ar0o0uk,0br0p0vo,2ar0q0wx,0br0r0yl,2ar0s10k,0as0105d,2as02073,0bs0308h,0bs040a1,3bs050ci,1as060do,0bs070eb,0bs080fz,0bs090ij,0bs0a0lm,5as0b0nc,0as0c0oj,0bs0d0pu,1as0e0ri,0as0f0sj,0bs0g0u6,0bs0h0xn,2as0i10q,0bn010a0,2an020dc,0bn030ga,0bn040j0,0bn050lv,2an060oz,0bn070ru,2an080v0,0bn090xw,0ah010dc,0bh020gj,0bh030ja,0bh040mi,0ah050pl
+PATTERN 0a 00010207090a0b0c0d0e0f0g0h0i0j--0m0o0q0r0t0w0x0z11141517191b1c1d1e1f1g1h
+PATTERN 1a 000102------------------------0406080a0b0d0g0h0j0l0o0p0r0t0v0w0x0y0z1011
+PATTERN 0b --------------0001020304050607--0a0c0e0f0h0k0l0n0p0s0t0v0x0z101112131415
+PATTERN 4a 000102------------------------0406080a0b--------------------------------
+PATTERN 3a --------------0001020304050607--0a0c0e0f--------------------------------
+PATTERN 2a 00010207------------090a0b0c0d--0g0i0k0l0n0q0r0t0v0y0z111315161718191a1b
+PATTERN 3b 00010207090a0b0c0d0e0f0g0h0i0j--0m0o0q0r--------------------------------
+PATTERN 5a 00010207------------090a0b0c0d--0g0i0k0l--------------------------------
+DIRECTION 2
+HEADERS 0ar0106y,2ar0207k,1ar03088,0br0409u,0ar0509y,0br060bo,0ar070bz,1ar080d0,0br090el,0ar0a0eq,2ar0b0g4,0ar0c0i2,0ar0d0jm,3ar0e0ku,0br0f0mi,2ar0g0mh,0ar0h0nv,1ar0i0ox,2ar0j0pu,0ar0k0r1,1ar0l0sr,0ar0m0t9,0ar0n0ty,1br0o0vo,2ar0p0vi,0ar0q0xc,2ar0r0z0,0ar0s0zw,0as01073,0as0208i,3as030a0,3as040bl,0bs050dh,0as060eq,0as070h7,0as080jz,1as090lo,2as0a0ng,0bs0b0p0,3as0c0q1,2as0d0r3,0as0e0sn,0as0f0u4,0as0g0vq,1as0h0z5,1an010bc,0an020eq,0an030hh,0an040kg,3an050ng,0an060qk,3an070ta,0an080wi,0an090z6,0ah010f0,0ah020hx,0ah030ku,1ah040nw,0ah050r6
+PATTERN 0a 00010203040506080a0c0f0g0h0k0m0q0s0t0v0x--1011121315161718--------------
+PATTERN 2a 00010203040506080a0c0f0g0h0k0m0q0s0t0v0x0z------------------------101112
+PATTERN 1a 00010203040506080a0c0f0g0h0k0m0q0s0t0v0x--1011121315161718191a1b1d1i1j1k
+PATTERN 0b --------------------------------00010305--08090a0b0d0e0f0g--------------
+PATTERN 3a 00010203040506080a0c0f0g0h0k0m0q0s0t0v0x--10111213------------15171c1d1e
+PATTERN 1b --------------------------------00010305--08090a0b0d0e0f0g0h0i0j0l0q0r0s
