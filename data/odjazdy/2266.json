@@ -1,0 +1,606 @@
+{
+  "stop_id": "2266",
+  "stop_name": "Chechło Hutnicza",
+  "platform": "1",
+  "departures": [
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "holiday",
+      "time": "08:11",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "holiday",
+      "time": "09:43",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "holiday",
+      "time": "11:28",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "holiday",
+      "time": "13:13",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "holiday",
+      "time": "15:03",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "holiday",
+      "time": "15:32",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "holiday",
+      "time": "17:01",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "saturday",
+      "time": "03:24",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "04:58",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "05:49",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Klucze Park",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "saturday",
+      "time": "07:41",
+      "symbols": [
+        "K"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "08:20",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "09:33",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "11:02",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "12:42",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "13:43",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "saturday",
+      "time": "14:54",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "15:15",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "saturday",
+      "time": "17:18",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "17:54",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "18:47",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "19:45",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "saturday",
+      "time": "21:48",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "07:31",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "09:33",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "11:12",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "12:59",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "16:39",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "20:13",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "sunday",
+      "time": "21:49",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "workday",
+      "time": "03:24",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "04:53",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "05:39",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "06:09",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "workday",
+      "time": "06:14",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "06:41",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "07:15",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "07:54",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "08:31",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "09:00",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "09:33",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "workday",
+      "time": "10:56",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "11:33",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "12:29",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "13:45",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "workday",
+      "time": "14:24",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "15:02",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "15:40",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/2266-olkusz.html",
+      "day_type": "workday",
+      "time": "16:05",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "16:56",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "17:58",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "18:16",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "18:41",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "19:15",
+      "symbols": [
+        "R"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "20:43",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "display_direction": "Chechło Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/2266-chechlo.html",
+      "day_type": "workday",
+      "time": "22:15",
+      "symbols": []
+    }
+  ],
+  "served_lines": [
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "page": "rozklady/42/2266-olkusz.html"
+    },
+    {
+      "line": "42",
+      "main_direction": "Chechło Pętla",
+      "page": "rozklady/42/2266-chechlo.html"
+    }
+  ],
+  "legends": {
+    "42": {
+      "R": "do: Ryczówek Pętla",
+      "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
+      "G": "przez: Ryczówek Kolonia Godawica, z pominięciem: Chechło Tartak – Chechło"
+    }
+  }
+}

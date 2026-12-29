@@ -1,0 +1,101 @@
+{
+  "stop_id": "0562",
+  "stop_name": "Ryczówek Kolonia Godawica",
+  "platform": "2",
+  "departures": [
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "saturday",
+      "time": "14:39",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "saturday",
+      "time": "16:50",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "05:07",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "10:15",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "14:04",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "16:05",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "19:29",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "display_direction": "Ryczówek Pętla",
+      "direction_slug": "chechlo",
+      "page": "rozklady/42/0562-chechlo.html",
+      "day_type": "workday",
+      "time": "21:35",
+      "symbols": []
+    }
+  ],
+  "served_lines": [
+    {
+      "line": "42",
+      "main_direction": "Ryczówek Pętla",
+      "page": "rozklady/42/0562-chechlo.html"
+    }
+  ],
+  "legends": {
+    "42": {
+      "R": "do: Ryczówek Pętla",
+      "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
+      "G": "przez: Ryczówek Kolonia Godawica, z pominięciem: Chechło Tartak – Chechło"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "stop_id": "0502",
+  "stop_name": "Ryczówek Kolonia Godawica",
+  "platform": "1",
+  "departures": [
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "saturday",
+      "time": "08:16",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "saturday",
+      "time": "16:34",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "workday",
+      "time": "04:19",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Klucze Park",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "workday",
+      "time": "05:19",
+      "symbols": [
+        "K"
+      ]
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "workday",
+      "time": "08:50",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "workday",
+      "time": "13:44",
+      "symbols": []
+    },
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "display_direction": "Olkusz Orzeszkowej",
+      "direction_slug": "olkusz",
+      "page": "rozklady/42/0502-olkusz.html",
+      "day_type": "workday",
+      "time": "18:16",
+      "symbols": []
+    }
+  ],
+  "served_lines": [
+    {
+      "line": "42",
+      "main_direction": "Olkusz Orzeszkowej",
+      "page": "rozklady/42/0502-olkusz.html"
+    }
+  ],
+  "legends": {
+    "42": {
+      "G": "przez: Ryczówek Kolonia Godawica, z pominięciem: Chechło – Chechło Tartak",
+      "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
+      "K": "do: Klucze Park"
+    }
+  }
+}
