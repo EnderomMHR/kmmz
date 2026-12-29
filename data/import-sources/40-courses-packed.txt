@@ -1,0 +1,14 @@
+# Line 40, source: P.A.M. - Linia 40.xlsx / Arkusz1
+# Each 7-char header: variant (1), day (r/s/n/h), ordinal base36(2), first minute base36(3).
+# For each direction/variant, a 68-character pattern follows: 2-char base36 minute offsets; -- = not served.
+# Stops correspond to the 34 original per-direction positions in linie/40.html.
+DIRECTION 1
+HEADERS 0r01076,0r0208m,1r030ao,2r040c8,1r050cs,0r060e7,0r070fq,0r080hj,2r090jl,2r0a0ks,0r0b0l8,0r0c0mr,1r0d0p1,2r0e0q3,0r0f0ro,0r0g0sd,2r0h0ur,0r0i0vx,0r0j0ww,0r0k0zq,0s0108r,0s020c4,2s030fg,0s040i1,0s050le,2s060ow,0s070rh,0s080uu,0s090yc,0n0108r,1n020c9,2n030f6,0n040hm,0n050l4,1n060ow,2n070rt,0n080tz,0n090ws,0h010c4,2h020fg,0h030i1,0h040le
+PATTERN 0 00010304060c0f0g0i0k0m0n0o0p0q0r0u0v0w0x0y0z10111214151718191a1b1c1e
+PATTERN 1 00010304060c0f0g0i0k0m0n0o0p0q0r0u0v0w0x0y0z------------------------
+PATTERN 2 00010304060c0f0g0i0k0m0n0o0p0q0r------------------------------------
+DIRECTION 2
+HEADERS 0r0108y,0r020ar,1r030bp,2r040d0,1r050dx,0r060fv,0r070hv,0r080jb,2r090ke,2r0a0lk,0r0b0ms,0r0c0of,1r0d0qe,2r0e0rl,0r0f0t6,0r0g0u8,2r0h0vs,0r0i0xk,0r0j0yv,0r0k116,0s010ak,0s020dw,2s030gh,0s040jk,0s050nc,2s060px,0s070t0,0s080ws,0s09100,0n010af,1n020e2,2n030g2,0n040ja,0n050nc,1n060q0,2n070su,0n080uj,0n090yb,0h010dw,2h020gh,0h030jk,0h040mx
+PATTERN 0 000203040506080a0b0d0e0f0g0h0j0k0l0n0p0q0r0s0t0v0w0y101113191b1d1e1f
+PATTERN 1 ------------------------000103040507090a0b0c0d0f0g0i0k0l0n0t0v0x0y0z
+PATTERN 2 ------------------------------------00010203040607090b0c0e0k0m0o0p0q
