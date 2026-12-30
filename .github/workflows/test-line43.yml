@@ -1,0 +1,44 @@
+name: Validate full line 43 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/43.json'
+      - 'data/trips/043.json'
+      - 'data/import-config/43.json'
+      - 'data/import-sources/43-courses-packed.txt'
+      - 'tools/test-line43-import.js'
+      - '.github/workflows/test-line43.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/43.json'
+      - 'data/trips/043.json'
+      - 'data/import-config/43.json'
+      - 'data/import-sources/43-courses-packed.txt'
+      - 'tools/test-line43-import.js'
+      - '.github/workflows/test-line43.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line43:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate data and JavaScript syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line43-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate the full timetable site
+        run: python tools/generate-rozklady.py > /tmp/line43-generated.log
+      - name: Verify all line 43 courses, departures and course panel
+        run: node tools/test-line43-import.js
+      - name: Verify shared map matching and other lines
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
