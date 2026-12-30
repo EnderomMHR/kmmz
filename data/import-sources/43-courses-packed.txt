@@ -1,0 +1,11 @@
+# P.A.M. - Linia 43.xlsx, Arkusz1. Exact compact source of every scheduled course.
+# Each 7-character header: variant (0); day r/s/n/h (=R/S/N/SW); ordinal base36(2); first stop minute base36(3).
+# PATTERN is 24 two-character base36 offsets measured from the first scheduled stop, in the same order as linie/43.html.
+# No variants or short turns: all 56 trips traverse all 24 stops of their direction, no omitted stops.
+# Arkusz2 contains supplementary date-specific tables and is reserved for a future special-day calendar.
+DIRECTION 1
+HEADERS 0r0106o,0r0208z,0r030b8,0r040eb,0r050h7,0r060jg,0r070lg,0r080p4,0r090rf,0r0a0to,0r0b0wr,0s01073,0s0209e,0s030bw,0s040f2,0s050hd,0s060jv,0s070n1,0s080pc,0n010dc,0n020gd,0n030jc,0n040md,0n050pc,0h010dc,0h020gd,0h030jc,0h040md
+PATTERN 00020305080a0b0d0e0f0g0h0i0j0k0m0n0p0r0t0u0v0w0x
+DIRECTION 2
+HEADERS 0r0107x,0r020a6,0r030c6,0r040fu,0r050i5,0r060ke,0r070nh,0r080qd,0r090sm,0r0a0um,0r0b0ya,0s01081,0s020ae,0s030dn,0s040g0,0s050id,0s060lm,0s070nz,0s080qo,0n010en,0n020hp,0n030kn,0n040np,0n050qo,0h010en,0h020hp,0h030kn,0h040np
+PATTERN 000102030406080a0c0e0g0h0i0j0k0l0n0p0q0s0w0y0z11
