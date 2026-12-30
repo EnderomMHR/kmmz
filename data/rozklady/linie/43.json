@@ -1,0 +1,2354 @@
+{
+  "line": "43",
+  "map_url": "https://enderommhr.github.io/kmmz/mapa.html",
+  "directions": [
+    {
+      "name": "Olkusz Orzeszkowej",
+      "slug": "olkusz",
+      "legend": {},
+      "legend_only_used_symbols": true,
+      "route_stops": [
+        {
+          "stop_id": "0510",
+          "stop_name": "Klucze Osada",
+          "platform": "2",
+          "file": "0510-olkusz.html"
+        },
+        {
+          "stop_id": "0511",
+          "stop_name": "Klucze Osiedle 30-Lecia",
+          "platform": "2",
+          "file": "0511-olkusz.html"
+        },
+        {
+          "stop_id": "0512",
+          "stop_name": "Klucze Park",
+          "platform": "2",
+          "file": "0512-olkusz.html"
+        },
+        {
+          "stop_id": "2174",
+          "stop_name": "Klucze Bolesławska",
+          "platform": "2",
+          "file": "2174-olkusz.html"
+        },
+        {
+          "stop_id": "2177",
+          "stop_name": "Bogucin Duży Skrzyżowanie",
+          "platform": "1",
+          "file": "2177-olkusz.html"
+        },
+        {
+          "stop_id": "2186",
+          "stop_name": "Bogucin Duży",
+          "platform": "2",
+          "file": "2186-olkusz.html"
+        },
+        {
+          "stop_id": "2187",
+          "stop_name": "Bogucin Duży Kiosk",
+          "platform": "1",
+          "file": "2187-olkusz.html"
+        },
+        {
+          "stop_id": "2189",
+          "stop_name": "Bogucin Mały Granica",
+          "platform": "1",
+          "file": "2189-olkusz.html"
+        },
+        {
+          "stop_id": "2191",
+          "stop_name": "Bogucin Mały Sklep",
+          "platform": "1",
+          "file": "2191-olkusz.html"
+        },
+        {
+          "stop_id": "2194",
+          "stop_name": "Bogucin Mały Podgrabie",
+          "platform": "2",
+          "file": "2194-olkusz.html"
+        },
+        {
+          "stop_id": "2196",
+          "stop_name": "Olkusz Podgrabie Przedszkole",
+          "platform": "2",
+          "file": "2196-olkusz.html"
+        },
+        {
+          "stop_id": "2198",
+          "stop_name": "Olkusz Podgrabie Jurajska",
+          "platform": "2",
+          "file": "2198-olkusz.html"
+        },
+        {
+          "stop_id": "2200",
+          "stop_name": "Olkusz Podgrabie",
+          "platform": "2",
+          "file": "2200-olkusz.html"
+        },
+        {
+          "stop_id": "2201",
+          "stop_name": "Olkusz Jasna",
+          "platform": "2",
+          "file": "2201-olkusz.html"
+        },
+        {
+          "stop_id": "0283",
+          "stop_name": "Olkusz Rabsztyńska",
+          "platform": "1",
+          "file": "0283-olkusz.html"
+        },
+        {
+          "stop_id": "0174",
+          "stop_name": "Olkusz Supersam",
+          "platform": "0",
+          "file": "0174-olkusz.html"
+        },
+        {
+          "stop_id": "0199",
+          "stop_name": "Olkusz Skarbek",
+          "platform": "2",
+          "file": "0199-olkusz.html"
+        },
+        {
+          "stop_id": "0201",
+          "stop_name": "Olkusz Dworzec PKP",
+          "platform": "1",
+          "file": "0201-olkusz.html"
+        },
+        {
+          "stop_id": "0202",
+          "stop_name": "Olkusz Wiadukt",
+          "platform": "1",
+          "file": "0202-olkusz.html"
+        },
+        {
+          "stop_id": "0492",
+          "stop_name": "Olkusz Baza PKS",
+          "platform": "1",
+          "file": "0492-olkusz.html"
+        },
+        {
+          "stop_id": "0493",
+          "stop_name": "Olkusz Owent",
+          "platform": "2",
+          "file": "0493-olkusz.html"
+        },
+        {
+          "stop_id": "0494",
+          "stop_name": "Olkusz ZUS",
+          "platform": "2",
+          "file": "0494-olkusz.html"
+        },
+        {
+          "stop_id": "0495",
+          "stop_name": "Olkusz Szpital",
+          "platform": "2",
+          "file": "0495-olkusz.html"
+        },
+        {
+          "stop_id": "0496",
+          "stop_name": "Olkusz Orzeszkowej",
+          "platform": "0",
+          "file": "0496-olkusz.html"
+        }
+      ],
+      "timetables": [
+        {
+          "stop_id": "0510",
+          "stop_name": "Klucze Osada",
+          "platform": "2",
+          "file": "0510-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:00",
+              "05:23",
+              "06:44",
+              "08:35",
+              "10:19",
+              "11:40",
+              "12:52",
+              "15:04",
+              "16:27",
+              "17:48",
+              "19:39"
+            ],
+            "saturday": [
+              "04:15",
+              "05:38",
+              "07:08",
+              "09:02",
+              "10:25",
+              "11:55",
+              "13:49",
+              "15:12"
+            ],
+            "sunday": [
+              "08:00",
+              "09:49",
+              "11:36",
+              "13:25",
+              "15:12"
+            ],
+            "holiday": [
+              "08:00",
+              "09:49",
+              "11:36",
+              "13:25"
+            ]
+          }
+        },
+        {
+          "stop_id": "0511",
+          "stop_name": "Klucze Osiedle 30-Lecia",
+          "platform": "2",
+          "file": "0511-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:02",
+              "05:25",
+              "06:46",
+              "08:37",
+              "10:21",
+              "11:42",
+              "12:54",
+              "15:06",
+              "16:29",
+              "17:50",
+              "19:41"
+            ],
+            "saturday": [
+              "04:17",
+              "05:40",
+              "07:10",
+              "09:04",
+              "10:27",
+              "11:57",
+              "13:51",
+              "15:14"
+            ],
+            "sunday": [
+              "08:02",
+              "09:51",
+              "11:38",
+              "13:27",
+              "15:14"
+            ],
+            "holiday": [
+              "08:02",
+              "09:51",
+              "11:38",
+              "13:27"
+            ]
+          }
+        },
+        {
+          "stop_id": "0512",
+          "stop_name": "Klucze Park",
+          "platform": "2",
+          "file": "0512-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:03",
+              "05:26",
+              "06:47",
+              "08:38",
+              "10:22",
+              "11:43",
+              "12:55",
+              "15:07",
+              "16:30",
+              "17:51",
+              "19:42"
+            ],
+            "saturday": [
+              "04:18",
+              "05:41",
+              "07:11",
+              "09:05",
+              "10:28",
+              "11:58",
+              "13:52",
+              "15:15"
+            ],
+            "sunday": [
+              "08:03",
+              "09:52",
+              "11:39",
+              "13:28",
+              "15:15"
+            ],
+            "holiday": [
+              "08:03",
+              "09:52",
+              "11:39",
+              "13:28"
+            ]
+          }
+        },
+        {
+          "stop_id": "2174",
+          "stop_name": "Klucze Bolesławska",
+          "platform": "2",
+          "file": "2174-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:05",
+              "05:28",
+              "06:49",
+              "08:40",
+              "10:24",
+              "11:45",
+              "12:57",
+              "15:09",
+              "16:32",
+              "17:53",
+              "19:44"
+            ],
+            "saturday": [
+              "04:20",
+              "05:43",
+              "07:13",
+              "09:07",
+              "10:30",
+              "12:00",
+              "13:54",
+              "15:17"
+            ],
+            "sunday": [
+              "08:05",
+              "09:54",
+              "11:41",
+              "13:30",
+              "15:17"
+            ],
+            "holiday": [
+              "08:05",
+              "09:54",
+              "11:41",
+              "13:30"
+            ]
+          }
+        },
+        {
+          "stop_id": "2177",
+          "stop_name": "Bogucin Duży Skrzyżowanie",
+          "platform": "1",
+          "file": "2177-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:08",
+              "05:31",
+              "06:52",
+              "08:43",
+              "10:27",
+              "11:48",
+              "13:00",
+              "15:12",
+              "16:35",
+              "17:56",
+              "19:47"
+            ],
+            "saturday": [
+              "04:23",
+              "05:46",
+              "07:16",
+              "09:10",
+              "10:33",
+              "12:03",
+              "13:57",
+              "15:20"
+            ],
+            "sunday": [
+              "08:08",
+              "09:57",
+              "11:44",
+              "13:33",
+              "15:20"
+            ],
+            "holiday": [
+              "08:08",
+              "09:57",
+              "11:44",
+              "13:33"
+            ]
+          }
+        },
+        {
+          "stop_id": "2186",
+          "stop_name": "Bogucin Duży",
+          "platform": "2",
+          "file": "2186-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:10",
+              "05:33",
+              "06:54",
+              "08:45",
+              "10:29",
+              "11:50",
+              "13:02",
+              "15:14",
+              "16:37",
+              "17:58",
+              "19:49"
+            ],
+            "saturday": [
+              "04:25",
+              "05:48",
+              "07:18",
+              "09:12",
+              "10:35",
+              "12:05",
+              "13:59",
+              "15:22"
+            ],
+            "sunday": [
+              "08:10",
+              "09:59",
+              "11:46",
+              "13:35",
+              "15:22"
+            ],
+            "holiday": [
+              "08:10",
+              "09:59",
+              "11:46",
+              "13:35"
+            ]
+          }
+        },
+        {
+          "stop_id": "2187",
+          "stop_name": "Bogucin Duży Kiosk",
+          "platform": "1",
+          "file": "2187-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:11",
+              "05:34",
+              "06:55",
+              "08:46",
+              "10:30",
+              "11:51",
+              "13:03",
+              "15:15",
+              "16:38",
+              "17:59",
+              "19:50"
+            ],
+            "saturday": [
+              "04:26",
+              "05:49",
+              "07:19",
+              "09:13",
+              "10:36",
+              "12:06",
+              "14:00",
+              "15:23"
+            ],
+            "sunday": [
+              "08:11",
+              "10:00",
+              "11:47",
+              "13:36",
+              "15:23"
+            ],
+            "holiday": [
+              "08:11",
+              "10:00",
+              "11:47",
+              "13:36"
+            ]
+          }
+        },
+        {
+          "stop_id": "2189",
+          "stop_name": "Bogucin Mały Granica",
+          "platform": "1",
+          "file": "2189-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:13",
+              "05:36",
+              "06:57",
+              "08:48",
+              "10:32",
+              "11:53",
+              "13:05",
+              "15:17",
+              "16:40",
+              "18:01",
+              "19:52"
+            ],
+            "saturday": [
+              "04:28",
+              "05:51",
+              "07:21",
+              "09:15",
+              "10:38",
+              "12:08",
+              "14:02",
+              "15:25"
+            ],
+            "sunday": [
+              "08:13",
+              "10:02",
+              "11:49",
+              "13:38",
+              "15:25"
+            ],
+            "holiday": [
+              "08:13",
+              "10:02",
+              "11:49",
+              "13:38"
+            ]
+          }
+        },
+        {
+          "stop_id": "2191",
+          "stop_name": "Bogucin Mały Sklep",
+          "platform": "1",
+          "file": "2191-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:14",
+              "05:37",
+              "06:58",
+              "08:49",
+              "10:33",
+              "11:54",
+              "13:06",
+              "15:18",
+              "16:41",
+              "18:02",
+              "19:53"
+            ],
+            "saturday": [
+              "04:29",
+              "05:52",
+              "07:22",
+              "09:16",
+              "10:39",
+              "12:09",
+              "14:03",
+              "15:26"
+            ],
+            "sunday": [
+              "08:14",
+              "10:03",
+              "11:50",
+              "13:39",
+              "15:26"
+            ],
+            "holiday": [
+              "08:14",
+              "10:03",
+              "11:50",
+              "13:39"
+            ]
+          }
+        },
+        {
+          "stop_id": "2194",
+          "stop_name": "Bogucin Mały Podgrabie",
+          "platform": "2",
+          "file": "2194-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:15",
+              "05:38",
+              "06:59",
+              "08:50",
+              "10:34",
+              "11:55",
+              "13:07",
+              "15:19",
+              "16:42",
+              "18:03",
+              "19:54"
+            ],
+            "saturday": [
+              "04:30",
+              "05:53",
+              "07:23",
+              "09:17",
+              "10:40",
+              "12:10",
+              "14:04",
+              "15:27"
+            ],
+            "sunday": [
+              "08:15",
+              "10:04",
+              "11:51",
+              "13:40",
+              "15:27"
+            ],
+            "holiday": [
+              "08:15",
+              "10:04",
+              "11:51",
+              "13:40"
+            ]
+          }
+        },
+        {
+          "stop_id": "2196",
+          "stop_name": "Olkusz Podgrabie Przedszkole",
+          "platform": "2",
+          "file": "2196-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:16",
+              "05:39",
+              "07:00",
+              "08:51",
+              "10:35",
+              "11:56",
+              "13:08",
+              "15:20",
+              "16:43",
+              "18:04",
+              "19:55"
+            ],
+            "saturday": [
+              "04:31",
+              "05:54",
+              "07:24",
+              "09:18",
+              "10:41",
+              "12:11",
+              "14:05",
+              "15:28"
+            ],
+            "sunday": [
+              "08:16",
+              "10:05",
+              "11:52",
+              "13:41",
+              "15:28"
+            ],
+            "holiday": [
+              "08:16",
+              "10:05",
+              "11:52",
+              "13:41"
+            ]
+          }
+        },
+        {
+          "stop_id": "2198",
+          "stop_name": "Olkusz Podgrabie Jurajska",
+          "platform": "2",
+          "file": "2198-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:17",
+              "05:40",
+              "07:01",
+              "08:52",
+              "10:36",
+              "11:57",
+              "13:09",
+              "15:21",
+              "16:44",
+              "18:05",
+              "19:56"
+            ],
+            "saturday": [
+              "04:32",
+              "05:55",
+              "07:25",
+              "09:19",
+              "10:42",
+              "12:12",
+              "14:06",
+              "15:29"
+            ],
+            "sunday": [
+              "08:17",
+              "10:06",
+              "11:53",
+              "13:42",
+              "15:29"
+            ],
+            "holiday": [
+              "08:17",
+              "10:06",
+              "11:53",
+              "13:42"
+            ]
+          }
+        },
+        {
+          "stop_id": "2200",
+          "stop_name": "Olkusz Podgrabie",
+          "platform": "2",
+          "file": "2200-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:18",
+              "05:41",
+              "07:02",
+              "08:53",
+              "10:37",
+              "11:58",
+              "13:10",
+              "15:22",
+              "16:45",
+              "18:06",
+              "19:57"
+            ],
+            "saturday": [
+              "04:33",
+              "05:56",
+              "07:26",
+              "09:20",
+              "10:43",
+              "12:13",
+              "14:07",
+              "15:30"
+            ],
+            "sunday": [
+              "08:18",
+              "10:07",
+              "11:54",
+              "13:43",
+              "15:30"
+            ],
+            "holiday": [
+              "08:18",
+              "10:07",
+              "11:54",
+              "13:43"
+            ]
+          }
+        },
+        {
+          "stop_id": "2201",
+          "stop_name": "Olkusz Jasna",
+          "platform": "2",
+          "file": "2201-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:19",
+              "05:42",
+              "07:03",
+              "08:54",
+              "10:38",
+              "11:59",
+              "13:11",
+              "15:23",
+              "16:46",
+              "18:07",
+              "19:58"
+            ],
+            "saturday": [
+              "04:34",
+              "05:57",
+              "07:27",
+              "09:21",
+              "10:44",
+              "12:14",
+              "14:08",
+              "15:31"
+            ],
+            "sunday": [
+              "08:19",
+              "10:08",
+              "11:55",
+              "13:44",
+              "15:31"
+            ],
+            "holiday": [
+              "08:19",
+              "10:08",
+              "11:55",
+              "13:44"
+            ]
+          }
+        },
+        {
+          "stop_id": "0283",
+          "stop_name": "Olkusz Rabsztyńska",
+          "platform": "1",
+          "file": "0283-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:20",
+              "05:43",
+              "07:04",
+              "08:55",
+              "10:39",
+              "12:00",
+              "13:12",
+              "15:24",
+              "16:47",
+              "18:08",
+              "19:59"
+            ],
+            "saturday": [
+              "04:35",
+              "05:58",
+              "07:28",
+              "09:22",
+              "10:45",
+              "12:15",
+              "14:09",
+              "15:32"
+            ],
+            "sunday": [
+              "08:20",
+              "10:09",
+              "11:56",
+              "13:45",
+              "15:32"
+            ],
+            "holiday": [
+              "08:20",
+              "10:09",
+              "11:56",
+              "13:45"
+            ]
+          }
+        },
+        {
+          "stop_id": "0174",
+          "stop_name": "Olkusz Supersam",
+          "platform": "0",
+          "file": "0174-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:22",
+              "05:45",
+              "07:06",
+              "08:57",
+              "10:41",
+              "12:02",
+              "13:14",
+              "15:26",
+              "16:49",
+              "18:10",
+              "20:01"
+            ],
+            "saturday": [
+              "04:37",
+              "06:00",
+              "07:30",
+              "09:24",
+              "10:47",
+              "12:17",
+              "14:11",
+              "15:34"
+            ],
+            "sunday": [
+              "08:22",
+              "10:11",
+              "11:58",
+              "13:47",
+              "15:34"
+            ],
+            "holiday": [
+              "08:22",
+              "10:11",
+              "11:58",
+              "13:47"
+            ]
+          }
+        },
+        {
+          "stop_id": "0199",
+          "stop_name": "Olkusz Skarbek",
+          "platform": "2",
+          "file": "0199-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:23",
+              "05:46",
+              "07:07",
+              "08:58",
+              "10:42",
+              "12:03",
+              "13:15",
+              "15:27",
+              "16:50",
+              "18:11",
+              "20:02"
+            ],
+            "saturday": [
+              "04:38",
+              "06:01",
+              "07:31",
+              "09:25",
+              "10:48",
+              "12:18",
+              "14:12",
+              "15:35"
+            ],
+            "sunday": [
+              "08:23",
+              "10:12",
+              "11:59",
+              "13:48",
+              "15:35"
+            ],
+            "holiday": [
+              "08:23",
+              "10:12",
+              "11:59",
+              "13:48"
+            ]
+          }
+        },
+        {
+          "stop_id": "0201",
+          "stop_name": "Olkusz Dworzec PKP",
+          "platform": "1",
+          "file": "0201-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:25",
+              "05:48",
+              "07:09",
+              "09:00",
+              "10:44",
+              "12:05",
+              "13:17",
+              "15:29",
+              "16:52",
+              "18:13",
+              "20:04"
+            ],
+            "saturday": [
+              "04:40",
+              "06:03",
+              "07:33",
+              "09:27",
+              "10:50",
+              "12:20",
+              "14:14",
+              "15:37"
+            ],
+            "sunday": [
+              "08:25",
+              "10:14",
+              "12:01",
+              "13:50",
+              "15:37"
+            ],
+            "holiday": [
+              "08:25",
+              "10:14",
+              "12:01",
+              "13:50"
+            ]
+          }
+        },
+        {
+          "stop_id": "0202",
+          "stop_name": "Olkusz Wiadukt",
+          "platform": "1",
+          "file": "0202-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:27",
+              "05:50",
+              "07:11",
+              "09:02",
+              "10:46",
+              "12:07",
+              "13:19",
+              "15:31",
+              "16:54",
+              "18:15",
+              "20:06"
+            ],
+            "saturday": [
+              "04:42",
+              "06:05",
+              "07:35",
+              "09:29",
+              "10:52",
+              "12:22",
+              "14:16",
+              "15:39"
+            ],
+            "sunday": [
+              "08:27",
+              "10:16",
+              "12:03",
+              "13:52",
+              "15:39"
+            ],
+            "holiday": [
+              "08:27",
+              "10:16",
+              "12:03",
+              "13:52"
+            ]
+          }
+        },
+        {
+          "stop_id": "0492",
+          "stop_name": "Olkusz Baza PKS",
+          "platform": "1",
+          "file": "0492-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:29",
+              "05:52",
+              "07:13",
+              "09:04",
+              "10:48",
+              "12:09",
+              "13:21",
+              "15:33",
+              "16:56",
+              "18:17",
+              "20:08"
+            ],
+            "saturday": [
+              "04:44",
+              "06:07",
+              "07:37",
+              "09:31",
+              "10:54",
+              "12:24",
+              "14:18",
+              "15:41"
+            ],
+            "sunday": [
+              "08:29",
+              "10:18",
+              "12:05",
+              "13:54",
+              "15:41"
+            ],
+            "holiday": [
+              "08:29",
+              "10:18",
+              "12:05",
+              "13:54"
+            ]
+          }
+        },
+        {
+          "stop_id": "0493",
+          "stop_name": "Olkusz Owent",
+          "platform": "2",
+          "file": "0493-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:30",
+              "05:53",
+              "07:14",
+              "09:05",
+              "10:49",
+              "12:10",
+              "13:22",
+              "15:34",
+              "16:57",
+              "18:18",
+              "20:09"
+            ],
+            "saturday": [
+              "04:45",
+              "06:08",
+              "07:38",
+              "09:32",
+              "10:55",
+              "12:25",
+              "14:19",
+              "15:42"
+            ],
+            "sunday": [
+              "08:30",
+              "10:19",
+              "12:06",
+              "13:55",
+              "15:42"
+            ],
+            "holiday": [
+              "08:30",
+              "10:19",
+              "12:06",
+              "13:55"
+            ]
+          }
+        },
+        {
+          "stop_id": "0494",
+          "stop_name": "Olkusz ZUS",
+          "platform": "2",
+          "file": "0494-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:31",
+              "05:54",
+              "07:15",
+              "09:06",
+              "10:50",
+              "12:11",
+              "13:23",
+              "15:35",
+              "16:58",
+              "18:19",
+              "20:10"
+            ],
+            "saturday": [
+              "04:46",
+              "06:09",
+              "07:39",
+              "09:33",
+              "10:56",
+              "12:26",
+              "14:20",
+              "15:43"
+            ],
+            "sunday": [
+              "08:31",
+              "10:20",
+              "12:07",
+              "13:56",
+              "15:43"
+            ],
+            "holiday": [
+              "08:31",
+              "10:20",
+              "12:07",
+              "13:56"
+            ]
+          }
+        },
+        {
+          "stop_id": "0495",
+          "stop_name": "Olkusz Szpital",
+          "platform": "2",
+          "file": "0495-olkusz.html",
+          "departures": {
+            "workday": [
+              "04:32",
+              "05:55",
+              "07:16",
+              "09:07",
+              "10:51",
+              "12:12",
+              "13:24",
+              "15:36",
+              "16:59",
+              "18:20",
+              "20:11"
+            ],
+            "saturday": [
+              "04:47",
+              "06:10",
+              "07:40",
+              "09:34",
+              "10:57",
+              "12:27",
+              "14:21",
+              "15:44"
+            ],
+            "sunday": [
+              "08:32",
+              "10:21",
+              "12:08",
+              "13:57",
+              "15:44"
+            ],
+            "holiday": [
+              "08:32",
+              "10:21",
+              "12:08",
+              "13:57"
+            ]
+          }
+        },
+        {
+          "stop_id": "0496",
+          "stop_name": "Olkusz Orzeszkowej",
+          "platform": "0",
+          "file": "0496-olkusz.html",
+          "departures": {},
+          "arrival_only": true
+        }
+      ]
+    },
+    {
+      "name": "Klucze Osada",
+      "slug": "klucze",
+      "legend": {},
+      "legend_only_used_symbols": true,
+      "route_stops": [
+        {
+          "stop_id": "0496",
+          "stop_name": "Olkusz Orzeszkowej",
+          "platform": "0",
+          "file": "0496-klucze.html"
+        },
+        {
+          "stop_id": "0536",
+          "stop_name": "Olkusz Szpital",
+          "platform": "1",
+          "file": "0536-klucze.html"
+        },
+        {
+          "stop_id": "0537",
+          "stop_name": "Olkusz ZUS",
+          "platform": "1",
+          "file": "0537-klucze.html"
+        },
+        {
+          "stop_id": "0538",
+          "stop_name": "Olkusz Owent",
+          "platform": "1",
+          "file": "0538-klucze.html"
+        },
+        {
+          "stop_id": "0225",
+          "stop_name": "Olkusz Aleja Tysiąclecia",
+          "platform": "2",
+          "file": "0225-klucze.html"
+        },
+        {
+          "stop_id": "0226",
+          "stop_name": "Olkusz Wiadukt",
+          "platform": "2",
+          "file": "0226-klucze.html"
+        },
+        {
+          "stop_id": "0227",
+          "stop_name": "Olkusz Dworzec PKP",
+          "platform": "2",
+          "file": "0227-klucze.html"
+        },
+        {
+          "stop_id": "0228",
+          "stop_name": "Olkusz Skarbek",
+          "platform": "1",
+          "file": "0228-klucze.html"
+        },
+        {
+          "stop_id": "0284",
+          "stop_name": "Olkusz Rabsztyńska Supermarket",
+          "platform": "0",
+          "file": "0284-klucze.html"
+        },
+        {
+          "stop_id": "0285",
+          "stop_name": "Olkusz Rabsztyńska",
+          "platform": "2",
+          "file": "0285-klucze.html"
+        },
+        {
+          "stop_id": "2202",
+          "stop_name": "Olkusz Jasna",
+          "platform": "1",
+          "file": "2202-klucze.html"
+        },
+        {
+          "stop_id": "2199",
+          "stop_name": "Olkusz Podgrabie",
+          "platform": "1",
+          "file": "2199-klucze.html"
+        },
+        {
+          "stop_id": "2197",
+          "stop_name": "Olkusz Podgrabie Jurajska",
+          "platform": "1",
+          "file": "2197-klucze.html"
+        },
+        {
+          "stop_id": "2195",
+          "stop_name": "Olkusz Podgrabie Przedszkole",
+          "platform": "1",
+          "file": "2195-klucze.html"
+        },
+        {
+          "stop_id": "2193",
+          "stop_name": "Bogucin Mały Podgrabie",
+          "platform": "1",
+          "file": "2193-klucze.html"
+        },
+        {
+          "stop_id": "2192",
+          "stop_name": "Bogucin Mały Sklep",
+          "platform": "2",
+          "file": "2192-klucze.html"
+        },
+        {
+          "stop_id": "2190",
+          "stop_name": "Bogucin Mały Granica",
+          "platform": "2",
+          "file": "2190-klucze.html"
+        },
+        {
+          "stop_id": "2188",
+          "stop_name": "Bogucin Duży Kiosk",
+          "platform": "2",
+          "file": "2188-klucze.html"
+        },
+        {
+          "stop_id": "2185",
+          "stop_name": "Bogucin Duży",
+          "platform": "1",
+          "file": "2185-klucze.html"
+        },
+        {
+          "stop_id": "2178",
+          "stop_name": "Bogucin Duży Skrzyżowanie",
+          "platform": "2",
+          "file": "2178-klucze.html"
+        },
+        {
+          "stop_id": "2173",
+          "stop_name": "Klucze Bolesławska",
+          "platform": "1",
+          "file": "2173-klucze.html"
+        },
+        {
+          "stop_id": "0553",
+          "stop_name": "Klucze Park",
+          "platform": "1",
+          "file": "0553-klucze.html"
+        },
+        {
+          "stop_id": "0554",
+          "stop_name": "Klucze Osiedle 30-lecia",
+          "platform": "1",
+          "file": "0554-klucze.html"
+        },
+        {
+          "stop_id": "0555",
+          "stop_name": "Klucze Osada",
+          "platform": "1",
+          "file": "0555-klucze.html"
+        }
+      ],
+      "timetables": [
+        {
+          "stop_id": "0496",
+          "stop_name": "Olkusz Orzeszkowej",
+          "platform": "0",
+          "file": "0496-klucze.html",
+          "departures": {
+            "workday": [
+              "04:45",
+              "06:06",
+              "07:18",
+              "09:30",
+              "10:53",
+              "12:14",
+              "14:05",
+              "15:49",
+              "17:10",
+              "18:22",
+              "20:34"
+            ],
+            "saturday": [
+              "04:49",
+              "06:14",
+              "08:11",
+              "09:36",
+              "11:01",
+              "12:58",
+              "14:23",
+              "16:00"
+            ],
+            "sunday": [
+              "08:47",
+              "10:37",
+              "12:23",
+              "14:13",
+              "16:00"
+            ],
+            "holiday": [
+              "08:47",
+              "10:37",
+              "12:23",
+              "14:13"
+            ]
+          }
+        },
+        {
+          "stop_id": "0536",
+          "stop_name": "Olkusz Szpital",
+          "platform": "1",
+          "file": "0536-klucze.html",
+          "departures": {
+            "workday": [
+              "04:46",
+              "06:07",
+              "07:19",
+              "09:31",
+              "10:54",
+              "12:15",
+              "14:06",
+              "15:50",
+              "17:11",
+              "18:23",
+              "20:35"
+            ],
+            "saturday": [
+              "04:50",
+              "06:15",
+              "08:12",
+              "09:37",
+              "11:02",
+              "12:59",
+              "14:24",
+              "16:01"
+            ],
+            "sunday": [
+              "08:48",
+              "10:38",
+              "12:24",
+              "14:14",
+              "16:01"
+            ],
+            "holiday": [
+              "08:48",
+              "10:38",
+              "12:24",
+              "14:14"
+            ]
+          }
+        },
+        {
+          "stop_id": "0537",
+          "stop_name": "Olkusz ZUS",
+          "platform": "1",
+          "file": "0537-klucze.html",
+          "departures": {
+            "workday": [
+              "04:47",
+              "06:08",
+              "07:20",
+              "09:32",
+              "10:55",
+              "12:16",
+              "14:07",
+              "15:51",
+              "17:12",
+              "18:24",
+              "20:36"
+            ],
+            "saturday": [
+              "04:51",
+              "06:16",
+              "08:13",
+              "09:38",
+              "11:03",
+              "13:00",
+              "14:25",
+              "16:02"
+            ],
+            "sunday": [
+              "08:49",
+              "10:39",
+              "12:25",
+              "14:15",
+              "16:02"
+            ],
+            "holiday": [
+              "08:49",
+              "10:39",
+              "12:25",
+              "14:15"
+            ]
+          }
+        },
+        {
+          "stop_id": "0538",
+          "stop_name": "Olkusz Owent",
+          "platform": "1",
+          "file": "0538-klucze.html",
+          "departures": {
+            "workday": [
+              "04:48",
+              "06:09",
+              "07:21",
+              "09:33",
+              "10:56",
+              "12:17",
+              "14:08",
+              "15:52",
+              "17:13",
+              "18:25",
+              "20:37"
+            ],
+            "saturday": [
+              "04:52",
+              "06:17",
+              "08:14",
+              "09:39",
+              "11:04",
+              "13:01",
+              "14:26",
+              "16:03"
+            ],
+            "sunday": [
+              "08:50",
+              "10:40",
+              "12:26",
+              "14:16",
+              "16:03"
+            ],
+            "holiday": [
+              "08:50",
+              "10:40",
+              "12:26",
+              "14:16"
+            ]
+          }
+        },
+        {
+          "stop_id": "0225",
+          "stop_name": "Olkusz Aleja Tysiąclecia",
+          "platform": "2",
+          "file": "0225-klucze.html",
+          "departures": {
+            "workday": [
+              "04:49",
+              "06:10",
+              "07:22",
+              "09:34",
+              "10:57",
+              "12:18",
+              "14:09",
+              "15:53",
+              "17:14",
+              "18:26",
+              "20:38"
+            ],
+            "saturday": [
+              "04:53",
+              "06:18",
+              "08:15",
+              "09:40",
+              "11:05",
+              "13:02",
+              "14:27",
+              "16:04"
+            ],
+            "sunday": [
+              "08:51",
+              "10:41",
+              "12:27",
+              "14:17",
+              "16:04"
+            ],
+            "holiday": [
+              "08:51",
+              "10:41",
+              "12:27",
+              "14:17"
+            ]
+          }
+        },
+        {
+          "stop_id": "0226",
+          "stop_name": "Olkusz Wiadukt",
+          "platform": "2",
+          "file": "0226-klucze.html",
+          "departures": {
+            "workday": [
+              "04:51",
+              "06:12",
+              "07:24",
+              "09:36",
+              "10:59",
+              "12:20",
+              "14:11",
+              "15:55",
+              "17:16",
+              "18:28",
+              "20:40"
+            ],
+            "saturday": [
+              "04:55",
+              "06:20",
+              "08:17",
+              "09:42",
+              "11:07",
+              "13:04",
+              "14:29",
+              "16:06"
+            ],
+            "sunday": [
+              "08:53",
+              "10:43",
+              "12:29",
+              "14:19",
+              "16:06"
+            ],
+            "holiday": [
+              "08:53",
+              "10:43",
+              "12:29",
+              "14:19"
+            ]
+          }
+        },
+        {
+          "stop_id": "0227",
+          "stop_name": "Olkusz Dworzec PKP",
+          "platform": "2",
+          "file": "0227-klucze.html",
+          "departures": {
+            "workday": [
+              "04:53",
+              "06:14",
+              "07:26",
+              "09:38",
+              "11:01",
+              "12:22",
+              "14:13",
+              "15:57",
+              "17:18",
+              "18:30",
+              "20:42"
+            ],
+            "saturday": [
+              "04:57",
+              "06:22",
+              "08:19",
+              "09:44",
+              "11:09",
+              "13:06",
+              "14:31",
+              "16:08"
+            ],
+            "sunday": [
+              "08:55",
+              "10:45",
+              "12:31",
+              "14:21",
+              "16:08"
+            ],
+            "holiday": [
+              "08:55",
+              "10:45",
+              "12:31",
+              "14:21"
+            ]
+          }
+        },
+        {
+          "stop_id": "0228",
+          "stop_name": "Olkusz Skarbek",
+          "platform": "1",
+          "file": "0228-klucze.html",
+          "departures": {
+            "workday": [
+              "04:55",
+              "06:16",
+              "07:28",
+              "09:40",
+              "11:03",
+              "12:24",
+              "14:15",
+              "15:59",
+              "17:20",
+              "18:32",
+              "20:44"
+            ],
+            "saturday": [
+              "04:59",
+              "06:24",
+              "08:21",
+              "09:46",
+              "11:11",
+              "13:08",
+              "14:33",
+              "16:10"
+            ],
+            "sunday": [
+              "08:57",
+              "10:47",
+              "12:33",
+              "14:23",
+              "16:10"
+            ],
+            "holiday": [
+              "08:57",
+              "10:47",
+              "12:33",
+              "14:23"
+            ]
+          }
+        },
+        {
+          "stop_id": "0284",
+          "stop_name": "Olkusz Rabsztyńska Supermarket",
+          "platform": "0",
+          "file": "0284-klucze.html",
+          "departures": {
+            "workday": [
+              "04:57",
+              "06:18",
+              "07:30",
+              "09:42",
+              "11:05",
+              "12:26",
+              "14:17",
+              "16:01",
+              "17:22",
+              "18:34",
+              "20:46"
+            ],
+            "saturday": [
+              "05:01",
+              "06:26",
+              "08:23",
+              "09:48",
+              "11:13",
+              "13:10",
+              "14:35",
+              "16:12"
+            ],
+            "sunday": [
+              "08:59",
+              "10:49",
+              "12:35",
+              "14:25",
+              "16:12"
+            ],
+            "holiday": [
+              "08:59",
+              "10:49",
+              "12:35",
+              "14:25"
+            ]
+          }
+        },
+        {
+          "stop_id": "0285",
+          "stop_name": "Olkusz Rabsztyńska",
+          "platform": "2",
+          "file": "0285-klucze.html",
+          "departures": {
+            "workday": [
+              "04:59",
+              "06:20",
+              "07:32",
+              "09:44",
+              "11:07",
+              "12:28",
+              "14:19",
+              "16:03",
+              "17:24",
+              "18:36",
+              "20:48"
+            ],
+            "saturday": [
+              "05:03",
+              "06:28",
+              "08:25",
+              "09:50",
+              "11:15",
+              "13:12",
+              "14:37",
+              "16:14"
+            ],
+            "sunday": [
+              "09:01",
+              "10:51",
+              "12:37",
+              "14:27",
+              "16:14"
+            ],
+            "holiday": [
+              "09:01",
+              "10:51",
+              "12:37",
+              "14:27"
+            ]
+          }
+        },
+        {
+          "stop_id": "2202",
+          "stop_name": "Olkusz Jasna",
+          "platform": "1",
+          "file": "2202-klucze.html",
+          "departures": {
+            "workday": [
+              "05:01",
+              "06:22",
+              "07:34",
+              "09:46",
+              "11:09",
+              "12:30",
+              "14:21",
+              "16:05",
+              "17:26",
+              "18:38",
+              "20:50"
+            ],
+            "saturday": [
+              "05:05",
+              "06:30",
+              "08:27",
+              "09:52",
+              "11:17",
+              "13:14",
+              "14:39",
+              "16:16"
+            ],
+            "sunday": [
+              "09:03",
+              "10:53",
+              "12:39",
+              "14:29",
+              "16:16"
+            ],
+            "holiday": [
+              "09:03",
+              "10:53",
+              "12:39",
+              "14:29"
+            ]
+          }
+        },
+        {
+          "stop_id": "2199",
+          "stop_name": "Olkusz Podgrabie",
+          "platform": "1",
+          "file": "2199-klucze.html",
+          "departures": {
+            "workday": [
+              "05:02",
+              "06:23",
+              "07:35",
+              "09:47",
+              "11:10",
+              "12:31",
+              "14:22",
+              "16:06",
+              "17:27",
+              "18:39",
+              "20:51"
+            ],
+            "saturday": [
+              "05:06",
+              "06:31",
+              "08:28",
+              "09:53",
+              "11:18",
+              "13:15",
+              "14:40",
+              "16:17"
+            ],
+            "sunday": [
+              "09:04",
+              "10:54",
+              "12:40",
+              "14:30",
+              "16:17"
+            ],
+            "holiday": [
+              "09:04",
+              "10:54",
+              "12:40",
+              "14:30"
+            ]
+          }
+        },
+        {
+          "stop_id": "2197",
+          "stop_name": "Olkusz Podgrabie Jurajska",
+          "platform": "1",
+          "file": "2197-klucze.html",
+          "departures": {
+            "workday": [
+              "05:03",
+              "06:24",
+              "07:36",
+              "09:48",
+              "11:11",
+              "12:32",
+              "14:23",
+              "16:07",
+              "17:28",
+              "18:40",
+              "20:52"
+            ],
+            "saturday": [
+              "05:07",
+              "06:32",
+              "08:29",
+              "09:54",
+              "11:19",
+              "13:16",
+              "14:41",
+              "16:18"
+            ],
+            "sunday": [
+              "09:05",
+              "10:55",
+              "12:41",
+              "14:31",
+              "16:18"
+            ],
+            "holiday": [
+              "09:05",
+              "10:55",
+              "12:41",
+              "14:31"
+            ]
+          }
+        },
+        {
+          "stop_id": "2195",
+          "stop_name": "Olkusz Podgrabie Przedszkole",
+          "platform": "1",
+          "file": "2195-klucze.html",
+          "departures": {
+            "workday": [
+              "05:04",
+              "06:25",
+              "07:37",
+              "09:49",
+              "11:12",
+              "12:33",
+              "14:24",
+              "16:08",
+              "17:29",
+              "18:41",
+              "20:53"
+            ],
+            "saturday": [
+              "05:08",
+              "06:33",
+              "08:30",
+              "09:55",
+              "11:20",
+              "13:17",
+              "14:42",
+              "16:19"
+            ],
+            "sunday": [
+              "09:06",
+              "10:56",
+              "12:42",
+              "14:32",
+              "16:19"
+            ],
+            "holiday": [
+              "09:06",
+              "10:56",
+              "12:42",
+              "14:32"
+            ]
+          }
+        },
+        {
+          "stop_id": "2193",
+          "stop_name": "Bogucin Mały Podgrabie",
+          "platform": "1",
+          "file": "2193-klucze.html",
+          "departures": {
+            "workday": [
+              "05:05",
+              "06:26",
+              "07:38",
+              "09:50",
+              "11:13",
+              "12:34",
+              "14:25",
+              "16:09",
+              "17:30",
+              "18:42",
+              "20:54"
+            ],
+            "saturday": [
+              "05:09",
+              "06:34",
+              "08:31",
+              "09:56",
+              "11:21",
+              "13:18",
+              "14:43",
+              "16:20"
+            ],
+            "sunday": [
+              "09:07",
+              "10:57",
+              "12:43",
+              "14:33",
+              "16:20"
+            ],
+            "holiday": [
+              "09:07",
+              "10:57",
+              "12:43",
+              "14:33"
+            ]
+          }
+        },
+        {
+          "stop_id": "2192",
+          "stop_name": "Bogucin Mały Sklep",
+          "platform": "2",
+          "file": "2192-klucze.html",
+          "departures": {
+            "workday": [
+              "05:06",
+              "06:27",
+              "07:39",
+              "09:51",
+              "11:14",
+              "12:35",
+              "14:26",
+              "16:10",
+              "17:31",
+              "18:43",
+              "20:55"
+            ],
+            "saturday": [
+              "05:10",
+              "06:35",
+              "08:32",
+              "09:57",
+              "11:22",
+              "13:19",
+              "14:44",
+              "16:21"
+            ],
+            "sunday": [
+              "09:08",
+              "10:58",
+              "12:44",
+              "14:34",
+              "16:21"
+            ],
+            "holiday": [
+              "09:08",
+              "10:58",
+              "12:44",
+              "14:34"
+            ]
+          }
+        },
+        {
+          "stop_id": "2190",
+          "stop_name": "Bogucin Mały Granica",
+          "platform": "2",
+          "file": "2190-klucze.html",
+          "departures": {
+            "workday": [
+              "05:08",
+              "06:29",
+              "07:41",
+              "09:53",
+              "11:16",
+              "12:37",
+              "14:28",
+              "16:12",
+              "17:33",
+              "18:45",
+              "20:57"
+            ],
+            "saturday": [
+              "05:12",
+              "06:37",
+              "08:34",
+              "09:59",
+              "11:24",
+              "13:21",
+              "14:46",
+              "16:23"
+            ],
+            "sunday": [
+              "09:10",
+              "11:00",
+              "12:46",
+              "14:36",
+              "16:23"
+            ],
+            "holiday": [
+              "09:10",
+              "11:00",
+              "12:46",
+              "14:36"
+            ]
+          }
+        },
+        {
+          "stop_id": "2188",
+          "stop_name": "Bogucin Duży Kiosk",
+          "platform": "2",
+          "file": "2188-klucze.html",
+          "departures": {
+            "workday": [
+              "05:10",
+              "06:31",
+              "07:43",
+              "09:55",
+              "11:18",
+              "12:39",
+              "14:30",
+              "16:14",
+              "17:35",
+              "18:47",
+              "20:59"
+            ],
+            "saturday": [
+              "05:14",
+              "06:39",
+              "08:36",
+              "10:01",
+              "11:26",
+              "13:23",
+              "14:48",
+              "16:25"
+            ],
+            "sunday": [
+              "09:12",
+              "11:02",
+              "12:48",
+              "14:38",
+              "16:25"
+            ],
+            "holiday": [
+              "09:12",
+              "11:02",
+              "12:48",
+              "14:38"
+            ]
+          }
+        },
+        {
+          "stop_id": "2185",
+          "stop_name": "Bogucin Duży",
+          "platform": "1",
+          "file": "2185-klucze.html",
+          "departures": {
+            "workday": [
+              "05:11",
+              "06:32",
+              "07:44",
+              "09:56",
+              "11:19",
+              "12:40",
+              "14:31",
+              "16:15",
+              "17:36",
+              "18:48",
+              "21:00"
+            ],
+            "saturday": [
+              "05:15",
+              "06:40",
+              "08:37",
+              "10:02",
+              "11:27",
+              "13:24",
+              "14:49",
+              "16:26"
+            ],
+            "sunday": [
+              "09:13",
+              "11:03",
+              "12:49",
+              "14:39",
+              "16:26"
+            ],
+            "holiday": [
+              "09:13",
+              "11:03",
+              "12:49",
+              "14:39"
+            ]
+          }
+        },
+        {
+          "stop_id": "2178",
+          "stop_name": "Bogucin Duży Skrzyżowanie",
+          "platform": "2",
+          "file": "2178-klucze.html",
+          "departures": {
+            "workday": [
+              "05:13",
+              "06:34",
+              "07:46",
+              "09:58",
+              "11:21",
+              "12:42",
+              "14:33",
+              "16:17",
+              "17:38",
+              "18:50",
+              "21:02"
+            ],
+            "saturday": [
+              "05:17",
+              "06:42",
+              "08:39",
+              "10:04",
+              "11:29",
+              "13:26",
+              "14:51",
+              "16:28"
+            ],
+            "sunday": [
+              "09:15",
+              "11:05",
+              "12:51",
+              "14:41",
+              "16:28"
+            ],
+            "holiday": [
+              "09:15",
+              "11:05",
+              "12:51",
+              "14:41"
+            ]
+          }
+        },
+        {
+          "stop_id": "2173",
+          "stop_name": "Klucze Bolesławska",
+          "platform": "1",
+          "file": "2173-klucze.html",
+          "departures": {
+            "workday": [
+              "05:17",
+              "06:38",
+              "07:50",
+              "10:02",
+              "11:25",
+              "12:46",
+              "14:37",
+              "16:21",
+              "17:42",
+              "18:54",
+              "21:06"
+            ],
+            "saturday": [
+              "05:21",
+              "06:46",
+              "08:43",
+              "10:08",
+              "11:33",
+              "13:30",
+              "14:55",
+              "16:32"
+            ],
+            "sunday": [
+              "09:19",
+              "11:09",
+              "12:55",
+              "14:45",
+              "16:32"
+            ],
+            "holiday": [
+              "09:19",
+              "11:09",
+              "12:55",
+              "14:45"
+            ]
+          }
+        },
+        {
+          "stop_id": "0553",
+          "stop_name": "Klucze Park",
+          "platform": "1",
+          "file": "0553-klucze.html",
+          "departures": {
+            "workday": [
+              "05:19",
+              "06:40",
+              "07:52",
+              "10:04",
+              "11:27",
+              "12:48",
+              "14:39",
+              "16:23",
+              "17:44",
+              "18:56",
+              "21:08"
+            ],
+            "saturday": [
+              "05:23",
+              "06:48",
+              "08:45",
+              "10:10",
+              "11:35",
+              "13:32",
+              "14:57",
+              "16:34"
+            ],
+            "sunday": [
+              "09:21",
+              "11:11",
+              "12:57",
+              "14:47",
+              "16:34"
+            ],
+            "holiday": [
+              "09:21",
+              "11:11",
+              "12:57",
+              "14:47"
+            ]
+          }
+        },
+        {
+          "stop_id": "0554",
+          "stop_name": "Klucze Osiedle 30-lecia",
+          "platform": "1",
+          "file": "0554-klucze.html",
+          "departures": {
+            "workday": [
+              "05:20",
+              "06:41",
+              "07:53",
+              "10:05",
+              "11:28",
+              "12:49",
+              "14:40",
+              "16:24",
+              "17:45",
+              "18:57",
+              "21:09"
+            ],
+            "saturday": [
+              "05:24",
+              "06:49",
+              "08:46",
+              "10:11",
+              "11:36",
+              "13:33",
+              "14:58",
+              "16:35"
+            ],
+            "sunday": [
+              "09:22",
+              "11:12",
+              "12:58",
+              "14:48",
+              "16:35"
+            ],
+            "holiday": [
+              "09:22",
+              "11:12",
+              "12:58",
+              "14:48"
+            ]
+          }
+        },
+        {
+          "stop_id": "0555",
+          "stop_name": "Klucze Osada",
+          "platform": "1",
+          "file": "0555-klucze.html",
+          "departures": {},
+          "arrival_only": true
+        }
+      ]
+    }
+  ]
+}
