@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KMMZ | Linia 44 | 0332 Chrzanów Sienna</title>
+<link rel="stylesheet" href="../../css/course-panel.css?v=20261205">
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#005bbb,#009966);
+    padding:20px;
+}
+
+.page{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:330px 1fr;
+    gap:20px;
+}
+
+.panel, .timetable{
+    background:white;
+    border-radius:16px;
+    box-shadow:0 8px 25px rgba(0,0,0,.22);
+}
+
+.panel{
+    padding:15px;
+}
+
+.back{
+    display:block;
+    margin-bottom:15px;
+    color:#005bbb;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.route-title{
+    text-align:center;
+    padding:12px;
+    background:#f5c400;
+    font-weight:bold;
+    border-radius:10px 10px 0 0;
+}
+
+.route-subtitle{
+    text-align:center;
+    background:#009966;
+    color:white;
+    padding:8px;
+    font-weight:bold;
+}
+
+.stop{
+    display:block;
+    padding:5px 8px;
+    border-bottom:1px dashed #ccc;
+    color:#222;
+    text-decoration:none;
+    font-size:12px;
+}
+
+.stop:hover{
+    background:#eef5ff;
+    color:#005bbb;
+}
+
+.current-stop{
+    background:#fff3c4;
+    font-weight:bold;
+    font-size:12px;
+}
+
+.variant{
+    margin-left:25px;
+    font-style:italic;
+}
+
+.timetable{
+    padding:20px;
+}
+
+.header{
+    display:grid;
+    grid-template-columns:110px 1fr 90px;
+    gap:20px;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.line-button{
+    background:#f5c400;
+    color:#222;
+    font-size:36px;
+    font-weight:bold;
+    text-align:center;
+    padding:14px;
+    border-radius:12px;
+    text-decoration:none;
+}
+
+.stop-name{
+    font-size:21px;
+    font-weight:bold;
+    color:#005bbb;
+    text-decoration:none;
+}
+
+.stop-code{
+    background:#dcecff;
+    color:#005bbb;
+    padding:6px 10px;
+    border-radius:6px;
+    font-weight:bold;
+    margin-right:8px;
+    font-size:14px;
+}
+
+.direction{
+    margin-top:10px;
+    font-size:15px;
+}
+
+.map-button{
+    text-decoration:none;
+    background:#eaf4ff;
+    border:2px solid #005bbb;
+    color:#005bbb;
+    border-radius:12px;
+    font-size:13px;
+    padding:9px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.map-icon{
+    font-size:26px;
+    display:block;
+}
+
+.section-title{
+    margin-top:14px;
+    padding:7px 10px;
+    font-weight:bold;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.workday{background:#eaf4ff;}
+.saturday{background:#eef7df;}
+.sunday{background:#ffe5e5;}
+.holiday{background:#fff3c4;}
+
+.times{
+    display:grid;
+    grid-template-columns:repeat(8,1fr);
+    gap:0;
+    padding:6px 0 12px 0;
+    border-bottom:1px dashed #ccc;
+}
+
+.time{
+    text-align:center;
+    padding:5px;
+    font-size:14px;
+}
+
+.no-service{
+    padding:9px;
+    color:#777;
+    font-style:italic;
+    font-size:14px;
+}
+
+.legend{
+    margin-top:30px;
+    border:2px solid #ccc;
+    border-radius:14px;
+    overflow:hidden;
+}
+
+.legend-title{
+    text-align:center;
+    color:white;
+    font-weight:bold;
+    padding:12px;
+    background:linear-gradient(90deg,#f5c400,#005bbb,#009966);
+    font-size:17px;
+}
+
+.legend-row{
+    padding:8px 15px;
+    border-bottom:1px dashed #ccc;
+}
+
+.legend-row:last-child{
+    border-bottom:none;
+}
+
+.symbol{
+    color:#005bbb;
+    font-weight:bold;
+    display:inline-block;
+    width:35px;
+}
+
+@media(max-width:900px){
+    .page{
+        grid-template-columns:1fr;
+    }
+
+    .header{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .times{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+</style>
+</head>
+
+<body data-course-root="../../" data-course-stop-id="0332" data-course-line="44" data-course-file="0332-zrodla.html" data-course-slug="zrodla" data-course-direction="Źródła" data-course-available="true">
+
+<div class="page">
+
+<div class="panel">
+<a class="back" href="../../linie/44.html">← Powrót do trasy linii 44</a>
+
+<div class="route-title">Kierunek: Źródła</div>
+<div class="route-subtitle">Trasa przejazdu od tego przystanku</div>
+
+<a class="stop current-stop" href="../44/0332-zrodla.html">0332 Chrzanów Sienna (1)</a>
+<a class="stop" href="../44/0333-zrodla.html">0333 Chrzanów Podwale (1)</a>
+<a class="stop" href="../44/0398-zrodla.html">0398 Chrzanów Trzebińska (2)</a>
+<a class="stop variant" href="../44/0119-zrodla.html">0119 Chrzanów Valeo (1)</a>
+<a class="stop" href="../44/0120-zrodla.html">0120 Trzebinia Berezka (1)</a>
+<a class="stop" href="../44/0121-zrodla.html">0121 Trzebinia Długa (2)</a>
+<a class="stop" href="../44/0122-zrodla.html">0122 Trzebinia Dworzec PKP (2)</a>
+<a class="stop variant" href="../44/1026-zrodla.html">1026 Trzebinia Harcerska Przychodnia (0)</a>
+<a class="stop" href="../44/0123-zrodla.html">0123 Trzebinia Krakowska (0)</a>
+<a class="stop variant" href="../44/0356-zrodla.html">0356 Trzebinia Os. Widokowe Schody (2)</a>
+<a class="stop variant" href="../44/0357-zrodla.html">0357 Trzebinia Os. Widokowe Kiosk (2)</a>
+<a class="stop variant" href="../44/0358-zrodla.html">0358 Trzebinia Os. Widokowe Szkoła (1)</a>
+<a class="stop" href="../44/1022-zrodla.html">1022 Trzebinia Rondo Solidarności (1)</a>
+<a class="stop" href="../44/1024-zrodla.html">1024 Trzebinia Zakłady Tłuszczowe (1)</a>
+<a class="stop" href="../44/1279-zrodla.html">1279 Trzebinia Zakład Karny (1)</a>
+<a class="stop" href="../44/1197-zrodla.html">1197 Piła Kościelecka Ruda (2)</a>
+<a class="stop" href="../44/1198-zrodla.html">1198 Piła Kościelecka Jednostka Wojskowa (1)</a>
+<a class="stop" href="../44/1206-zrodla.html">1206 Bolęcin Cmentarz (1)</a>
+<a class="stop" href="../44/1207-zrodla.html">1207 Bolęcin Centrum (1)</a>
+<a class="stop" href="../44/1210-zrodla.html">1210 Bolęcin Górka (2)</a>
+<a class="stop" href="../44/1315-zrodla.html">1315 Bolęcin Stawki (2)</a>
+<a class="stop" href="../44/1309-zrodla.html">1309 Nieporaz Oblaszki (1)</a>
+<a class="stop" href="../44/1340-zrodla.html">1340 Nieporaz Sklep (1)</a>
+<a class="stop" href="../44/1341-zrodla.html">1341 Nieporaz (1)</a>
+<a class="stop" href="../44/1344-zrodla.html">1344 Regulice Górne (2)</a>
+<a class="stop" href="../44/1359-zrodla.html">1359 Regulice Szkoła (2)</a>
+<a class="stop" href="../44/1464-zrodla.html">1464 Regulice Centrum (1)</a>
+<a class="stop" href="../44/3343-zrodla.html">3343 Regulice Magazyn (2)</a>
+<a class="stop" href="../44/1352-zrodla.html">1352 Alwernia Brzeziny (2)</a>
+<a class="stop" href="../44/1350-zrodla.html">1350 Alwernia Spalona (1)</a>
+<a class="stop" href="../44/2885-zrodla.html">2885 Alwernia Osiedle (3)</a>
+<a class="stop" href="../44/1348-zrodla.html">1348 Alwernia Szkoła (2)</a>
+<a class="stop" href="../44/1311-zrodla.html">1311 Poręba Żegoty (2)</a>
+<a class="stop" href="../44/1310-zrodla.html">1310 Brodła Działki (2)</a>
+<a class="stop" href="../44/1041-zrodla.html">1041 Brodła (1)</a>
+<a class="stop" href="../44/1044-zrodla.html">1044 Mirów (2)</a>
+<a class="stop" href="../44/1046-zrodla.html">1046 Mirów II (2)</a>
+<a class="stop" href="../44/1048-zrodla.html">1048 Podłęże (2)</a>
+<a class="stop" href="../44/1053-zrodla.html">1053 Okleśna Dom Ludowy (2)</a>
+<a class="stop" href="../44/1051-zrodla.html">1051 Okleśna PKP (2)</a>
+<a class="stop" href="../44/1049-zrodla.html">1049 Źródła (0)</a>
+</div>
+
+<div class="timetable">
+
+<div class="header">
+<a class="line-button" href="../../linie/44.html">44</a>
+
+<div>
+<a class="stop-name" href="../../przystanki/0332.html">
+<span class="stop-code">0332</span>Chrzanów Sienna (1)
+</a>
+<div class="direction">Kierunek: <strong>Źródła</strong></div>
+</div>
+
+<a class="map-button" href="https://enderommhr.github.io/kmmz/mapa.html" target="_blank">
+<span class="map-icon">🗺️</span>
+Mapa
+</a>
+</div>
+
+
+<div class="section-title workday">Dni robocze</div>
+<div class="times">
+<div class="time">04:22</div>
+<div class="time">05:18<sup>VH</sup></div>
+<div class="time">05:52<sup>VH</sup></div>
+<div class="time">06:37</div>
+<div class="time">07:27<sup>V</sup></div>
+<div class="time">08:05<sup>B</sup></div>
+<div class="time">08:59<sup>HB</sup></div>
+<div class="time">09:52<sup>B</sup></div>
+<div class="time">10:22<sup>H</sup></div>
+<div class="time">11:01<sup>B</sup></div>
+<div class="time">12:01<sup>H</sup></div>
+<div class="time">12:47</div>
+<div class="time">13:11<sup>VW</sup></div>
+<div class="time">14:07<sup>VW</sup></div>
+<div class="time">15:07<sup>W</sup></div>
+<div class="time">15:42<sup>VH</sup></div>
+<div class="time">16:33<sup>H</sup></div>
+<div class="time">17:52<sup>B</sup></div>
+<div class="time">18:27<sup>B</sup></div>
+<div class="time">18:57</div>
+<div class="time">19:39<sup>B</sup></div>
+<div class="time">20:28<sup>H</sup></div>
+<div class="time">21:12<sup>V</sup></div>
+<div class="time">21:47<sup>V</sup></div>
+<div class="time">22:34<sup>VB</sup></div>
+</div>
+
+
+<div class="section-title saturday">Soboty</div>
+<div class="times">
+<div class="time">04:22</div>
+<div class="time">05:21<sup>VHB</sup></div>
+<div class="time">06:37</div>
+<div class="time">07:27<sup>V</sup></div>
+<div class="time">08:59<sup>HB</sup></div>
+<div class="time">09:52</div>
+<div class="time">11:01<sup>B</sup></div>
+<div class="time">12:01<sup>H</sup></div>
+<div class="time">13:11<sup>V</sup></div>
+<div class="time">14:07<sup>VB</sup></div>
+<div class="time">15:42<sup>VH</sup></div>
+<div class="time">16:47<sup>H</sup></div>
+<div class="time">18:03<sup>B</sup></div>
+<div class="time">18:57</div>
+<div class="time">20:28<sup>H</sup></div>
+<div class="time">21:12<sup>V</sup></div>
+<div class="time">22:34<sup>VB</sup></div>
+</div>
+
+
+<div class="section-title sunday">Niedziele</div>
+<div class="times">
+<div class="time">04:22</div>
+<div class="time">05:21<sup>VHB</sup></div>
+<div class="time">06:37</div>
+<div class="time">07:27<sup>V</sup></div>
+<div class="time">08:59<sup>HB</sup></div>
+<div class="time">09:52</div>
+<div class="time">11:01<sup>B</sup></div>
+<div class="time">12:01<sup>H</sup></div>
+<div class="time">13:11<sup>V</sup></div>
+<div class="time">14:07<sup>VB</sup></div>
+<div class="time">15:42<sup>VH</sup></div>
+<div class="time">16:47<sup>H</sup></div>
+<div class="time">18:03<sup>B</sup></div>
+<div class="time">18:57</div>
+<div class="time">20:28<sup>H</sup></div>
+<div class="time">21:12<sup>V</sup></div>
+<div class="time">22:34<sup>VB</sup></div>
+</div>
+
+
+<div class="section-title holiday">Święta</div>
+<div class="times">
+<div class="time">07:27<sup>V</sup></div>
+<div class="time">09:52</div>
+<div class="time">12:01<sup>H</sup></div>
+<div class="time">14:07<sup>VB</sup></div>
+<div class="time">16:33<sup>H</sup></div>
+<div class="time">18:57</div>
+<div class="time">21:12<sup>V</sup></div>
+</div>
+
+
+
+<div class="legend">
+<div class="legend-title">Legenda</div>
+<div class="legend-row"><span class="symbol">B</span> - do: Brodła</div>
+<div class="legend-row"><span class="symbol">H</span> - przez: Trzebinia Harcerska Przychodnia</div>
+<div class="legend-row"><span class="symbol">V</span> - przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka</div>
+<div class="legend-row"><span class="symbol">W</span> - przez: Trzebinia Os. Widokowe Szkoła</div>
+</div>
+
+  
+</div>
+
+</div>
+
+<script defer src="../../js/trip-route.js?v=20261205"></script>
+<script defer src="../../js/course-panel.js?v=20261205"></script>
+</body>
+</html>

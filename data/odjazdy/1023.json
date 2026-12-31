@@ -4,6 +4,29 @@
   "platform": "2",
   "departures": [
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "06:51",
+      "symbols": [
+        "H",
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "09:12",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -32,6 +55,18 @@
       "day_type": "holiday",
       "time": "11:05",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "11:38",
+      "symbols": [
+        "H"
+      ]
     },
     {
       "line": "37",
@@ -64,6 +99,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "13:42",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -82,6 +129,18 @@
       "day_type": "holiday",
       "time": "15:14",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "16:11",
+      "symbols": [
+        "V"
+      ]
     },
     {
       "line": "37",
@@ -104,6 +163,40 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "18:27",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "holiday",
+      "time": "20:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "04:57",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -114,6 +207,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "06:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -122,6 +227,19 @@
       "day_type": "saturday",
       "time": "06:47",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "06:51",
+      "symbols": [
+        "H",
+        "V"
+      ]
     },
     {
       "line": "37",
@@ -141,6 +259,28 @@
       "page": "rozklady/33/1023-lgota.html",
       "day_type": "saturday",
       "time": "08:17",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "08:27",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "09:12",
       "symbols": []
     },
     {
@@ -174,6 +314,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "10:31",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -184,6 +336,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "11:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -192,6 +356,18 @@
       "day_type": "saturday",
       "time": "11:39",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "12:41",
+      "symbols": [
+        "H"
+      ]
     },
     {
       "line": "37",
@@ -214,6 +390,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "13:42",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -221,6 +409,16 @@
       "page": "rozklady/37/1023-trzebinia.html",
       "day_type": "saturday",
       "time": "14:05",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "15:11",
       "symbols": []
     },
     {
@@ -244,6 +442,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "16:11",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -264,6 +474,28 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "17:37",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "18:28",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -274,6 +506,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "19:48",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -281,6 +523,99 @@
       "page": "rozklady/33/1023-lgota.html",
       "day_type": "saturday",
       "time": "20:23",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "20:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "22:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "saturday",
+      "time": "22:57",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "04:57",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "06:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "06:51",
+      "symbols": [
+        "H",
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "08:27",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "09:12",
       "symbols": []
     },
     {
@@ -304,6 +639,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "10:31",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -324,6 +671,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "11:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -332,6 +691,18 @@
       "day_type": "sunday",
       "time": "12:11",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "12:41",
+      "symbols": [
+        "H"
+      ]
     },
     {
       "line": "33",
@@ -354,6 +725,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "13:42",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -361,6 +744,16 @@
       "page": "rozklady/37/1023-trzebinia.html",
       "day_type": "sunday",
       "time": "14:51",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "15:11",
       "symbols": []
     },
     {
@@ -372,6 +765,18 @@
       "day_type": "sunday",
       "time": "15:14",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "16:11",
+      "symbols": [
+        "V"
+      ]
     },
     {
       "line": "37",
@@ -394,6 +799,96 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "17:37",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "18:28",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "19:48",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "20:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "22:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "sunday",
+      "time": "22:57",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "04:57",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "05:28",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -404,6 +899,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "06:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -412,6 +919,32 @@
       "day_type": "workday",
       "time": "06:47",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "07:00",
+      "symbols": [
+        "W",
+        "H",
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "07:34",
+      "symbols": [
+        "W"
+      ]
     },
     {
       "line": "33",
@@ -436,6 +969,19 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "08:27",
+      "symbols": [
+        "W",
+        "H"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -443,6 +989,16 @@
       "page": "rozklady/37/1023-trzebinia.html",
       "day_type": "workday",
       "time": "09:03",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "09:12",
       "symbols": []
     },
     {
@@ -456,6 +1012,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "10:01",
+      "symbols": []
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -464,6 +1030,18 @@
       "day_type": "workday",
       "time": "10:15",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "10:31",
+      "symbols": [
+        "H"
+      ]
     },
     {
       "line": "33",
@@ -486,6 +1064,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "11:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -493,6 +1083,16 @@
       "page": "rozklady/33/1023-lgota.html",
       "day_type": "workday",
       "time": "12:11",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "12:17",
       "symbols": []
     },
     {
@@ -504,6 +1104,30 @@
       "day_type": "workday",
       "time": "12:39",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "12:41",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "13:42",
+      "symbols": [
+        "V"
+      ]
     },
     {
       "line": "37",
@@ -528,6 +1152,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "14:38",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -535,6 +1171,16 @@
       "page": "rozklady/37/1023-trzebinia.html",
       "day_type": "workday",
       "time": "14:55",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "15:11",
       "symbols": []
     },
     {
@@ -560,6 +1206,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "16:11",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -572,6 +1230,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "17:02",
+      "symbols": []
+    },
+    {
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "display_direction": "Trzebinia Parkowa Boisko",
@@ -579,6 +1247,28 @@
       "page": "rozklady/37/1023-trzebinia.html",
       "day_type": "workday",
       "time": "17:11",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "17:37",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "18:27",
       "symbols": []
     },
     {
@@ -592,6 +1282,28 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "19:13",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "19:48",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -600,6 +1312,30 @@
       "day_type": "workday",
       "time": "20:20",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "20:38",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "21:07",
+      "symbols": [
+        "V"
+      ]
     },
     {
       "line": "33",
@@ -612,6 +1348,28 @@
       "symbols": [
         "T"
       ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "22:12",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/1023-chrzanow.html",
+      "day_type": "workday",
+      "time": "22:57",
+      "symbols": []
     }
   ],
   "served_lines": [
@@ -624,6 +1382,11 @@
       "line": "37",
       "main_direction": "Trzebinia Parkowa Boisko",
       "page": "rozklady/37/1023-trzebinia.html"
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "page": "rozklady/44/1023-chrzanow.html"
     }
   ],
   "legends": {
@@ -632,6 +1395,11 @@
       "H": "do: Trzebinia Harcerska Przychodnia",
       "T": "do: Trzebinia Dworzec PKP"
     },
-    "37": {}
+    "37": {},
+    "44": {
+      "W": "przez: Trzebinia Os. Widokowe Szkoła",
+      "H": "przez: Trzebinia Harcerska Przychodnia",
+      "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka"
+    }
   }
 }

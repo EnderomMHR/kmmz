@@ -4,6 +4,18 @@
   "platform": "4",
   "departures": [
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "07:20",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -11,6 +23,16 @@
       "page": "rozklady/14/0334-grojec.html",
       "day_type": "holiday",
       "time": "09:00",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "09:45",
       "symbols": []
     },
     {
@@ -26,6 +48,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "11:54",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -34,6 +68,19 @@
       "day_type": "holiday",
       "time": "13:10",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "14:00",
+      "symbols": [
+        "V",
+        "B"
+      ]
     },
     {
       "line": "14",
@@ -46,6 +93,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "16:26",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Sanka Głuchówki",
@@ -55,6 +114,52 @@
       "time": "16:30",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "18:50",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "holiday",
+      "time": "21:05",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "04:15",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "05:14",
+      "symbols": [
+        "V",
+        "H",
+        "B"
       ]
     },
     {
@@ -70,6 +175,41 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "06:30",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "07:20",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "08:52",
+      "symbols": [
+        "H",
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -77,6 +217,16 @@
       "page": "rozklady/14/0334-grojec.html",
       "day_type": "saturday",
       "time": "09:00",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "09:45",
       "symbols": []
     },
     {
@@ -92,6 +242,42 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "10:54",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "11:54",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "13:04",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -100,6 +286,19 @@
       "day_type": "saturday",
       "time": "13:10",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "14:00",
+      "symbols": [
+        "V",
+        "B"
+      ]
     },
     {
       "line": "14",
@@ -111,6 +310,19 @@
       "time": "14:46",
       "symbols": [
         "S"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "15:35",
+      "symbols": [
+        "V",
+        "H"
       ]
     },
     {
@@ -126,6 +338,40 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "16:40",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "17:56",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "18:50",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Sanka Głuchówki",
@@ -135,6 +381,30 @@
       "time": "19:01",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "20:21",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "21:05",
+      "symbols": [
+        "V"
       ]
     },
     {
@@ -148,6 +418,65 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "saturday",
+      "time": "22:27",
+      "symbols": [
+        "V",
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "04:15",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "05:14",
+      "symbols": [
+        "V",
+        "H",
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "06:30",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "07:20",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -155,6 +484,29 @@
       "page": "rozklady/14/0334-grojec.html",
       "day_type": "sunday",
       "time": "07:32",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "08:52",
+      "symbols": [
+        "H",
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "09:45",
       "symbols": []
     },
     {
@@ -170,6 +522,30 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "10:54",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "11:54",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Sanka Głuchówki",
@@ -182,6 +558,31 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "13:04",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "14:00",
+      "symbols": [
+        "V",
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -190,6 +591,19 @@
       "day_type": "sunday",
       "time": "14:20",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "15:35",
+      "symbols": [
+        "V",
+        "H"
+      ]
     },
     {
       "line": "14",
@@ -204,6 +618,30 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "16:40",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "17:56",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -211,6 +649,16 @@
       "page": "rozklady/14/0334-grojec.html",
       "day_type": "sunday",
       "time": "18:42",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "18:50",
       "symbols": []
     },
     {
@@ -224,6 +672,53 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "20:21",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "21:05",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "sunday",
+      "time": "22:27",
+      "symbols": [
+        "V",
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "04:15",
+      "symbols": []
+    },
+    {
       "line": "26",
       "main_direction": "Rozkochów Cisowa",
       "display_direction": "Rozkochów Cisowa",
@@ -232,6 +727,32 @@
       "day_type": "workday",
       "time": "04:57",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "05:11",
+      "symbols": [
+        "V",
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "05:45",
+      "symbols": [
+        "V",
+        "H"
+      ]
     },
     {
       "line": "14",
@@ -246,6 +767,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "06:30",
+      "symbols": []
+    },
+    {
       "line": "26",
       "main_direction": "Rozkochów Cisowa",
       "display_direction": "Rozkochów Cisowa",
@@ -254,6 +785,18 @@
       "day_type": "workday",
       "time": "06:50",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "07:20",
+      "symbols": [
+        "V"
+      ]
     },
     {
       "line": "14",
@@ -266,6 +809,18 @@
       "symbols": [
         "G",
         "S"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "07:58",
+      "symbols": [
+        "B"
       ]
     },
     {
@@ -289,6 +844,31 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "08:52",
+      "symbols": [
+        "H",
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "09:45",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -297,6 +877,18 @@
       "day_type": "workday",
       "time": "09:49",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "10:15",
+      "symbols": [
+        "H"
+      ]
     },
     {
       "line": "14",
@@ -308,6 +900,18 @@
       "time": "10:36",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "10:54",
+      "symbols": [
+        "B"
       ]
     },
     {
@@ -323,6 +927,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "11:54",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "26",
       "main_direction": "Rozkochów Cisowa",
       "display_direction": "Rozkochów Cisowa",
@@ -330,6 +946,16 @@
       "page": "rozklady/26/0334-okrezna.html",
       "day_type": "workday",
       "time": "12:13",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "12:40",
       "symbols": []
     },
     {
@@ -345,6 +971,19 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "13:04",
+      "symbols": [
+        "V",
+        "W"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -353,6 +992,19 @@
       "day_type": "workday",
       "time": "13:52",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "14:00",
+      "symbols": [
+        "V",
+        "W"
+      ]
     },
     {
       "line": "26",
@@ -377,6 +1029,31 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "15:00",
+      "symbols": [
+        "W"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "15:35",
+      "symbols": [
+        "V",
+        "H"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -397,6 +1074,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "16:26",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Sanka Głuchówki",
@@ -410,6 +1099,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "17:45",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -418,6 +1119,40 @@
       "day_type": "workday",
       "time": "18:01",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "18:20",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "18:50",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "19:32",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "14",
@@ -430,6 +1165,42 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "20:21",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "21:05",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "21:40",
+      "symbols": [
+        "V"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -438,6 +1209,19 @@
       "day_type": "workday",
       "time": "21:47",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0334-zrodla.html",
+      "day_type": "workday",
+      "time": "22:27",
+      "symbols": [
+        "V",
+        "B"
+      ]
     }
   ],
   "served_lines": [
@@ -450,6 +1234,11 @@
       "line": "26",
       "main_direction": "Rozkochów Cisowa",
       "page": "rozklady/26/0334-okrezna.html"
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "page": "rozklady/44/0334-zrodla.html"
     }
   ],
   "legends": {
@@ -476,6 +1265,12 @@
       "C": "do: Chrzanów Dworzec Autobusowy",
       "M": "do: Młoszowa Florkiewicza",
       "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka"
+    },
+    "44": {
+      "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka",
+      "H": "przez: Trzebinia Harcerska Przychodnia",
+      "W": "przez: Trzebinia Os. Widokowe Szkoła",
+      "B": "do: Brodła"
     },
     "7": {}
   }

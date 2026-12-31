@@ -4,6 +4,16 @@
   "platform": "2",
   "departures": [
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "08:08",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -23,6 +33,16 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "holiday",
       "time": "09:41",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "10:33",
       "symbols": []
     },
     {
@@ -50,6 +70,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "12:43",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -58,6 +88,18 @@
       "day_type": "holiday",
       "time": "13:51",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "14:48",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "14",
@@ -79,6 +121,58 @@
       "time": "17:11",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "17:15",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "19:38",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "holiday",
+      "time": "21:53",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "05:03",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "06:03",
+      "symbols": [
+        "B"
       ]
     },
     {
@@ -104,6 +198,26 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "07:18",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "08:08",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -126,6 +240,28 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "09:41",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "10:33",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Sanka Głuchówki",
@@ -135,6 +271,18 @@
       "time": "11:24",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "11:42",
+      "symbols": [
+        "B"
       ]
     },
     {
@@ -148,6 +296,16 @@
       "symbols": [
         "G"
       ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "12:43",
+      "symbols": []
     },
     {
       "line": "27",
@@ -170,6 +328,28 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "13:52",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "14:48",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -189,6 +369,16 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "saturday",
       "time": "15:29",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "16:24",
       "symbols": []
     },
     {
@@ -214,6 +404,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "17:29",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -222,6 +422,18 @@
       "day_type": "saturday",
       "time": "17:48",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "18:44",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "27",
@@ -234,6 +446,16 @@
       "symbols": [
         "Z"
       ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "19:38",
+      "symbols": []
     },
     {
       "line": "14",
@@ -260,6 +482,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "21:10",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -267,6 +499,60 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "saturday",
       "time": "21:52",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "21:53",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "saturday",
+      "time": "23:15",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "05:03",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "06:03",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "07:18",
       "symbols": []
     },
     {
@@ -280,6 +566,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "08:08",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -288,6 +584,18 @@
       "day_type": "sunday",
       "time": "08:13",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "09:41",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "14",
@@ -302,6 +610,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "10:33",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -311,6 +629,18 @@
       "time": "10:34",
       "symbols": [
         "G"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "11:42",
+      "symbols": [
+        "B"
       ]
     },
     {
@@ -336,6 +666,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "12:43",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -348,6 +688,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "13:52",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -358,6 +708,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "14:48",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -365,6 +727,16 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "sunday",
       "time": "15:01",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "16:24",
       "symbols": []
     },
     {
@@ -390,6 +762,28 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "17:29",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "18:44",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -412,6 +806,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "19:38",
+      "symbols": []
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -419,6 +823,16 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "sunday",
       "time": "21:00",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "21:10",
       "symbols": []
     },
     {
@@ -434,6 +848,28 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "21:53",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "sunday",
+      "time": "23:15",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -441,6 +877,26 @@
       "page": "rozklady/27/1348-krzeszowice.html",
       "day_type": "workday",
       "time": "05:01",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "05:03",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "06:00",
       "symbols": []
     },
     {
@@ -468,6 +924,26 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "06:34",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "07:18",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -475,6 +951,16 @@
       "page": "rozklady/27/1348-krzeszowice.html",
       "day_type": "workday",
       "time": "07:36",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "08:08",
       "symbols": []
     },
     {
@@ -502,6 +988,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "08:46",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -524,6 +1022,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "09:41",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -541,6 +1051,28 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "workday",
       "time": "10:30",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "10:33",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "11:04",
       "symbols": []
     },
     {
@@ -566,6 +1098,18 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "11:42",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -583,6 +1127,26 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "workday",
       "time": "12:27",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "12:43",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "13:28",
       "symbols": []
     },
     {
@@ -608,6 +1172,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "13:58",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -627,6 +1201,16 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "workday",
       "time": "14:33",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "14:54",
       "symbols": []
     },
     {
@@ -652,6 +1236,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "15:54",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -671,6 +1265,26 @@
       "page": "rozklady/14/1348-grojec.html",
       "day_type": "workday",
       "time": "16:21",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "16:24",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "17:15",
       "symbols": []
     },
     {
@@ -698,6 +1312,18 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "18:33",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
       "line": "14",
       "main_direction": "Grojec Zajezdnia",
       "display_direction": "Grojec Zajezdnia",
@@ -706,6 +1332,40 @@
       "day_type": "workday",
       "time": "18:42",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "19:08",
+      "symbols": [
+        "B"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "19:38",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "20:20",
+      "symbols": [
+        "B"
+      ]
     },
     {
       "line": "27",
@@ -730,6 +1390,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "21:10",
+      "symbols": []
+    },
+    {
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "display_direction": "Krzeszowice Dworzec Autobusowy",
@@ -737,6 +1407,16 @@
       "page": "rozklady/27/1348-krzeszowice.html",
       "day_type": "workday",
       "time": "21:32",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "21:53",
       "symbols": []
     },
     {
@@ -748,6 +1428,28 @@
       "day_type": "workday",
       "time": "22:28",
       "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "22:28",
+      "symbols": []
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Brodła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/1348-zrodla.html",
+      "day_type": "workday",
+      "time": "23:15",
+      "symbols": [
+        "B"
+      ]
     }
   ],
   "served_lines": [
@@ -760,6 +1462,11 @@
       "line": "27",
       "main_direction": "Krzeszowice Dworzec Autobusowy",
       "page": "rozklady/27/1348-krzeszowice.html"
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "page": "rozklady/44/1348-zrodla.html"
     }
   ],
   "legends": {
@@ -770,6 +1477,12 @@
     "27": {
       "G": "przez: Grojec Zajezdnia",
       "Z": "przez: Grojec Szkoła>>Zalas Remiza"
+    },
+    "44": {
+      "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka",
+      "H": "przez: Trzebinia Harcerska Przychodnia",
+      "W": "przez: Trzebinia Os. Widokowe Szkoła",
+      "B": "do: Brodła"
     }
   }
 }

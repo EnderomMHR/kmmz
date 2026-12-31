@@ -623,6 +623,29 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/0354-chrzanow.html",
+      "day_type": "workday",
+      "time": "07:04",
+      "symbols": [
+        "H",
+        "V"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/0354-chrzanow.html",
+      "day_type": "workday",
+      "time": "07:38",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Lgota Szkoła",
       "display_direction": "Lgota Szkoła",
@@ -652,6 +675,18 @@
       "page": "rozklady/19/0354-chrzanow.html",
       "day_type": "workday",
       "time": "08:19",
+      "symbols": [
+        "H"
+      ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "display_direction": "Chrzanów Dworzec Autobusowy",
+      "direction_slug": "chrzanow",
+      "page": "rozklady/44/0354-chrzanow.html",
+      "day_type": "workday",
+      "time": "08:31",
       "symbols": [
         "H"
       ]
@@ -918,6 +953,11 @@
       "line": "4",
       "main_direction": "Libiąż Kopalnia Janina",
       "page": "rozklady/4/0354-libiaz.html"
+    },
+    {
+      "line": "44",
+      "main_direction": "Chrzanów Dworzec Autobusowy",
+      "page": "rozklady/44/0354-chrzanow.html"
     }
   ],
   "legends": {
@@ -933,6 +973,11 @@
     "4": {
       "C": "do: Chełmek Młyny",
       "L": "do: Libiąż Oświęcimska Cmentarz",
+      "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka"
+    },
+    "44": {
+      "W": "przez: Trzebinia Os. Widokowe Szkoła",
+      "H": "przez: Trzebinia Harcerska Przychodnia",
       "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka"
     }
   }

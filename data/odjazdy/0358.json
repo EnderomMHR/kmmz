@@ -682,6 +682,16 @@
       "symbols": []
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0358-zrodla.html",
+      "day_type": "workday",
+      "time": "13:29",
+      "symbols": []
+    },
+    {
       "line": "4",
       "main_direction": "Młoszowa Florkiewicza",
       "display_direction": "Młoszowa Florkiewicza",
@@ -704,6 +714,16 @@
       ]
     },
     {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0358-zrodla.html",
+      "day_type": "workday",
+      "time": "14:25",
+      "symbols": []
+    },
+    {
       "line": "33",
       "main_direction": "Chrzanów Dworzec Autobusowy",
       "display_direction": "Chrzanów Dworzec Autobusowy",
@@ -724,6 +744,16 @@
       "symbols": [
         "P"
       ]
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "display_direction": "Źródła",
+      "direction_slug": "zrodla",
+      "page": "rozklady/44/0358-zrodla.html",
+      "day_type": "workday",
+      "time": "15:25",
+      "symbols": []
     },
     {
       "line": "4",
@@ -865,6 +895,11 @@
       "line": "4",
       "main_direction": "Młoszowa Florkiewicza",
       "page": "rozklady/4/0358-trzebinia.html"
+    },
+    {
+      "line": "44",
+      "main_direction": "Źródła",
+      "page": "rozklady/44/0358-zrodla.html"
     }
   ],
   "legends": {
@@ -881,6 +916,12 @@
       "C": "do: Chrzanów Dworzec Autobusowy",
       "M": "do: Młoszowa Florkiewicza",
       "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka"
+    },
+    "44": {
+      "V": "przez: Chrzanów Valeo, z pominięciem: Trzebinia Berezka",
+      "H": "przez: Trzebinia Harcerska Przychodnia",
+      "W": "przez: Trzebinia Os. Widokowe Szkoła",
+      "B": "do: Brodła"
     }
   }
 }
