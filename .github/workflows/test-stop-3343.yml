@@ -1,0 +1,34 @@
+name: Validate stop 3343 Regulice Magazyn
+on:
+  pull_request:
+    paths:
+      - 'data/stops/babice-alwernia.geojson'
+      - 'przystanki.html'
+      - 'linie/44.html'
+      - 'przystanki/3343.html'
+      - 'data/odjazdy/3343.json'
+      - 'tools/test-stop-3343.js'
+      - '.github/workflows/test-stop-3343.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/stops/babice-alwernia.geojson'
+      - 'przystanki.html'
+      - 'linie/44.html'
+      - 'przystanki/3343.html'
+      - 'data/odjazdy/3343.json'
+      - 'tools/test-stop-3343.js'
+      - '.github/workflows/test-stop-3343.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate stop and map coordinates
+        run: node tools/test-stop-3343.js
