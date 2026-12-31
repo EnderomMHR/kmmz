@@ -1,0 +1,29 @@
+# Line 44 Excel lossless source: P.A.M. - Linia 44 (done).xlsx / Arkusz1.
+# Two directions: 40 ordered stop positions to Chrzanow, 44 to Zrodla.
+# Header=variant(1), timing-pattern(letter), day r=R b=SN h=SW, ordinal base36(2), first minute base36(3).
+# Each pattern has one two-character offset per route position (base36), -- = not served.
+# KMMZ trip-route.js supports SN natively: one source trip is valid on both Saturday and Sunday; list departures in both tabs.
+DIRECTION 1
+HEADERS 2ar01073,1br02089,2ar03096,5ar040ai,3ar050bg,6ar060cx,0ar070e6,0br080fu,1br090go,1br0a0ij,0ar0b0jb,1br0c0ka,2ar0d0lo,2ar0e0n8,0ar0f0o5,2ar0g0pt,0ar0h0r8,1ar0i0s7,0ar0j0tl,1br0k0v6,0br0l0w5,1ar0m0x8,2br0n0yc,2ar0o0zu,0ar0p113,2ab01073,2ab02096,4ab030ak,1ab040cx,0ab050e6,1bb060go,1ab070i8,1bb080ka,2ab090lo,0ab0a0o5,2bb0b0q4,1ab0c0s7,0ab0d0tm,0bb0e0w5,1ab0f0x8,2ab0g0zu,0ab0h113,4ah010ak,0ah020e6,1ah030i8,2ah040lo,2bh050q4,0ah060tl,1ah070x8
+PATTERN 0a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516------18--1b1d1e--1h1j
+PATTERN 0b --------------0001030506080a0c0d0e0f0g0h0j0k0l0n0o0p0t0u0v------0x--101213--1618
+PATTERN 1a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516------18191b1d1e--1h1j
+PATTERN 1b --------------0001030506080a0c0d0e0f0g0h0j0k0l0n0o0p0t0u0v------0x0y101213--1618
+PATTERN 2a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516------18--1b1d--1f1h1j
+PATTERN 2b --------------0001030506080a0c0d0e0f0g0h0j0k0l0n0o0p0t0u0v------0x--1012--141618
+PATTERN 3a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516181a1b1e--1h1j1k--1n1p
+PATTERN 4a --------------0001030506080a0c0d0e0f0g0h0j0k0l0n0o0p0t0u0v------0x0y1012--141618
+PATTERN 5a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516181a1b1e1f1h1j--1l1n1p
+PATTERN 6a 0002030507080a0b0c0e0g0h0j0l0n0o0p0q0r0s0u0v0w0y0z10141516181a1b1e1f1h1j1k--1n1p
+DIRECTION 2
+HEADERS 0ar01073,4ar0208n,4ar0309l,0ar040au,2ar050c8,6ar060da,8ar070es,6ar080g9,1ar090h3,6ar0a0i6,1ar0b0ju,0ar0c0l4,5ar0d0ls,5ar0e0nc,3ar0f0p0,4ar0g0pz,1ar0h0re,6ar0i0tl,6ar0j0uk,0ar0k0ve,6ar0l0wk,1ar0m0xx,2ar0n0z5,2ar0o104,7ar0p11f,0ab01073,9ab0208q,0ab030au,2ab040c8,8ab050es,0ab060g9,6ab070i6,1ab080ju,2ab090ls,7ab0a0nc,4ab0b0pz,1ab0c0rs,6ab0d0tw,0ab0e0ve,1ab0f0xx,2ab0g0z5,7ab0h11f,2ah010c8,0ah020g9,1ah030ju,7ah040nc,1ah050re,0ah060ve,2ah070z5
+PATTERN 0a 00020407090b--0e0f0h--0k------0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i1k1l1n1p1q1s
+PATTERN 1a 00020407090b--0e0f0h0j0l------0m0n0o0s0t0u0v0x0y10111213141516181a1c1d1g1i1j1l1m1o1q1r1t
+PATTERN 2a 00020407090b0d--0f0h--0k------0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i1k1l1n1p1q1s
+PATTERN 3a 00020407090b--0e0f0h--0k0m0n0p0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i1k1l1n1p1q1s
+PATTERN 4a 00020407090b0d--0f0h0j0l------0m0n0o0s0t0u0v0x0y10111213141516181a1c1d1g1i1j1l1m1o1q1r1t
+PATTERN 5a 00020407090b0d--0f0h--0k0m0n0p0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i1k1l1n1p1q1s
+PATTERN 6a 00020407090b--0e0f0h--0k------0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i------------
+PATTERN 7a 00020407090b0d--0f0h--0k------0l0m0n0r0s0t0u0w0x0z10111213141517191b1c1f1h1i------------
+PATTERN 8a 00020407090b--0e0f0h0j0l------0m0n0o0s0t0u0v0x0y10111213141516181a1c1d1g1i1j------------
+PATTERN 9a 00020407090b0d--0f0h0j0l------0m0n0o0s0t0u0v0x0y10111213141516181a1c1d1g1i1j------------
