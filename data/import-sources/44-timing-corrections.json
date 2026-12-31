@@ -1,0 +1,10 @@
+{
+  "reason": "In the uploaded workbook three Osiedle Widokowe return trips reach the common Rondo Solidarności four minutes before the previously served Szkoła stop. Shift the times from Rondo Solidarności forward by 6 minutes so they follow the physical Widokowe diversion; original Excel times remain in 44-courses-packed.txt.",
+  "shift_after_index_inclusive": 15,
+  "shift_minutes": 6,
+  "trip_ids": [
+    "044-2-5-R-13",
+    "044-2-5-R-14",
+    "044-2-3-R-15"
+  ]
+}
