@@ -1,0 +1,47 @@
+name: Validate full line 44 import
+on:
+  pull_request:
+    paths:
+      - 'data/rozklady/linie/44.json'
+      - 'data/trips/044.json'
+      - 'data/import-config/44.json'
+      - 'data/import-sources/44-*'
+      - 'tools/test-line44-import.js'
+      - '.github/workflows/test-line44.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/rozklady/linie/44.json'
+      - 'data/trips/044.json'
+      - 'data/import-config/44.json'
+      - 'data/import-sources/44-*'
+      - 'tools/test-line44-import.js'
+      - '.github/workflows/test-line44.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-line44:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate data and JavaScript syntax
+        run: |
+          node --check js/trip-route.js
+          node --check js/course-panel.js
+          node --check tools/test-line44-import.js
+          python -m py_compile tools/generate-rozklady.py
+      - name: Generate the full timetable site
+        run: python tools/generate-rozklady.py > /tmp/line44-generated.log
+      - name: Check line 44 Excel trips, W/H/V/B, stop 3343, map and panel
+        run: node tools/test-line44-import.js
+      - name: Verify shared map matching and other lines
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
