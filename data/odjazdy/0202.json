@@ -2956,25 +2956,24 @@
       "page": "rozklady/42/0202-olkusz.html"
     },
     {
-      "line": "5",
-      "main_direction": "Sławków Dębowa Góra",
-      "page": "rozklady/5/0202-slawkow.html"
-    },
-    {
       "line": "43",
       "main_direction": "Olkusz Orzeszkowej",
       "page": "rozklady/43/0202-olkusz.html"
+    },
+    {
+      "line": "5",
+      "main_direction": "Sławków Dębowa Góra",
+      "page": "rozklady/5/0202-slawkow.html"
     }
   ],
   "legends": {
+    "16": {},
     "2": {
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
       "O": "do: Olkusz Dworzec PKS",
       "Z": "z pominięciem: Olkusz Górnicza>>Olkusz Dworek Machnickich"
     },
-    "5": {},
-    "16": {},
     "23": {},
     "29": {},
     "34": {
@@ -2993,6 +2992,7 @@
       "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
       "K": "do: Klucze Park"
     },
-    "43": {}
+    "43": {},
+    "5": {}
   }
 }

@@ -4662,31 +4662,30 @@
       "page": "rozklady/42/0199-olkusz.html"
     },
     {
-      "line": "8",
-      "main_direction": "Olkusz Dworzec PKS",
-      "page": "rozklady/8/0199-okrezna.html"
-    },
-    {
       "line": "43",
       "main_direction": "Olkusz Orzeszkowej",
       "page": "rozklady/43/0199-olkusz.html"
+    },
+    {
+      "line": "8",
+      "main_direction": "Olkusz Dworzec PKS",
+      "page": "rozklady/8/0199-okrezna.html"
     }
   ],
   "legends": {
+    "11": {
+      "Z": "przez: Zagórowa"
+    },
+    "16": {},
+    "18": {},
     "2": {
       "H": "przez: Hutki Pętla",
       "L": "z pominięciem: Bolesław Remiza>>Laski Pętla",
       "O": "do: Olkusz Dworzec PKS",
       "Z": "z pominięciem: Olkusz Górnicza>>Olkusz Dworek Machnickich"
     },
-    "3": {},
-    "8": {},
-    "11": {
-      "Z": "przez: Zagórowa"
-    },
-    "16": {},
-    "18": {},
     "29": {},
+    "3": {},
     "34": {
       "Z": "do: Zadole Kosmolowskie Pętla"
     },
@@ -4703,6 +4702,7 @@
       "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
       "K": "do: Klucze Park"
     },
-    "43": {}
+    "43": {},
+    "8": {}
   }
 }

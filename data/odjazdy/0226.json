@@ -2725,14 +2725,14 @@
       "page": "rozklady/42/0226-chechlo.html"
     },
     {
-      "line": "5",
-      "main_direction": "Olkusz Dworzec PKS",
-      "page": "rozklady/5/0226-olkusz.html"
-    },
-    {
       "line": "43",
       "main_direction": "Klucze Osada",
       "page": "rozklady/43/0226-klucze.html"
+    },
+    {
+      "line": "5",
+      "main_direction": "Olkusz Dworzec PKS",
+      "page": "rozklady/5/0226-olkusz.html"
     }
   ],
   "legends": {
@@ -2743,7 +2743,6 @@
       "P": "do: Bukowno Przymiarki",
       "Z": "z pominięciem: Olkusz Górnicza>>Żurada Pętla>>Olkusz Szpitalna"
     },
-    "5": {},
     "23": {},
     "29": {
       "O": "do: Olkusz Dworzec PKP"
@@ -2764,6 +2763,7 @@
       "C": "z pominięciem: Chechło Plac Zabaw – Chechło Pętla",
       "G": "przez: Ryczówek Kolonia Godawica, z pominięciem: Chechło Tartak – Chechło"
     },
-    "43": {}
+    "43": {},
+    "5": {}
   }
 }
