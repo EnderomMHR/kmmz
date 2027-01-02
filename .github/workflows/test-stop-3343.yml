@@ -7,6 +7,8 @@ on:
       - 'linie/44.html'
       - 'przystanki/3343.html'
       - 'data/odjazdy/3343.json'
+      - 'js/mapa.js'
+      - 'mapa.html'
       - 'tools/test-stop-3343.js'
       - '.github/workflows/test-stop-3343.yml'
   push:
@@ -17,6 +19,8 @@ on:
       - 'linie/44.html'
       - 'przystanki/3343.html'
       - 'data/odjazdy/3343.json'
+      - 'js/mapa.js'
+      - 'mapa.html'
       - 'tools/test-stop-3343.js'
       - '.github/workflows/test-stop-3343.yml'
   workflow_dispatch:
@@ -31,4 +35,7 @@ jobs:
         with:
           node-version: '22'
       - name: Validate stop and map coordinates
-        run: node tools/test-stop-3343.js
+        run: |
+          node --check js/mapa.js
+          node --check tools/test-stop-3343.js
+          node tools/test-stop-3343.js

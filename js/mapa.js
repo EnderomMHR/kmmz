@@ -826,12 +826,16 @@ function focusStopFromSearch(stop) {
 
   stopSearchInput.value = `${stop.name} (${stop.platform})`;
 
-  const targetZoom = Math.max(map.getZoom(), 16);
+  // Na Regulice Magazyn perony leżą ~14 m od siebie. Otwórz je
+  // z powiększeniem, przy którym oba rzeczywiste markery są rozdzielone.
+  const paired = REGULICE_PAIR_IDS.includes(stop.stop_id);
+  const targetZoom = Math.max(map.getZoom(), paired ? REGULICE_SEPARATE_ZOOM + 1 : 16);
 
   map.setView(stop.latlng, targetZoom, {
-    animate: true
+    animate: !paired
   });
 
+  if (paired) updateRegulicePair();
   stop.layer.openPopup();
   openStopPanel(stop.properties);
 
@@ -989,10 +993,76 @@ stopIndex.set(searchItem.stop_id, searchItem);
   }
 }).addTo(map);
 
+// Dwa przystanki Regulice Magazyn (1356/3343) dzieli tylko ok. 14 m.
+// Przy małym zoomie ikony o promieniu 6 px nakładają się na siebie.
+// Pokazujemy wtedy jeden wspólny znacznik z wyborem peronu; po
+// przybliżeniu wracają dwa rzeczywiste punkty o niezmienionych współrzędnych.
+const REGULICE_PAIR_IDS = ["1356", "3343"];
+const REGULICE_SEPARATE_ZOOM = 17;
+let regulicePairMarker = null;
+
+function updateRegulicePair() {
+  const pair = REGULICE_PAIR_IDS.map(id => stopIndex.get(id));
+  if (pair.some(stop => !stop || !stop.layer)) return;
+
+  if (!regulicePairMarker) {
+    const center = [
+      (pair[0].latlng.lat + pair[1].latlng.lat) / 2,
+      (pair[0].latlng.lng + pair[1].latlng.lng) / 2
+    ];
+
+    regulicePairMarker = L.marker(center, {
+      title: "Regulice Magazyn — perony 1 i 2",
+      icon: L.divIcon({
+        className: "regulice-pair-marker",
+        html: '<span class="regulice-pair-symbol">1 + 2</span>',
+        iconSize: [46, 32],
+        iconAnchor: [23, 16]
+      })
+    }).bindPopup(`
+      <strong>Regulice Magazyn</strong>
+      <p class="regulice-pair-description">Dwa perony w tym miejscu. Wybierz, który chcesz zobaczyć:</p>
+      <div class="regulice-pair-options">
+        <button type="button" class="regulice-pair-choice" data-regulice-stop-id="1356">1356 — peron 1</button>
+        <button type="button" class="regulice-pair-choice" data-regulice-stop-id="3343">3343 — peron 2</button>
+      </div>
+    `);
+
+    regulicePairMarker.on("popupopen", event => {
+      const popup = event.popup.getElement();
+      if (!popup) return;
+      popup.querySelectorAll("[data-regulice-stop-id]").forEach(button => {
+        button.addEventListener("click", () => {
+          const stop = stopIndex.get(button.dataset.reguliceStopId);
+          if (stop) focusStopFromSearch(stop);
+        });
+      });
+    });
+  }
+
+  const separate = map.getZoom() >= REGULICE_SEPARATE_ZOOM;
+  pair.forEach(stop => {
+    stop.layer.setStyle({
+      opacity: separate ? 1 : 0,
+      fillOpacity: separate ? 0.9 : 0
+    });
+    const element = stop.layer.getElement();
+    if (element) element.style.pointerEvents = separate ? "" : "none";
+  });
+
+  if (separate) {
+    if (map.hasLayer(regulicePairMarker)) map.removeLayer(regulicePairMarker);
+  } else if (!map.hasLayer(regulicePairMarker)) {
+    regulicePairMarker.addTo(map);
+  }
+}
+
+map.on("zoomend", updateRegulicePair);
+
 // Wczytywanie plików GeoJSON z przystankami.
 Promise.all(
   stopFiles.map(file =>
-    fetch(`${file}?v=20261113-infra`, { cache: "no-store" })
+    fetch(`${file}?v=20270102-regulice-pair`, { cache: "no-store" })
       .then(response => {
         console.log('Wczytywanie pliku:', file);
         console.log('Status:', response.status);
@@ -1017,6 +1087,7 @@ Promise.all(
   if (stopsLayer.getLayers().length > 0) {
     map.fitBounds(stopsLayer.getBounds());
   }
+  updateRegulicePair();
 })
 .catch(error => {
   console.error('Błąd wczytywania przystanków:', error);
