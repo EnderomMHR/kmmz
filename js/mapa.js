@@ -357,10 +357,10 @@ function closeTripRoute() {
 function focusTripStop(index) {
   const stop = activeTripRows?.[index];
   if (!stop || !stop.latlng) return;
-  map.setView(stop.latlng, Math.max(map.getZoom(), 15), { animate: true });
   if (stop.layer) {
-    stop.layer.openPopup();
-    setTimeout(() => renderPopupLines(stop.stop_id), 60);
+    revealStopMarker(stop, 15);
+  } else {
+    map.setView(stop.latlng, Math.max(map.getZoom(), 15), { animate: true });
   }
 }
 
@@ -826,24 +826,10 @@ function focusStopFromSearch(stop) {
 
   stopSearchInput.value = `${stop.name} (${stop.platform})`;
 
-  // Na Regulice Magazyn perony leżą ~14 m od siebie. Otwórz je
-  // z powiększeniem, przy którym oba rzeczywiste markery są rozdzielone.
-  const paired = REGULICE_PAIR_IDS.includes(stop.stop_id);
-  const targetZoom = Math.max(map.getZoom(), paired ? REGULICE_SEPARATE_ZOOM + 1 : 16);
-
-  map.setView(stop.latlng, targetZoom, {
-    animate: !paired
-  });
-
-  if (paired) updateRegulicePair();
-  stop.layer.openPopup();
+  // Wyszukiwanie konkretnego peronu działa także wtedy, gdy jest
+  // chwilowo ukryty wewnątrz grupy przystanków na mapie.
+  revealStopMarker(stop, 17);
   openStopPanel(stop.properties);
-
-  setTimeout(() => {
-    if (typeof renderPopupLines === "function") {
-      renderPopupLines(stop.stop_id);
-    }
-  }, 80);
 }
 
 stopSearchInput.addEventListener("input", handleStopSearch);
@@ -936,17 +922,47 @@ function renderPopupLines(stopId) {
       target.textContent = "brak danych";
     });
 }
+// Automatyczne grupowanie WSZYSTKICH przystanków. Im dalej od mapy,
+// tym większe skupiska z liczbą przystanków; przy przybliżaniu rozdzielają się.
+// Rozmiar grup spada stopniowo wraz z zoomem, a pojedyncze perony pozostają
+// w swoich rzeczywistych współrzędnych.
+const stopClusters = L.markerClusterGroup({
+  maxClusterRadius: zoom => zoom >= 17 ? 13 : zoom >= 14 ? 35 : zoom >= 11 ? 52 : 75,
+  showCoverageOnHover: false,
+  zoomToBoundsOnClick: true,
+  spiderfyOnMaxZoom: true,
+  iconCreateFunction: function (cluster) {
+    const count = cluster.getChildCount();
+    const tier = count >= 100 ? "large" : count >= 10 ? "medium" : "small";
+    const size = count >= 100 ? 56 : count >= 10 ? 48 : 40;
+    const label = count === 1 ? "przystanek" : "przystanków";
+    return L.divIcon({
+      className: `kmmz-stop-cluster kmmz-stop-cluster--${tier}`,
+      html: `<span class="kmmz-stop-cluster-count" title="${count} ${label}" aria-label="${count} ${label}">${count}</span>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2]
+    });
+  }
+}).addTo(map);
+
+// Leaflet.markercluster grupuje L.Marker — zachowujemy dotychczasowe
+// kolorowe kółka stref jako lekkie ikony HTML (zamiast CircleMarker).
+// GeoJSON jest jedynie źródłem markerów; na mapę dodaje je grupa.
 const stopsLayer = L.geoJSON(null, {
   pointToLayer: function (feature, latlng) {
-    const zone = feature.properties.zone;
-    const color = getZoneColor(zone);
+    const p = feature.properties;
+    const color = getZoneColor(p.zone);
 
-    return L.circleMarker(latlng, {
-      radius: 6,
-      color: "#ffffff",
-      weight: 2,
-      fillColor: color,
-      fillOpacity: 0.9
+    return L.marker(latlng, {
+      title: `${p.stop_id} ${p.name} (${p.platform})`,
+      riseOnHover: true,
+      icon: L.divIcon({
+        className: "kmmz-stop-icon",
+        html: `<span class="kmmz-stop-dot" style="background-color:${color}"></span>`,
+        iconSize: [16, 16],
+        iconAnchor: [8, 8],
+        popupAnchor: [0, -9]
+      })
     });
   },
 
@@ -991,78 +1007,28 @@ stopIndex.set(searchItem.stop_id, searchItem);
   }, 50);
 });
   }
-}).addTo(map);
+});
 
-// Dwa przystanki Regulice Magazyn (1356/3343) dzieli tylko ok. 14 m.
-// Przy małym zoomie ikony o promieniu 6 px nakładają się na siebie.
-// Pokazujemy wtedy jeden wspólny znacznik z wyborem peronu; po
-// przybliżeniu wracają dwa rzeczywiste punkty o niezmienionych współrzędnych.
-const REGULICE_PAIR_IDS = ["1356", "3343"];
-const REGULICE_SEPARATE_ZOOM = 17;
-let regulicePairMarker = null;
+// Udostępnij wybrany przystanek nawet wtedy, gdy jest schowany w klastrze.
+// Funkcja zoomToShowLayer rozbija klaster (lub rozkłada punkty w "pajączek",
+// jeśli wiele peronów leży dokładnie w tym samym miejscu).
+function revealStopMarker(stop, minimumZoom) {
+  if (!stop?.latlng || !stop.layer) return;
 
-function updateRegulicePair() {
-  const pair = REGULICE_PAIR_IDS.map(id => stopIndex.get(id));
-  if (pair.some(stop => !stop || !stop.layer)) return;
-
-  if (!regulicePairMarker) {
-    const center = [
-      (pair[0].latlng.lat + pair[1].latlng.lat) / 2,
-      (pair[0].latlng.lng + pair[1].latlng.lng) / 2
-    ];
-
-    regulicePairMarker = L.marker(center, {
-      title: "Regulice Magazyn — perony 1 i 2",
-      icon: L.divIcon({
-        className: "regulice-pair-marker",
-        html: '<span class="regulice-pair-symbol">1 + 2</span>',
-        iconSize: [46, 32],
-        iconAnchor: [23, 16]
-      })
-    }).bindPopup(`
-      <strong>Regulice Magazyn</strong>
-      <p class="regulice-pair-description">Dwa perony w tym miejscu. Wybierz, który chcesz zobaczyć:</p>
-      <div class="regulice-pair-options">
-        <button type="button" class="regulice-pair-choice" data-regulice-stop-id="1356">1356 — peron 1</button>
-        <button type="button" class="regulice-pair-choice" data-regulice-stop-id="3343">3343 — peron 2</button>
-      </div>
-    `);
-
-    regulicePairMarker.on("popupopen", event => {
-      const popup = event.popup.getElement();
-      if (!popup) return;
-      popup.querySelectorAll("[data-regulice-stop-id]").forEach(button => {
-        button.addEventListener("click", () => {
-          const stop = stopIndex.get(button.dataset.reguliceStopId);
-          if (stop) focusStopFromSearch(stop);
-        });
-      });
-    });
-  }
-
-  const separate = map.getZoom() >= REGULICE_SEPARATE_ZOOM;
-  pair.forEach(stop => {
-    stop.layer.setStyle({
-      opacity: separate ? 1 : 0,
-      fillOpacity: separate ? 0.9 : 0
-    });
-    const element = stop.layer.getElement();
-    if (element) element.style.pointerEvents = separate ? "" : "none";
+  map.setView(stop.latlng, Math.max(map.getZoom(), minimumZoom), {
+    animate: false
   });
 
-  if (separate) {
-    if (map.hasLayer(regulicePairMarker)) map.removeLayer(regulicePairMarker);
-  } else if (!map.hasLayer(regulicePairMarker)) {
-    regulicePairMarker.addTo(map);
-  }
+  stopClusters.zoomToShowLayer(stop.layer, () => {
+    stop.layer.openPopup();
+    setTimeout(() => renderPopupLines(stop.stop_id), 60);
+  });
 }
-
-map.on("zoomend", updateRegulicePair);
 
 // Wczytywanie plików GeoJSON z przystankami.
 Promise.all(
   stopFiles.map(file =>
-    fetch(`${file}?v=20270102-regulice-pair`, { cache: "no-store" })
+    fetch(`${file}?v=20270102-all-stops-clusters`, { cache: "no-store" })
       .then(response => {
         console.log('Wczytywanie pliku:', file);
         console.log('Status:', response.status);
@@ -1085,9 +1051,11 @@ Promise.all(
   console.log('Liczba punktów na mapie:', stopsLayer.getLayers().length);
 
   if (stopsLayer.getLayers().length > 0) {
+    // Jednorazowe dodanie markerów pozwala mechanizmowi grupowania
+    // sprawnie zbudować klastry dla całej sieci KMMZ.
+    stopClusters.addLayers(stopsLayer.getLayers());
     map.fitBounds(stopsLayer.getBounds());
   }
-  updateRegulicePair();
 })
 .catch(error => {
   console.error('Błąd wczytywania przystanków:', error);
