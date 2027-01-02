@@ -52,7 +52,7 @@ assert.ok(page.includes("course-panel.js?v=20261205"));
 
 const map=read("mapa.html");
 const mapJS=read("js/mapa.js");
-assert.ok(map.includes("js/mapa.js?v=20270102-all-stops-clusters"));
+assert.ok(map.includes("js/mapa.js?v=20270102-trip-route-stops"));
 assert.ok(map.includes("leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"));
 assert.ok(mapJS.includes("L.markerClusterGroup("));
 assert.ok(mapJS.includes("stopClusters.addLayers(stopsLayer.getLayers())"));
