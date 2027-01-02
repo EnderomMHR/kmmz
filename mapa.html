@@ -782,6 +782,27 @@
   transform: scale(1.05);
 }
 
+/* Przystanki bieżącego kursu są rysowane ponad grupami, ale
+   same grupy na pozostałym obszarze mapy pozostają bez zmian. */
+.kmmz-trip-route-stop-icon {
+  border: none;
+  background: transparent;
+}
+
+.kmmz-trip-route-stop-icon .kmmz-stop-dot {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #f5c400, 0 2px 6px rgba(0, 0, 0, .45);
+}
+
+.kmmz-trip-route-stop-icon.is-endpoint .kmmz-stop-dot {
+  width: 22px;
+  height: 22px;
+  border: 3px solid #102a43;
+  box-shadow: 0 0 0 2px #f5c400, 0 2px 8px rgba(0, 0, 0, .5);
+}
+
 </style>
 </head>
 
@@ -855,6 +876,6 @@
 
   <!-- Nasz skrypt mapy -->
   <script src="js/trip-route.js?v=20261116-route-sync"></script>
-  <script src="js/mapa.js?v=20270102-all-stops-clusters"></script>
+  <script src="js/mapa.js?v=20270102-trip-route-stops"></script>
 </body>
 </html>
