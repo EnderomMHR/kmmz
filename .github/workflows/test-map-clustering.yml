@@ -1,0 +1,36 @@
+name: Validate KMMZ stop clustering
+on:
+  pull_request:
+    paths:
+      - 'js/mapa.js'
+      - 'mapa.html'
+      - 'tools/test-map-clustering.js'
+      - '.github/workflows/test-map-clustering.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'js/mapa.js'
+      - 'mapa.html'
+      - 'tools/test-map-clustering.js'
+      - '.github/workflows/test-map-clustering.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-clusters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate JavaScript syntax
+        run: |
+          node --check js/mapa.js
+          node --check tools/test-map-clustering.js
+      - name: Test map clustering and per-stop search/panels
+        run: node tools/test-map-clustering.js
+      - name: Check existing route and course matching
+        run: |
+          node tools/test-map-trip-route.js
+          node tools/test-course-panel.js
