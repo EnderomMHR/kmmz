@@ -5,6 +5,7 @@ on:
       - 'js/mapa.js'
       - 'mapa.html'
       - 'tools/test-map-clustering.js'
+      - 'tools/test-map-route-stops.js'
       - '.github/workflows/test-map-clustering.yml'
   push:
     branches: [main]
@@ -12,6 +13,7 @@ on:
       - 'js/mapa.js'
       - 'mapa.html'
       - 'tools/test-map-clustering.js'
+      - 'tools/test-map-route-stops.js'
       - '.github/workflows/test-map-clustering.yml'
   workflow_dispatch:
 permissions:
@@ -28,8 +30,11 @@ jobs:
         run: |
           node --check js/mapa.js
           node --check tools/test-map-clustering.js
+          node --check tools/test-map-route-stops.js
       - name: Test map clustering and per-stop search/panels
-        run: node tools/test-map-clustering.js
+        run: |
+          node tools/test-map-clustering.js
+          node tools/test-map-route-stops.js
       - name: Check existing route and course matching
         run: |
           node tools/test-map-trip-route.js
