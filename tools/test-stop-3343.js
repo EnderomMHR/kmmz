@@ -1,11 +1,9 @@
 #!/usr/bin/env node
 "use strict";
-/* Regulice Magazyn (1)/(2): geo data, real line 44 service, map marker visibility
- * at low/high zoom and live selection of platform 2 without duplicate stops. */
+/* Regulice Magazyn: correct independent GeoJSON perons and line 44 service. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const path=require("node:path");
-const vm=require("node:vm");
 const root=path.resolve(__dirname,"..");
 const read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const zones=fs.readdirSync(path.join(root,"data/stops"))
@@ -52,97 +50,12 @@ assert.ok(page.includes("Regulice Magazyn (2)"));
 assert.ok(page.includes('href="../rozklady/44/3343-zrodla.html"'));
 assert.ok(page.includes("course-panel.js?v=20261205"));
 
-const htmlMap=read("mapa.html"),mapJS=read("js/mapa.js");
-assert.ok(htmlMap.includes("js/mapa.js?v=20270102-regulice-pair"));
-assert.ok(htmlMap.includes(".regulice-pair-marker"));
-assert.ok(htmlMap.includes(".regulice-pair-choice"));
-assert.ok(mapJS.includes("'data/stops/babice-alwernia.geojson'"));
-assert.ok(mapJS.includes("20270102-regulice-pair"));
-assert.ok(mapJS.includes("paired ? REGULICE_SEPARATE_ZOOM + 1 : 16"));
-assert.ok(mapJS.includes("if (paired) updateRegulicePair();"));
-assert.ok(mapJS.includes("updateRegulicePair();"));
-
-// Execute the real stop-pair UI logic in an isolated simulated Leaflet map.
-// At small zoom show one clickable "1+2" marker; at zoom 17+ reveal both
-// original markers and preserve their geographic coordinates.
-const start=mapJS.indexOf("// Dwa przystanki Regulice Magazyn");
-const end=mapJS.indexOf("// Wczytywanie plików GeoJSON z przystankami.",start);
-assert.ok(start>0&&end>start,"Actual map pair logic must be present");
-const fake={
- zoom:10,
- layers:new Set(),
- listeners:{},
- on(event,fn){this.listeners[event]=fn;},
- getZoom(){return this.zoom;},
- hasLayer(layer){return this.layers.has(layer);},
- removeLayer(layer){this.layers.delete(layer);}
-};
-function stopFor(feature){
- const [lon,lat]=feature.geometry.coordinates;
- const element={style:{}};
- const layer={
-   style:null,
-   setStyle(next){this.style=next;},
-   getElement(){return element;}
- };
- return{
-  stop_id:feature.properties.stop_id,layer,element,
-  latlng:{lat,lng:lon}
- };
-}
-const oneStop=stopFor(stops1356[0]),twoStop=stopFor(stops3343[0]);
-const indexForTest=new Map([["1356",oneStop],["3343",twoStop]]);
-let cluster=null,selected=null;
-const fakeL={
- divIcon(options){return options;},
- marker(position,options){
-  cluster={
-   position,options,events:{},popup:"",
-   bindPopup(html){this.popup=html;return this;},
-   on(name,callback){this.events[name]=callback;return this;},
-   addTo(map){map.layers.add(this);return this;}
-  };
-  return cluster;
- }
-};
-const context=vm.createContext({
- L:fakeL,map:fake,stopIndex:indexForTest,
- focusStopFromSearch(stop){selected=stop.stop_id;}
-});
-vm.runInContext(mapJS.slice(start,end),context,{timeout:1000});
-assert.equal(typeof fake.listeners.zoomend,"function","Zoom update handler not registered");
-vm.runInContext("updateRegulicePair();",context);
-assert.equal(fake.layers.size,1);
-assert.ok(cluster,"No combined platform marker");
-assert.ok(cluster.popup.includes('data-regulice-stop-id="1356"'));
-assert.ok(cluster.popup.includes('data-regulice-stop-id="3343"'));
-assert.equal(oneStop.layer.style.opacity,0);
-assert.equal(twoStop.layer.style.fillOpacity,0);
-assert.equal(twoStop.element.style.pointerEvents,"none");
-assert.ok(Math.abs(cluster.position[0]-50.07751)<0.000001);
-assert.ok(Math.abs(cluster.position[1]-19.53122)<0.000001);
-assert.equal(cluster.options.icon.html,'<span class="regulice-pair-symbol">1 + 2</span>');
-
-// Selecting "peron 2" from popup invokes search/focus on actual stop 3343.
-const buttons=["1356","3343"].map(id=>({
- dataset:{reguliceStopId:id},
- callbacks:{},
- addEventListener(event,fn){this.callbacks[event]=fn;}
-}));
-cluster.events.popupopen({
- popup:{getElement(){return{querySelectorAll(){return buttons;}};}}
-});
-buttons[1].callbacks.click();
-assert.equal(selected,"3343","Popup must select platform 2 by its real ID");
-fake.zoom=18;
-fake.listeners.zoomend();
-assert.equal(fake.layers.size,0,"Combined marker should disappear when zoomed");
-assert.equal(oneStop.layer.style.opacity,1);
-assert.equal(twoStop.layer.style.fillOpacity,0.9);
-assert.equal(twoStop.element.style.pointerEvents,"");
-fake.zoom=11;
-fake.listeners.zoomend();
-assert.equal(fake.layers.size,1,"Combined marker should reappear when zoomed out");
-assert.equal(twoStop.element.style.pointerEvents,"none");
-
-console.log("OK Regulice Magazyn: 3343 unique, 66 departures, both real coordinates; pair marker at low zoom, distinct clickable stops at zoom 17+.");
+const map=read("mapa.html");
+const mapJS=read("js/mapa.js");
+assert.ok(map.includes("js/mapa.js?v=20270102-all-stops-clusters"));
+assert.ok(map.includes("leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"));
+assert.ok(mapJS.includes("L.markerClusterGroup("));
+assert.ok(mapJS.includes("stopClusters.addLayers(stopsLayer.getLayers())"));
+assert.ok(!mapJS.includes("REGULICE_PAIR_IDS"));
+assert.ok(!map.includes(".regulice-pair-marker"));
+console.log("OK 3343 Regulice Magazyn (2): unique station, correct position, 66 departures, included in all-stop clustering.");
