@@ -13,7 +13,7 @@ const js=read("js/mapa.js");
 
 const leaflet=html.indexOf('<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>');
 const plugin=html.indexOf('<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>');
-const scriptTag=html.indexOf('<script src="js/mapa.js?v=20270102-all-stops-clusters"></script>');
+const scriptTag=html.indexOf('<script src="js/mapa.js?v=20270102-trip-route-stops"></script>');
 assert.ok(leaflet>0&&leaflet<plugin&&plugin<scriptTag,"Leaflet markercluster must load between Leaflet and map app");
 assert.ok(html.includes('https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css'));
 assert.ok(html.includes(".kmmz-stop-icon"));
