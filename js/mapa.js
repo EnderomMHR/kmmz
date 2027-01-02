@@ -390,13 +390,44 @@ function drawSelectedTrip(rows) {
   });
   flushSegment();
 
-  for (const stop of [rows[0], rows[rows.length - 1]]) {
-    if (!stop?.latlng) continue;
-    L.circleMarker(stop.latlng, {
-      radius: 9, color: "#102a43", weight: 3,
-      fillColor: "#f5c400", fillOpacity: 1, interactive: false
+  // Zostawiamy globalne grupy przystanków bez zmian. Punkty wybranego
+  // kursu rysujemy dodatkowo w osobnej warstwie (poza stopClusters),
+  // dzięki czemu KAŻDY przystanek na trasie widać nawet przy małym zoomie.
+  // Jeden fizyczny peron pokazujemy tylko raz, również na liniach okrężnych.
+  const renderedStopIds = new Set();
+  rows.forEach(stop => {
+    const stopId = String(stop.stop_id);
+    if (!stop.latlng || renderedStopIds.has(stopId)) return;
+    renderedStopIds.add(stopId);
+
+    const indexedStop = stopIndex.get(stopId);
+    const isEndpoint = stop.first || stop.last;
+    const size = isEndpoint ? 22 : 18;
+    const color = isEndpoint ? "#f5c400" : getZoneColor(indexedStop?.zone);
+    const marker = L.marker(stop.latlng, {
+      zIndexOffset: 1500, // Nad licznikami skupisk przystanków.
+      riseOnHover: true,
+      title: `${stop.stop_name} (${stop.platform}) — ${stop.time}`,
+      icon: L.divIcon({
+        className: `kmmz-stop-icon kmmz-trip-route-stop-icon${isEndpoint ? " is-endpoint" : ""}`,
+        html: `<span class="kmmz-stop-dot" style="background-color:${color}"></span>`,
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size / 2],
+        popupAnchor: [0, -size / 2]
+      })
     }).addTo(tripRouteLayer);
-  }
+
+    marker.bindPopup(`
+      <strong>${escapeHtml(stop.stop_name)} (${escapeHtml(stop.platform)})</strong>
+      <div>ID: ${escapeHtml(stopId)}</div>
+      <div>Planowa godzina przejazdu: <strong>${escapeHtml(stop.time)}</strong></div>
+    `);
+
+    marker.on("click", () => {
+      // Ten sam panel odjazdów co po kliknięciu zwykłego przystanku.
+      if (indexedStop) openStopPanel(indexedStop.properties);
+    });
+  });
 
   if (points.length > 1) {
     const mobile = window.matchMedia("(max-width: 700px)").matches;
